@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-28T11:17:38.589Z",
+  "at": "2026-11-28T19:28:53.093Z",
   "market": {
     "IN": [
       {
@@ -313,6 +313,24 @@
     "MSFT": {
       "news": [
         {
+          "title": "Is Microsoft Office's Moat In Trouble?",
+          "link": "https://www.fool.com/investing/2026/11/28/is-microsoft-office-s-moat-in-trouble/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-11-28T15:20:02.000Z"
+        },
+        {
+          "title": "Intel (INTC) Expands Foundry Deal With A Major Cloud Customer",
+          "link": "https://finance.yahoo.com/technology/articles/intel-intc-expands-foundry-deal-130853190.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-11-28T13:08:53.000Z"
+        },
+        {
+          "title": "The Best 3 Dividend-Raising Stocks to Own Until 2030",
+          "link": "https://www.fool.com/investing/2026/11/28/the-best-3-dividend-raising-stocks-to-own-until-2030/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-11-28T11:12:02.000Z"
+        },
+        {
           "title": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.",
           "link": "https://www.fool.com/investing/2026/11/27/vanguard-s-growth-etf-has-3-stocks-making-up-more-than-a-third-of-it-only-1-has-held-up-in-the-tech-sell-off/?.tsrc=rss",
           "source": "fool.com",
@@ -323,24 +341,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-rise-0-26-182320294.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-11-27T18:23:20.000Z"
-        },
-        {
-          "title": "Did Billionaire Bill Ackman Lose Confidence in Microsoft? The Answer Might Surprise You",
-          "link": "https://www.fool.com/investing/2026/11/27/did-billionaire-bill-ackman-lose-confidence-in-microsoft-the-answer-might-surprise-you/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-11-27T17:20:02.000Z"
-        },
-        {
-          "title": "Are recent outages bad for software?",
-          "link": "https://finance.yahoo.com/technology/articles/recent-outages-bad-software-033947446.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-28T03:39:47.000Z"
-        },
-        {
-          "title": "IREN (NasdaqGS:IREN) Stock Sees Modest Fair Value Cut After AI Cloud Sentiment Swings",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/iren-nasdaqgs-iren-stock-sees-190922720.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-27T19:09:22.000Z"
         }
       ],
       "actions": [
@@ -361,34 +361,34 @@
     "AMZN": {
       "news": [
         {
-          "title": "Amazon takes its car store abroad for the first time in 2027",
-          "link": "https://www.thestreet.com/automotive/amazon-takes-its-car-store-abroad-britain-uk-for-first-time-2027?.tsrc=rss",
-          "source": "thestreet.com",
-          "at": "2026-11-28T03:03:00.000Z"
-        },
-        {
-          "title": "Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip",
-          "link": "https://www.tikr.com/blog/plot-twist-nvidias-vera-rubin-gets-2-6-5x-gb300s-tokens-per-dollar-amazons-trainium-edge-was-against-the-old-chip?ref=yahoofinance&tlnk=yf-261127-2mxwqf36&.tsrc=rss",
+          "title": "Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?",
+          "link": "https://www.tikr.com/blog/meta-soars-12-in-a-week-as-talks-with-amazon-could-reopen-its-store-to-muse-time-to-buy?ref=yahoofinance&tlnk=yf-261128-mx523wcq&.tsrc=rss",
           "source": "tikr.com",
-          "at": "2026-11-27T23:23:55.000Z"
+          "at": "2026-11-28T17:06:05.000Z"
         },
         {
-          "title": "Amazon Hits Its Lowest P/E Ever. Jim Cramer Predicts It Will “Prove to Be the Winner”",
-          "link": "https://www.tikr.com/blog/amazon-hits-its-lowest-p-e-ever-jim-cramer-predicts-it-will-prove-to-be-the-winner?ref=yahoofinance&tlnk=yf-261127-6f785p32&.tsrc=rss",
+          "title": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
+          "link": "https://www.fool.com/investing/2026/11/28/tech-stock-sell-off-down-13-is-amazon-a-buy-now/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-11-28T17:05:02.000Z"
+        },
+        {
+          "title": "Billionaire Rob Citrone’s Discovery Capital More Than Doubled Its Amazon Stake to $114 Million",
+          "link": "https://247wallst.com/investing/2026/11/28/billionaire-rob-citrones-discovery-capital-more-than-doubled-its-amazon-stake-to-114-million/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-11-28T16:29:13.000Z"
+        },
+        {
+          "title": "Satya Nadella: “If Amazon Doesn’t, Shop Will.” Shopify Just Gained 15% in a Week. Time to Buy?",
+          "link": "https://www.tikr.com/blog/satya-nadella-if-amazon-doesnt-shop-will-shopify-just-gained-15-in-a-week-time-to-buy?ref=yahoofinance&tlnk=yf-261128-hfv5ff2x&.tsrc=rss",
           "source": "tikr.com",
-          "at": "2026-11-27T23:22:41.000Z"
+          "at": "2026-11-28T14:30:45.000Z"
         },
         {
-          "title": "Amazon, Target and Walmart Chase Holiday Toy Spending",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-target-walmart-chase-holiday-195308961.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-27T19:53:08.000Z"
-        },
-        {
-          "title": "Amazon’s AWS Profit Rose 55%. Can It Absorb a $220 Billion Capex Bill?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-aws-profit-rose-55-191859418.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-27T19:18:59.000Z"
+          "title": "Amazon may owe you money. Some Arizonans need to act soon",
+          "link": "https://www.azcentral.com/story/money/consumers/2026/11/28/amazon-settlement-claim-arizona/92973010007/?.tsrc=rss",
+          "source": "azcentral.com",
+          "at": "2026-11-28T12:03:14.000Z"
         }
       ],
       "actions": []
@@ -438,6 +438,12 @@
     "NOW": {
       "news": [
         {
+          "title": "ServiceNow’s Market Cap Just Fell Below $100 Billion",
+          "link": "https://247wallst.com/investing/2026/11/28/servicenows-market-cap-just-fell-below-100-billion/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-11-28T15:08:05.000Z"
+        },
+        {
           "title": "Baron Fund Reestablishes Position in ServiceNow (NOW) Following Attractive Valuation Pullback",
           "link": "https://finance.yahoo.com/markets/stocks/articles/baron-fund-reestablishes-position-servicenow-164101736.html?.tsrc=rss",
           "source": "finance.yahoo.com",
@@ -460,12 +466,6 @@
           "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-stock-may-fully-090902140.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-11-27T09:09:02.000Z"
-        },
-        {
-          "title": "Global Risk Analysis Management Market Report 2026: Size, Share, Trends, and Forecast to 2030 | Capitalize on AI and Real-Time Risk with Microsoft, IBM, Oracle, SAP, and ServiceNow",
-          "link": "https://finance.yahoo.com/technology/ai/articles/global-risk-analysis-management-market-142700333.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-25T14:27:00.000Z"
         }
       ],
       "actions": []
