@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-28T19:28:53.093Z",
+  "at": "2026-11-29T01:49:47.225Z",
   "market": {
     "IN": [
       {
@@ -414,16 +414,16 @@
           "at": "2026-11-22T02:12:04.000Z"
         },
         {
-          "title": "Nasdaq Starts Charging for Financial Crime AI Agents as 850 Customers Sign On",
-          "link": "https://www.marketbeat.com/instant-alerts/event-nasdaq-starts-charging-for-financial-crime-ai-agents-as-850-customers-sign-on-2026-11-21/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "source": "marketbeat.com",
-          "at": "2026-11-21T20:12:08.000Z"
-        },
-        {
           "title": "A $4.3 Billion Fund Just Bought These 3 Stocks",
           "link": "https://www.tikr.com/blog/a-4-3-billion-fund-just-bought-these-3-stocks-2?ref=yahoofinance&tlnk=yf-261124-693q4x6g&.tsrc=rss",
           "source": "tikr.com",
           "at": "2026-11-23T22:20:28.000Z"
+        },
+        {
+          "title": "Nasdaq 100 Shakeup Coming: Anthropic, GM In; CoreWeave Out. What About Strategy?",
+          "link": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nasdaq-100-shakeup-coming%3A.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-11-28T16:31:53.000Z"
         }
       ],
       "actions": [
