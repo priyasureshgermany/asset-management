@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-29T11:25:38.438Z",
+  "at": "2026-11-29T19:52:11.856Z",
   "market": {
     "IN": [
       {
@@ -313,34 +313,34 @@
     "MSFT": {
       "news": [
         {
-          "title": "Bill Ackman's Microsoft sale hides a surprising $310 bet",
-          "link": "https://www.thestreet.com/investing/bill-ackmans-microsoft-sale-hides-a-surprising-310-bet?.tsrc=rss",
+          "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+          "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss",
           "source": "thestreet.com",
-          "at": "2026-11-29T03:03:00.000Z"
+          "at": "2026-11-29T19:17:00.000Z"
         },
         {
-          "title": "Is Microsoft Office's Moat In Trouble?",
-          "link": "https://www.fool.com/investing/2026/11/28/is-microsoft-office-s-moat-in-trouble/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-11-28T15:20:02.000Z"
+          "title": "Billionaire Steve Cohen’s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million",
+          "link": "https://247wallst.com/investing/2026/11/29/billionaire-steve-cohens-point72-grew-its-microsoft-stake-from-31522-shares-to-2-06-million/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-11-29T18:31:12.000Z"
         },
         {
-          "title": "Intel (INTC) Expands Foundry Deal With A Major Cloud Customer",
-          "link": "https://finance.yahoo.com/technology/articles/intel-intc-expands-foundry-deal-130853190.html?.tsrc=rss",
+          "title": "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
+          "link": "https://finance.yahoo.com/technology/articles/microsoft-msft-drawn-us-air-180623231.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-11-28T13:08:53.000Z"
+          "at": "2026-11-29T18:06:23.000Z"
         },
         {
-          "title": "The Best 3 Dividend-Raising Stocks to Own Until 2030",
-          "link": "https://www.fool.com/investing/2026/11/28/the-best-3-dividend-raising-stocks-to-own-until-2030/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-11-28T11:12:02.000Z"
+          "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are ‘Not Gods’",
+          "link": "https://247wallst.com/investing/2026/11/29/microsoft-ceo-satya-nadella-says-jensen-huang-is-a-unique-talent-but-founders-are-not-gods/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-11-29T16:57:36.000Z"
         },
         {
-          "title": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.",
-          "link": "https://www.fool.com/investing/2026/11/27/vanguard-s-growth-etf-has-3-stocks-making-up-more-than-a-third-of-it-only-1-has-held-up-in-the-tech-sell-off/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-11-28T01:09:02.000Z"
+          "title": "The tiny Silicon Valley start-up tearing the internet apart",
+          "link": "https://uk.finance.yahoo.com/news/tiny-silicon-valley-start-tearing-150000689.html?.tsrc=rss",
+          "source": "uk.finance.yahoo.com",
+          "at": "2026-11-29T15:00:00.000Z"
         }
       ],
       "actions": [
@@ -361,34 +361,34 @@
     "AMZN": {
       "news": [
         {
-          "title": "Amazon’s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk",
-          "link": "https://www.tikr.com/blog/amazons-anthropic-gains-topped-its-operating-income-the-dec-15-unlock-puts-them-at-risk?ref=yahoofinance&tlnk=yf-261129-f4p3r35h&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-11-29T10:05:30.000Z"
+          "title": "Billionaire Stephen Mandel’s Lone Pine Opened a $1.39 Billion Amazon Stake That Ranks as Its Largest",
+          "link": "https://247wallst.com/investing/2026/11/29/billionaire-stephen-mandels-lone-pine-opened-a-1-39-billion-amazon-stake-that-ranks-as-its-largest/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-11-29T19:18:24.000Z"
         },
         {
-          "title": "Amazon Stock Is Up 6% in November While the Nasdaq Is Down 5%. History Says What Followed the Other 7 Times.",
-          "link": "https://www.fool.com/investing/2026/11/29/amazon-stock-is-up-6-in-november-while-the-nasdaq-is-down-5-history-says-what-followed-the-other-7-times/?.tsrc=rss",
+          "title": "Amazon has a SpaceX problem that just became much bigger",
+          "link": "https://www.thestreet.com/latest-news/amazon-has-a-spacex-problem-that-just-became-much-bigger?.tsrc=rss",
+          "source": "thestreet.com",
+          "at": "2026-11-29T17:47:00.000Z"
+        },
+        {
+          "title": "Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/11/29/coupang-vs-target-which-retail-stock-is-a-better-buy-for-2027/?.tsrc=rss",
           "source": "fool.com",
-          "at": "2026-11-29T09:57:02.000Z"
+          "at": "2026-11-29T17:32:16.000Z"
         },
         {
-          "title": "Alphabet Stock And 2 AI Infrastructure Picks After Amazon’s $220b Cloud Spending Plan",
-          "link": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-2-ai-infrastructure-060908880.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-29T06:09:08.000Z"
+          "title": "Amazon, Walmart, and Costco launch huge Cyber Monday sales",
+          "link": "https://www.thestreet.com/retail/amazon-walmart-and-costco-launch-huge-cyber-monday-sales?.tsrc=rss",
+          "source": "thestreet.com",
+          "at": "2026-11-29T17:03:00.000Z"
         },
         {
-          "title": "Amazon Stock And AI Infrastructure Names Investors Should Watch Now",
-          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-stock-ai-infrastructure-names-051114255.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-29T05:11:14.000Z"
-        },
-        {
-          "title": "Shopify Gets “Half of Every New Incremental Dollar” in E-Commerce, Says Its President. A Warning for Amazon",
-          "link": "https://www.tikr.com/blog/shopify-gets-half-of-every-new-incremental-dollar-in-e-commerce-says-its-president-a-warning-for-amazon?ref=yahoofinance&tlnk=yf-261129-hf6pg2gr&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-11-29T04:13:48.000Z"
+          "title": "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
+          "link": "https://www.fool.com/investing/2026/11/29/a-billionaire-tech-investor-just-made-a-big-bet-on-these-5-ai-stocks/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-11-29T16:33:02.000Z"
         }
       ],
       "actions": []
@@ -414,16 +414,16 @@
           "at": "2026-11-23T22:20:28.000Z"
         },
         {
-          "title": "Nasdaq 100 Shakeup Coming: Anthropic, GM In; CoreWeave Out. What About Strategy?",
-          "link": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nasdaq-100-shakeup-coming%3A.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-28T16:31:53.000Z"
-        },
-        {
           "title": "Is the Stock Market Open Today? Here Are the Trading Hours for Thanksgiving.",
           "link": "https://finance.yahoo.com/m/535e2705-a042-38b6-9a9a-e1e743df5f27/is-the-stock-market-open.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-11-26T10:41:00.000Z"
+        },
+        {
+          "title": "Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date November 13, 2026",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-announces-mid-month-open-210500071.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-11-24T21:05:00.000Z"
         }
       ],
       "actions": [
