@@ -1,7 +1,21 @@
 {
-  "at": "2026-11-29T19:52:11.856Z",
+  "at": "2026-11-30T02:24:20.158Z",
   "market": {
     "IN": [
+      {
+        "title": "Cement companies expect higher H2 growth on housing, infra push",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/cement-companies-expect-higher-h2-growth-on-housing-infra-push/articleshow/136278802.cms",
+        "source": "Economic Times",
+        "at": "2026-11-30T01:27:16.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "Asian market shares extend rally, Nvidia remains a risk",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/asian-market-shares-extend-rally-nvidia-remains-a-risk/articleshow/136278683.cms",
+        "source": "Economic Times",
+        "at": "2026-11-30T01:11:22.000Z",
+        "market": "Indian markets"
+      },
       {
         "title": "RBI likely to raise rates by 50 bps in December policy: SBI Research",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms",
@@ -42,20 +56,6 @@
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/archer-hospitality-targets-rs-300-cr-revenue-750-keys-by-2031-plans-rs-200-cr-investment/articleshow/136261459.cms",
         "source": "Economic Times",
         "at": "2026-11-29T06:40:08.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/indias-defence-boom-enters-its-next-phase-why-bel-and-solar-industries-are-in-focus/articleshow/136261182.cms",
-        "source": "Economic Times",
-        "at": "2026-11-29T06:22:18.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Wall St nears $400M bond suit payout",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-nears-400m-bond-suit-payout/articleshow/136259664.cms",
-        "source": "Economic Times",
-        "at": "2026-11-29T04:31:44.000Z",
         "market": "Indian markets"
       }
     ],
@@ -126,12 +126,6 @@
           "link": "https://finance.yahoo.com/small-business/articles/transconnect-services-tcs-achieves-world-192300630.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-11-25T19:23:00.000Z"
-        },
-        {
-          "title": "CORPWATCH: India's IT giants turn captive tech centres into billion-dollar deals",
-          "link": "http://www.intellinews.com/corpwatch-india-s-it-giants-turn-captive-tech-centres-into-billion-dollar-deals-487312/?.tsrc=rss",
-          "source": "intellinews.com",
-          "at": "2026-11-23T00:51:18.000Z"
         },
         {
           "title": "Can Best Buy (BBY) Stay Reasonable On Future Cash Flow?",
@@ -313,6 +307,12 @@
     "MSFT": {
       "news": [
         {
+          "title": "Microsoft (MSFT) is Officially the #3 Stock Among Hedge Funds",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-officially-3-stock-233903756.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-11-29T23:39:03.000Z"
+        },
+        {
           "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
           "link": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals?.tsrc=rss",
           "source": "thestreet.com",
@@ -335,12 +335,6 @@
           "link": "https://247wallst.com/investing/2026/11/29/microsoft-ceo-satya-nadella-says-jensen-huang-is-a-unique-talent-but-founders-are-not-gods/?.tsrc=rss",
           "source": "247wallst.com",
           "at": "2026-11-29T16:57:36.000Z"
-        },
-        {
-          "title": "The tiny Silicon Valley start-up tearing the internet apart",
-          "link": "https://uk.finance.yahoo.com/news/tiny-silicon-valley-start-tearing-150000689.html?.tsrc=rss",
-          "source": "uk.finance.yahoo.com",
-          "at": "2026-11-29T15:00:00.000Z"
         }
       ],
       "actions": [
@@ -361,40 +355,46 @@
     "AMZN": {
       "news": [
         {
-          "title": "Billionaire Stephen Mandel’s Lone Pine Opened a $1.39 Billion Amazon Stake That Ranks as Its Largest",
-          "link": "https://247wallst.com/investing/2026/11/29/billionaire-stephen-mandels-lone-pine-opened-a-1-39-billion-amazon-stake-that-ranks-as-its-largest/?.tsrc=rss",
+          "title": "Amazon vs. Walmart: Where Would You Invest $1,000 Today?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/11/29/amazon-vs-walmart-where-would-you-invest-usd1-000-today/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-11-30T00:42:23.000Z"
+        },
+        {
+          "title": "Walmart, Amazon, and Target set holiday returns policies",
+          "link": "https://www.thestreet.com/retail/holiday-return-policies-change-at-walmart-amazon-and-target?.tsrc=rss",
+          "source": "thestreet.com",
+          "at": "2026-11-30T00:17:00.000Z"
+        },
+        {
+          "title": "Amazon (AMZN) is Officially the #1 Stock Among Hedge Funds",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-officially-1-stock-232158334.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-11-29T23:21:58.000Z"
+        },
+        {
+          "title": "Amazon owns James Bond, so why does 007 keep leaving Prime Video?",
+          "link": "https://www.thestreet.com/entertainment/amazon-owns-james-bond-so-why-does-007-keep-leaving-prime-video?.tsrc=rss",
+          "source": "thestreet.com",
+          "at": "2026-11-29T22:33:00.000Z"
+        },
+        {
+          "title": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
+          "link": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/?.tsrc=rss",
           "source": "247wallst.com",
-          "at": "2026-11-29T19:18:24.000Z"
-        },
-        {
-          "title": "Amazon has a SpaceX problem that just became much bigger",
-          "link": "https://www.thestreet.com/latest-news/amazon-has-a-spacex-problem-that-just-became-much-bigger?.tsrc=rss",
-          "source": "thestreet.com",
-          "at": "2026-11-29T17:47:00.000Z"
-        },
-        {
-          "title": "Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/11/29/coupang-vs-target-which-retail-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-11-29T17:32:16.000Z"
-        },
-        {
-          "title": "Amazon, Walmart, and Costco launch huge Cyber Monday sales",
-          "link": "https://www.thestreet.com/retail/amazon-walmart-and-costco-launch-huge-cyber-monday-sales?.tsrc=rss",
-          "source": "thestreet.com",
-          "at": "2026-11-29T17:03:00.000Z"
-        },
-        {
-          "title": "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
-          "link": "https://www.fool.com/investing/2026/11/29/a-billionaire-tech-investor-just-made-a-big-bet-on-these-5-ai-stocks/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-11-29T16:33:02.000Z"
+          "at": "2026-11-29T22:17:16.000Z"
         }
       ],
       "actions": []
     },
     "NDAQ": {
       "news": [
+        {
+          "title": "Nasdaq Just Won Two of History’s Biggest IPOs. SpaceX and Anthropic Are the Big Whales.",
+          "link": "https://www.barchart.com/story/news/9049604/nasdaq-just-won-two-of-historys-biggest-ipos-spacex-and-anthropic-are-the-big-whales?.tsrc=rss",
+          "source": "barchart.com",
+          "at": "2026-11-29T18:30:03.000Z"
+        },
         {
           "title": "Nasdaq (NDAQ) Stock Could Be 18% Overvalued Following Record Recurring Revenue",
           "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-ndaq-stock-could-18-161341983.html?.tsrc=rss",
@@ -418,12 +418,6 @@
           "link": "https://finance.yahoo.com/m/535e2705-a042-38b6-9a9a-e1e743df5f27/is-the-stock-market-open.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-11-26T10:41:00.000Z"
-        },
-        {
-          "title": "Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date November 13, 2026",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-announces-mid-month-open-210500071.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-24T21:05:00.000Z"
         }
       ],
       "actions": [
