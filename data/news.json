@@ -1,65 +1,93 @@
 {
-  "at": "2026-12-01T05:26:55.091Z",
+  "at": "2026-12-02T01:02:35.954Z",
   "market": {
     "IN": [
       {
-        "title": "Reliance, Adani Power among 10 stocks with sharpest fall in promoter holdings in Q2. Own any?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/reliance-adani-power-among-10-stocks-with-sharpest-fall-in-promoter-holdings-in-q2-own-any/slideshow/136313419.cms",
+        "title": "Warren Buffett: Billionaire investor with simple tastes",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/warren-buffett-billionaire-investor-with-simple-tastes/articleshow/136353155.cms",
         "source": "Economic Times",
-        "at": "2026-12-01T04:04:16.000Z",
+        "at": "2026-12-02T00:43:35.000Z",
         "market": "Indian markets"
       },
       {
-        "title": "TD Power Systems among 4 stocks showing RSI trending up",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/td-power-systems-among-4-stocks-showing-rsi-trending-up/slideshow/136313254.cms",
+        "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96/articleshow/136352806.cms",
         "source": "Economic Times",
-        "at": "2026-12-01T03:59:03.000Z",
+        "at": "2026-12-02T00:19:14.000Z",
         "market": "Indian markets"
       },
       {
-        "title": "ICICI Bank among 4 stocks showing White Marubozu Pattern",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/icici-bank-among-4-stocks-showing-white-marubozu-pattern/slideshow/136312843.cms",
+        "title": "Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
         "source": "Economic Times",
-        "at": "2026-12-01T03:40:45.000Z",
+        "at": "2026-12-01T15:47:02.000Z",
         "market": "Indian markets"
       },
       {
-        "title": "Ather Energy among 4 stocks to close over 2.5% above VWAP",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/ather-energy-among-4-stocks-to-close-over-2-5-above-vwap/slideshow/136312663.cms",
+        "title": "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
+        "link": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms",
         "source": "Economic Times",
-        "at": "2026-12-01T03:34:49.000Z",
+        "at": "2026-12-01T15:08:51.000Z",
         "market": "Indian markets"
       },
       {
-        "title": "Gold starts December on weak note, silver steady as dollar strengthens: Gold Silver Rates Live Updates",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-1st-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136312470.cms",
+        "title": "S&P 500, Nasdaq rise as AI stocks extend rebound, kicking off December higher",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover/articleshow/136336814.cms",
         "source": "Economic Times",
-        "at": "2026-12-01T03:32:25.000Z",
+        "at": "2026-12-01T15:07:29.000Z",
         "market": "Indian markets"
       },
       {
-        "title": "Positive breakout as these 4 stocks close above their 200-DMA",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-as-these-4-stocks-close-above-their-200-dma/slideshow/136312586.cms",
-        "source": "Economic Times",
-        "at": "2026-12-01T03:30:07.000Z",
+        "title": "India's Growth Momentum Strengthens: 6 ETFs to Play Its Long-Term Potential",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/indias-growth-momentum-strengthens-6-143500891.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "at": "2026-12-01T14:35:00.000Z",
         "market": "Indian markets"
       },
       {
-        "title": "Oil edges higher as Mideast disruptions counter supply glut concern",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms",
+        "title": "Sebi extends technology governance, cybersecurity framework to MII subsidiaries from April 2027",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms",
         "source": "Economic Times",
-        "at": "2026-12-01T02:08:52.000Z",
+        "at": "2026-12-01T13:54:03.000Z",
         "market": "Indian markets"
       },
       {
-        "title": "Dollar hovers near 20-month high ahead of US labour data",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-ahead-of-us-labour-data/articleshow/136311305.cms",
+        "title": "Nasdaq, S&P 500 hit two-week highs as AI stocks stabilise: Stock Market Highlights",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-tesla-nvidia-anthropic-amazon-amd-broadcom-fed-rate-hike-treasury-yield-news-1-december-2026/liveblog/136333379.cms",
         "source": "Economic Times",
-        "at": "2026-12-01T02:06:57.000Z",
+        "at": "2026-12-01T13:21:22.000Z",
         "market": "Indian markets"
       }
     ],
     "GLOBAL": [
+      {
+        "title": "European Stocks Rise in Tuesday Trading; Euro Area Inflation Declines More Than Expected in November",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-rise-tuesday-trading-164629109.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "at": "2026-12-01T16:46:29.000Z",
+        "market": "European markets"
+      },
+      {
+        "title": "Bank and Oil Shares Lead European Bourses Higher",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/bank-oil-shares-lead-european-115132696.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "at": "2026-12-01T11:51:32.000Z",
+        "market": "European markets"
+      },
+      {
+        "title": "FTSE 100 today: Stocks climb as miners rally, UK PMI hits six-month high",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-rise-085208341.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "at": "2026-12-01T08:52:08.000Z",
+        "market": "European markets"
+      },
+      {
+        "title": "European shares start Dec at over one-week highs",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-kick-off-dec-083814353.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "at": "2026-12-01T08:38:14.000Z",
+        "market": "European markets"
+      },
       {
         "title": "FTSE 100 today: Stocks flat as miners climb; index edges lower in November",
         "link": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-edge-085009280.html?.tsrc=rss",
@@ -87,34 +115,6 @@
         "source": "finance.yahoo.com",
         "at": "2026-11-27T08:52:08.000Z",
         "market": "European markets"
-      },
-      {
-        "title": "European shares extend rise, but bruising November leaves AI scars",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/european-shares-extend-rally-bruising-083741729.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "at": "2026-11-27T08:37:41.000Z",
-        "market": "European markets"
-      },
-      {
-        "title": "Futures point to Black Friday gains on Wall Street as global markets welcome U.S. resilience",
-        "link": "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?.tsrc=rss",
-        "source": "marketwatch.com",
-        "at": "2026-11-26T13:41:00.000Z",
-        "market": "European markets"
-      },
-      {
-        "title": "Global markets rebound as tech shares recover and tariff fears ease",
-        "link": "https://www.euronews.com/2026/11/26/anxiety-over-the-ai-boom-and-inflation-drags-wall-street-lower?.tsrc=rss",
-        "source": "euronews.com",
-        "at": "2026-11-26T10:07:16.000Z",
-        "market": "European markets"
-      },
-      {
-        "title": "FTSE 100 today: Stocks post best day in three weeks; Imperial Brands leads",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-rise-085009588.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "at": "2026-11-26T08:50:09.000Z",
-        "market": "European markets"
       }
     ]
   },
@@ -126,12 +126,6 @@
           "link": "https://finance.yahoo.com/small-business/articles/transconnect-services-tcs-achieves-world-192300630.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-11-25T19:23:00.000Z"
-        },
-        {
-          "title": "Can Best Buy (BBY) Stay Reasonable On Future Cash Flow?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/best-buy-bby-stay-reasonable-151631658.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-24T15:16:31.000Z"
         }
       ],
       "actions": [
@@ -265,34 +259,34 @@
     "INTU": {
       "news": [
         {
-          "title": "What Could Intuit Stock Be Worth In Three Years?",
-          "link": "https://www.trefis.com/stock/intu/articles/629650/what-could-intuit-stock-be-worth-in-three-years/2026-11-30?.tsrc=rss",
-          "source": "trefis.com",
-          "at": "2026-11-30T13:08:11.000Z"
-        },
-        {
-          "title": "Acorns CEO: You should get to decide where your tax dollars go",
-          "link": "https://finance.yahoo.com/video/acorns-ceo-you-should-get-to-decide-where-your-tax-dollars-go-153852375.html?.tsrc=rss",
+          "title": "Intuit CTO Alex Balazs to Present at the Barclays 24th Annual Global Technology Conference",
+          "link": "https://finance.yahoo.com/technology/articles/intuit-cto-alex-balazs-present-210100570.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-11-30T11:00:00.000Z"
+          "at": "2026-12-01T21:01:00.000Z"
         },
         {
-          "title": "Accenture vs. Intuit: Which Technology Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/11/27/accenture-vs-intuit-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-11-28T01:06:26.000Z"
+          "title": "Intuit CFO Sandeep Aujla to Present at the Nasdaq 55th Investor Conference",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/intuit-cfo-sandeep-aujla-present-210000926.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-01T21:00:00.000Z"
         },
         {
-          "title": "Intuit Stock Is Waiting On One Answer",
-          "link": "https://www.trefis.com/stock/intu/articles/629397/intuit-stock-is-waiting-on-one-answer/2026-11-27?.tsrc=rss",
-          "source": "trefis.com",
-          "at": "2026-11-27T14:36:31.000Z"
+          "title": "Intuit Expands AI Reach: Can Partnerships Drive Growth?",
+          "link": "https://finance.yahoo.com/technology/ai/articles/intuit-expands-ai-reach-partnerships-175500954.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-01T17:55:00.000Z"
         },
         {
-          "title": "Which Line In Intuit's Quarter Did The Market Sell?",
-          "link": "https://www.trefis.com/stock/intu/articles/629369/which-line-in-intuit-s-quarter-did-the-market-sell/2026-11-27?.tsrc=rss",
-          "source": "trefis.com",
-          "at": "2026-11-27T12:49:41.000Z"
+          "title": "Is Intuit (INTU) A Bargain Following FY2027 Guidance And Its Dividend Raise?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/intuit-intu-bargain-following-fy2027-151004671.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-01T15:10:04.000Z"
+        },
+        {
+          "title": "Quicken Names Mike Grossman CEO as Eric Dunn Transitions to Chairman",
+          "link": "https://finance.yahoo.com/small-business/articles/quicken-names-mike-grossman-ceo-140700763.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-01T14:07:00.000Z"
         }
       ],
       "actions": [
@@ -307,34 +301,34 @@
     "MSFT": {
       "news": [
         {
-          "title": "Is oversupply contributing to rising GPU prices, falling token costs?",
-          "link": "https://finance.yahoo.com/video/is-oversupply-contributing-to-rising-gpu-prices-falling-token-costs-220621933.html?.tsrc=rss",
+          "title": "Microsoft CEO Satya Nadella honors Warren Buffett",
+          "link": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-honors-warren-buffett-004356832.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-11-30T22:06:21.000Z"
+          "at": "2026-12-02T00:43:56.000Z"
         },
         {
-          "title": "Is Jensen Huang's week in Washington a clearing event?",
-          "link": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html?.tsrc=rss",
+          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
+          "link": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-11-30T18:55:17.000Z"
+          "at": "2026-12-01T22:22:50.000Z"
         },
         {
-          "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
-          "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
+          "title": "Soprano Expands Microsoft Entra MFA Support with Launch of Bring Your Own Telephony",
+          "link": "https://finance.yahoo.com/technology/articles/soprano-expands-microsoft-entra-mfa-000700650.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-02T00:07:00.000Z"
+        },
+        {
+          "title": "Microsoft Stock Is Now Down for 2026. Here's Where I Stand on It.",
+          "link": "https://www.fool.com/investing/2026/12/01/microsoft-stock-is-now-down-for-2026-here-s-where-i-stand-on-it/?.tsrc=rss",
           "source": "fool.com",
-          "at": "2026-12-01T03:20:02.000Z"
+          "at": "2026-12-01T23:39:02.000Z"
         },
         {
-          "title": "NICE (TASE:NICE) Expands Microsoft AI Tie Up As Undervalued View Stays In Focus",
-          "link": "https://finance.yahoo.com/technology/ai/articles/nice-tase-nice-expands-microsoft-201502072.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-30T20:15:02.000Z"
-        },
-        {
-          "title": "Micron & 2 Profitable AI Stocks With Huge Upside Potential",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/micron-2-profitable-ai-stocks-190000965.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-30T19:00:00.000Z"
+          "title": "Tech fails now do more economic harm than many natural disasters",
+          "link": "https://www.cbsnews.com/news/tech-outages-november-2026/?.tsrc=rss",
+          "source": "cbsnews.com",
+          "at": "2026-12-01T22:08:34.000Z"
         }
       ],
       "actions": [
@@ -355,34 +349,34 @@
     "AMZN": {
       "news": [
         {
-          "title": "Is Jensen Huang's week in Washington a clearing event?",
-          "link": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html?.tsrc=rss",
+          "title": "Amazon AWS CEO on AI chips: 'We can't keep them on the shelf'",
+          "link": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-on-ai-chips-we-cant-keep-them-on-the-shelf-214632582.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-11-30T18:55:17.000Z"
+          "at": "2026-12-01T21:46:32.000Z"
         },
         {
-          "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
-          "link": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-01T03:20:02.000Z"
+          "title": "Amazon.com Launches Trainium3SR Chip Package, Unveils Ergo Open-Weight Model At re:Invent",
+          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-launches-trainium3sr-chip-003402456.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-02T00:34:02.000Z"
         },
         {
-          "title": "Amazon, Walmart, and Target face a troubling theft problem",
-          "link": "https://www.thestreet.com/retail/amazon-walmart-and-target-face-a-growing-theft-problem?.tsrc=rss",
+          "title": "AWS Sales Jumped 39%. Can Amazon’s AI Spending Pay Off?",
+          "link": "https://finance.yahoo.com/technology/ai/articles/aws-sales-jumped-39-amazon-001534650.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-02T00:15:34.000Z"
+        },
+        {
+          "title": "Amazon Launches Discovery Labs to Find New Materials Faster",
+          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-launches-discovery-labs-materials-234400200.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-01T23:44:00.000Z"
+        },
+        {
+          "title": "Target and Best Buy offer holiday shoppers a perk Walmart and Amazon don't",
+          "link": "https://www.thestreet.com/retail/target-best-buy-better-holiday-promotions-walmart-amazon?.tsrc=rss",
           "source": "thestreet.com",
-          "at": "2026-12-01T02:03:00.000Z"
-        },
-        {
-          "title": "For Years, Shipping Costs Made Selling Direct Too Expensive for Many Brands. That’s Changing.",
-          "link": "https://www.entrepreneur.com/business-news/for-years-shipping-costs-made-selling-direct-too-expensive-for-many-brands-thats-changing?.tsrc=rss",
-          "source": "entrepreneur.com",
-          "at": "2026-12-01T00:00:00.000Z"
-        },
-        {
-          "title": "Amazon’s new AI chip plan won’t derail Nvidia stock anytime soon",
-          "link": "https://www.thestreet.com/investing/stocks/nvidia-amazon-trainium-2027?.tsrc=rss",
-          "source": "thestreet.com",
-          "at": "2026-11-30T21:23:00.000Z"
+          "at": "2026-12-01T22:33:00.000Z"
         }
       ],
       "actions": []
@@ -408,16 +402,16 @@
           "at": "2026-11-26T14:14:20.000Z"
         },
         {
-          "title": "Anthropic Stock (ANT) Is Back Above Its IPO Price. Is It Time to Buy?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-back-above-211900077.html?.tsrc=rss",
+          "title": "23/5 trading is coming to exchanges near you",
+          "link": "https://finance.yahoo.com/video/235-trading-is-coming-to-exchanges-near-you-153200365.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-11-30T21:19:00.000Z"
+          "at": "2026-12-01T15:32:00.000Z"
         },
         {
-          "title": "Nasdaq EVP & CFO Sarah Youngwood to Present at Upcoming Investor Conferences",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-evp-cfo-sarah-youngwood-210500160.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-30T21:05:00.000Z"
+          "title": "Wintermute Warns Bitcoin Could Drop Below $60K as Buyers Stay on Sidelines",
+          "link": "https://www.cryptoprowl.com/releases/wintermute-warns-bitcoin-could-drop-below-60k-as-buyers-stay-on-sidelines-8166?.tsrc=rss",
+          "source": "cryptoprowl.com",
+          "at": "2026-12-01T17:19:00.000Z"
         }
       ],
       "actions": [
@@ -432,34 +426,34 @@
     "NOW": {
       "news": [
         {
-          "title": "Has Buying The Dip In ServiceNow Stock Paid Off?",
-          "link": "https://www.trefis.com/stock/now/articles/629591/has-buying-the-dip-in-servicenow-stock-paid-off/2026-11-30?.tsrc=rss",
-          "source": "trefis.com",
-          "at": "2026-11-30T11:04:00.000Z"
-        },
-        {
-          "title": "ServiceNow’s Market Cap Just Fell Below $100 Billion",
-          "link": "https://247wallst.com/investing/2026/11/28/servicenows-market-cap-just-fell-below-100-billion/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-11-28T15:08:05.000Z"
-        },
-        {
-          "title": "Baron Fund Reestablishes Position in ServiceNow (NOW) Following Attractive Valuation Pullback",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/baron-fund-reestablishes-position-servicenow-164101736.html?.tsrc=rss",
+          "title": "ServiceNow, Amazon Expand AI Agent Monitoring Partnership",
+          "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-amazon-expand-ai-agent-183712772.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-11-27T16:41:01.000Z"
+          "at": "2026-12-01T18:37:12.000Z"
         },
         {
-          "title": "ServiceNow vs. Synopsys: Which Technology Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/11/27/servicenow-vs-synopsys-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+          "title": "ServiceNow (NOW) Integrates Pay Transparency Compliance Into HR Workflows",
+          "link": "https://finance.yahoo.com/technology/articles/servicenow-now-integrates-pay-transparency-180724212.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-01T18:07:24.000Z"
+        },
+        {
+          "title": "ServiceNow brings real-time governance and management to AI agents built on AWS",
+          "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-brings-real-time-governance-163000141.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-01T16:30:00.000Z"
+        },
+        {
+          "title": "Datadog vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/01/datadog-vs-servicenow-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
           "source": "fool.com",
-          "at": "2026-11-27T15:56:04.000Z"
+          "at": "2026-12-01T14:40:02.000Z"
         },
         {
-          "title": "ServiceNow (NOW) Down 16% Since Last Earnings Report: Can It Rebound?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-down-16-since-153017193.html?.tsrc=rss",
+          "title": "Artificial Intelligence (AI) for Customer Service Market Report 2026 | Capture the $51.21B Market by 2030 as Microsoft, IBM, Oracle, Salesforce and ServiceNow Scale Generative AI",
+          "link": "https://finance.yahoo.com/technology/ai/articles/artificial-intelligence-ai-customer-market-142800267.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-11-27T15:30:17.000Z"
+          "at": "2026-12-01T14:28:00.000Z"
         }
       ],
       "actions": []
