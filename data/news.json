@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-05T15:07:35.902Z",
+  "at": "2026-12-05T23:46:24.975Z",
   "market": {
     "IN": [
       {
@@ -276,34 +276,34 @@
     "MSFT": {
       "news": [
         {
-          "title": "3 Reasons Microsoft Could Be a Millionaire-Maker Stock -- and 1 Reason It Might Not",
-          "link": "https://www.fool.com/investing/2026/12/05/3-reasons-stock-could-be-a-millionaire-maker-stock-and-1-reason-it-might-not/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-05T13:25:02.000Z"
-        },
-        {
-          "title": "Get your cash out of US banks now and change passwords quickly, warns Yang: ‘Rolling outages’ are coming",
-          "link": "https://finance.yahoo.com/markets/crypto/articles/cash-us-banks-now-change-131500058.html?.tsrc=rss",
+          "title": "Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment",
+          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-deepens-ai-tie-210829951.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-05T13:15:00.000Z"
+          "at": "2026-12-05T21:08:29.000Z"
         },
         {
-          "title": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me.",
-          "link": "https://www.fool.com/investing/2026/12/05/adobe-and-microsoft-both-have-to-answer-anthropic-only-1-looks-well-protected-to-me/?.tsrc=rss",
+          "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+          "link": "https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/?.tsrc=rss",
           "source": "fool.com",
-          "at": "2026-12-05T06:13:02.000Z"
+          "at": "2026-12-05T20:19:47.000Z"
         },
         {
-          "title": "The Vineland Lawsuit Targets 62 Gas Generators. Bloom Energy’s 328 MW of Fuel Cells Replace Them",
-          "link": "https://www.tikr.com/blog/the-vineland-lawsuit-targets-62-gas-generators-bloom-energys-328-mw-of-fuel-cells-replace-them?ref=yahoofinance&tlnk=yf-261205-jmj48p22&.tsrc=rss",
+          "title": "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
+          "link": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346&.tsrc=rss",
           "source": "tikr.com",
-          "at": "2026-12-05T04:11:40.000Z"
+          "at": "2026-12-05T19:35:26.000Z"
         },
         {
-          "title": "Vineland Residents Sued Over “62 Gas Generators.” Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
-          "link": "https://www.tikr.com/blog/vineland-residents-sued-over-62-gas-generators-nebius-has-a-17-4-billion-microsoft-deal-riding-on-the-site?ref=yahoofinance&tlnk=yf-261205-7wj456q2&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-05T03:24:51.000Z"
+          "title": "Microsoft Stock Just Had Its Worst Week Since March 2020",
+          "link": "https://247wallst.com/investing/2026/12/05/microsoft-stock-just-had-its-worst-week-since-march-2020/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-12-05T17:03:36.000Z"
+        },
+        {
+          "title": "Prediction: This Will Be Microsoft's Stock Price by the End of 2027",
+          "link": "https://www.fool.com/investing/2026/12/05/prediction-this-will-be-microsoft-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-05T16:47:02.000Z"
         }
       ],
       "actions": [
@@ -323,6 +323,12 @@
     },
     "AMZN": {
       "news": [
+        {
+          "title": "Amazon makes returns harder for customers",
+          "link": "https://www.thestreet.com/retail/amazon-makes-returns-harder-for-customers?.tsrc=rss",
+          "source": "thestreet.com",
+          "at": "2026-12-05T17:03:00.000Z"
+        },
         {
           "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
           "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
@@ -346,12 +352,6 @@
           "link": "https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/?.tsrc=rss",
           "source": "fool.com",
           "at": "2026-12-05T07:50:02.000Z"
-        },
-        {
-          "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
-          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY?.tsrc=rss",
-          "source": "stocktwits.com",
-          "at": "2026-12-05T03:59:12.000Z"
         }
       ],
       "actions": []
