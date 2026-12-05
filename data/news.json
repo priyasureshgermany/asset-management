@@ -1,61 +1,61 @@
 {
-  "at": "2026-12-05T05:49:01.639Z",
+  "at": "2026-12-05T15:07:35.902Z",
   "market": {
     "IN": [
+      {
+        "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms",
+        "source": "Economic Times",
+        "at": "2026-12-05T11:35:02.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "Wall Street's big money-makers: These 11 S&P 500 stocks deliver up to 759% returns in 2026",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms",
+        "source": "Economic Times",
+        "at": "2026-12-05T09:34:37.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
+        "source": "Economic Times",
+        "at": "2026-12-05T07:34:33.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
+        "source": "Economic Times",
+        "at": "2026-12-05T07:27:14.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms",
+        "source": "Economic Times",
+        "at": "2026-12-05T06:07:39.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "Natural gas remains range-bound despite seasonal demand surge",
+        "link": "https://economictimes.indiatimes.com/markets/commodities/news/natural-gas-remains-range-bound-despite-seasonal-demand-surge/articleshow/136472420.cms",
+        "source": "Economic Times",
+        "at": "2026-12-05T06:02:27.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/lg-electronics-dr-lal-pathlabs-among-7-mid-and-small-cap-stocks-axis-securities-is-bullish-on-with-up-to-31-upside-do-you-own-any/slideshow/136472185.cms",
+        "source": "Economic Times",
+        "at": "2026-12-05T05:29:46.000Z",
+        "market": "Indian markets"
+      },
       {
         "title": "In the wreckage of crypto, a warning for Wall Street’s tech boom",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms",
         "source": "Economic Times",
         "at": "2026-12-05T05:07:39.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Wall Street’s 23-hour trading shift: What it means for investors and the risks ahead",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-23-hour-trading-shift-what-it-means-for-investors-and-the-risks-ahead/slideshow/136471294.cms",
-        "source": "Economic Times",
-        "at": "2026-12-05T04:45:41.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Sebi's new CAS rules kick in December 7: Here's what F&O traders should know",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebis-new-cas-rules-kick-in-december-7-heres-what-fampo-traders-should-know/slideshow/136471127.cms",
-        "source": "Economic Times",
-        "at": "2026-12-05T04:34:46.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Fed rate hike seen next week, with two on tap in 2027",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
-        "source": "Economic Times",
-        "at": "2026-12-05T03:54:16.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "5 world market themes for the week ahead",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/5-world-market-themes-for-the-week-ahead/articleshow/136470268.cms",
-        "source": "Economic Times",
-        "at": "2026-12-05T03:53:00.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
-        "source": "Economic Times",
-        "at": "2026-12-05T03:47:38.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Wall Street Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms",
-        "source": "Economic Times",
-        "at": "2026-12-05T03:43:11.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
-        "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings/articleshow/136465364.cms",
-        "source": "Economic Times",
-        "at": "2026-12-04T20:45:00.000Z",
         "market": "Indian markets"
       }
     ],
@@ -149,14 +149,7 @@
       ]
     },
     "IRCTC.NS": {
-      "news": [
-        {
-          "title": "What Investors Overlooked Before IRCTC Slid",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-overlooked-irctc-slid-100739966.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-28T10:07:39.000Z"
-        }
-      ],
+      "news": [],
       "actions": [
         {
           "kind": "dividend",
@@ -189,14 +182,7 @@
       ]
     },
     "IOC.NS": {
-      "news": [
-        {
-          "title": "Indian Oil Stock And Dividend Yield In Focus After Dangote Refinery IPO",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/indian-oil-stock-dividend-yield-081203063.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-11-28T08:12:03.000Z"
-        }
-      ],
+      "news": [],
       "actions": [
         {
           "kind": "dividend",
@@ -290,34 +276,34 @@
     "MSFT": {
       "news": [
         {
-          "title": "OpenAI's miss exposes the AI trade's concentration problem",
-          "link": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-04T22:11:48.000Z"
+          "title": "3 Reasons Microsoft Could Be a Millionaire-Maker Stock -- and 1 Reason It Might Not",
+          "link": "https://www.fool.com/investing/2026/12/05/3-reasons-stock-could-be-a-millionaire-maker-stock-and-1-reason-it-might-not/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-05T13:25:02.000Z"
         },
         {
-          "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
-          "link": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
+          "title": "Get your cash out of US banks now and change passwords quickly, warns Yang: ‘Rolling outages’ are coming",
+          "link": "https://finance.yahoo.com/markets/crypto/articles/cash-us-banks-now-change-131500058.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-04T22:35:00.000Z"
+          "at": "2026-12-05T13:15:00.000Z"
         },
         {
-          "title": "Microsoft’s (MSFT) Cloud Momentum Appears Priced In for 2027",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-04T21:16:00.000Z"
+          "title": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me.",
+          "link": "https://www.fool.com/investing/2026/12/05/adobe-and-microsoft-both-have-to-answer-anthropic-only-1-looks-well-protected-to-me/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-05T06:13:02.000Z"
         },
         {
-          "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-203842267.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-04T20:38:42.000Z"
+          "title": "The Vineland Lawsuit Targets 62 Gas Generators. Bloom Energy’s 328 MW of Fuel Cells Replace Them",
+          "link": "https://www.tikr.com/blog/the-vineland-lawsuit-targets-62-gas-generators-bloom-energys-328-mw-of-fuel-cells-replace-them?ref=yahoofinance&tlnk=yf-261205-jmj48p22&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-05T04:11:40.000Z"
         },
         {
-          "title": "Bill Gates Drops Sobering Prediction About American Jobs",
-          "link": "https://finance.yahoo.com/technology/ai/articles/bill-gates-drops-sobering-prediction-201520027.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-04T20:15:20.000Z"
+          "title": "Vineland Residents Sued Over “62 Gas Generators.” Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
+          "link": "https://www.tikr.com/blog/vineland-residents-sued-over-62-gas-generators-nebius-has-a-17-4-billion-microsoft-deal-riding-on-the-site?ref=yahoofinance&tlnk=yf-261205-7wj456q2&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-05T03:24:51.000Z"
         }
       ],
       "actions": [
@@ -338,46 +324,40 @@
     "AMZN": {
       "news": [
         {
-          "title": "OpenAI's miss exposes the AI trade's concentration problem",
-          "link": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html?.tsrc=rss",
+          "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+          "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-05T14:21:02.000Z"
+        },
+        {
+          "title": "Netflix vs. Amazon: Which Stock Holds Up Better If Streaming Growth Keeps Slowing?",
+          "link": "https://www.fool.com/investing/2026/12/05/netflix-vs-amazon-which-stock-holds-up-better-if-streaming-growth-keeps-slowing/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-05T11:37:02.000Z"
+        },
+        {
+          "title": "310,000 refugees in jobs since 2022: How Chobani founder’s Tent network made the case to employers",
+          "link": "https://finance.yahoo.com/small-business/articles/310-000-refugees-jobs-since-111500152.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-04T22:11:48.000Z"
+          "at": "2026-12-05T11:15:00.000Z"
+        },
+        {
+          "title": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
+          "link": "https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-05T07:50:02.000Z"
         },
         {
           "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
           "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY?.tsrc=rss",
           "source": "stocktwits.com",
           "at": "2026-12-05T03:59:12.000Z"
-        },
-        {
-          "title": "Why Amazon fits this portfolio manager's defensive strategy",
-          "link": "https://www.thestreet.com/investing/why-amazon-and-ferguson-fit-this-portfolio-managers-defensive-strategy?.tsrc=rss",
-          "source": "thestreet.com",
-          "at": "2026-12-05T01:25:19.000Z"
-        },
-        {
-          "title": "Post-AI Encryption: What the Federal Warning Means for Your Organization, and What to Do First",
-          "link": "https://finance.yahoo.com/technology/ai/articles/post-ai-encryption-federal-warning-223500857.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-04T22:35:00.000Z"
-        },
-        {
-          "title": "How to Play AMZN Stock as Amazon Rolls Out Project C2",
-          "link": "https://www.barchart.com/story/news/9148379/how-to-play-amzn-stock-as-amazon-rolls-out-project-c2?.tsrc=rss",
-          "source": "barchart.com",
-          "at": "2026-12-04T21:55:19.000Z"
         }
       ],
       "actions": []
     },
     "NDAQ": {
       "news": [
-        {
-          "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-          "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-04T15:17:28.000Z"
-        },
         {
           "title": "Update: Nasdaq Charged $8 Million Civil Penalty by US SEC for Not Complying With Listing Rules for Microcap IPOs",
           "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-charged-8-million-civil-172356017.html?.tsrc=rss",
@@ -389,6 +369,12 @@
           "link": "https://www.barchart.com/story/news/9142775/dear-nasdaq-stock-fans-mark-your-calendars-for-december-6?.tsrc=rss",
           "source": "barchart.com",
           "at": "2026-12-04T15:51:10.000Z"
+        },
+        {
+          "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+          "link": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-04T15:17:28.000Z"
         },
         {
           "title": "Nasdaq Charged $8 Million Civil Penalty by US SEC for Not Complying With Listing Rules for Microcap IPOs",
