@@ -1,7 +1,21 @@
 {
-  "at": "2026-12-05T23:46:24.975Z",
+  "at": "2026-12-06T05:34:33.102Z",
   "market": {
     "IN": [
+      {
+        "title": "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms",
+        "source": "Economic Times",
+        "at": "2026-12-06T04:30:00.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "Empower India among 4 penny stocks that crashed up to 71% in six months",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms",
+        "source": "Economic Times",
+        "at": "2026-12-06T04:27:33.000Z",
+        "market": "Indian markets"
+      },
       {
         "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms",
@@ -42,20 +56,6 @@
         "link": "https://economictimes.indiatimes.com/markets/commodities/news/natural-gas-remains-range-bound-despite-seasonal-demand-surge/articleshow/136472420.cms",
         "source": "Economic Times",
         "at": "2026-12-05T06:02:27.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/lg-electronics-dr-lal-pathlabs-among-7-mid-and-small-cap-stocks-axis-securities-is-bullish-on-with-up-to-31-upside-do-you-own-any/slideshow/136472185.cms",
-        "source": "Economic Times",
-        "at": "2026-12-05T05:29:46.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "In the wreckage of crypto, a warning for Wall Street’s tech boom",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms",
-        "source": "Economic Times",
-        "at": "2026-12-05T05:07:39.000Z",
         "market": "Indian markets"
       }
     ],
@@ -276,6 +276,18 @@
     "MSFT": {
       "news": [
         {
+          "title": "Bill Gates Just Warned AI Will Erase Jobs. His Foundation Sold Its Last Microsoft Share, and Garbage Trucks Now Pay Him and the Foundation About $1 Million a Day",
+          "link": "https://247wallst.com/investing/2026/12/05/bill-gates-just-warned-ai-will-erase-jobs-his-foundation-sold-its-last-microsoft-share-and-garbage-trucks-now-pay-him-and-the-foundation-about-1-million-a-day/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-12-06T02:47:00.000Z"
+        },
+        {
+          "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+          "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+          "source": "thestreet.com",
+          "at": "2026-12-06T02:03:00.000Z"
+        },
+        {
           "title": "Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment",
           "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-deepens-ai-tie-210829951.html?.tsrc=rss",
           "source": "finance.yahoo.com",
@@ -292,18 +304,6 @@
           "link": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346&.tsrc=rss",
           "source": "tikr.com",
           "at": "2026-12-05T19:35:26.000Z"
-        },
-        {
-          "title": "Microsoft Stock Just Had Its Worst Week Since March 2020",
-          "link": "https://247wallst.com/investing/2026/12/05/microsoft-stock-just-had-its-worst-week-since-march-2020/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-05T17:03:36.000Z"
-        },
-        {
-          "title": "Prediction: This Will Be Microsoft's Stock Price by the End of 2027",
-          "link": "https://www.fool.com/investing/2026/12/05/prediction-this-will-be-microsoft-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-05T16:47:02.000Z"
         }
       ],
       "actions": [
@@ -324,34 +324,34 @@
     "AMZN": {
       "news": [
         {
-          "title": "Amazon makes returns harder for customers",
-          "link": "https://www.thestreet.com/retail/amazon-makes-returns-harder-for-customers?.tsrc=rss",
+          "title": "Bank of America delivers a clear 2027 message on Amazon stock",
+          "link": "https://www.thestreet.com/investing/stocks/bank-of-america-amazon-stock-2027-outlook?.tsrc=rss",
           "source": "thestreet.com",
-          "at": "2026-12-05T17:03:00.000Z"
+          "at": "2026-12-06T02:37:00.000Z"
+        },
+        {
+          "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+          "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+          "source": "thestreet.com",
+          "at": "2026-12-06T02:03:00.000Z"
         },
         {
           "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
           "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
           "source": "fool.com",
-          "at": "2026-12-05T14:21:02.000Z"
+          "at": "2026-12-05T23:40:01.000Z"
         },
         {
-          "title": "Netflix vs. Amazon: Which Stock Holds Up Better If Streaming Growth Keeps Slowing?",
-          "link": "https://www.fool.com/investing/2026/12/05/netflix-vs-amazon-which-stock-holds-up-better-if-streaming-growth-keeps-slowing/?.tsrc=rss",
+          "title": "Celsius vs. On: Which Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/05/celsius-vs-on-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
           "source": "fool.com",
-          "at": "2026-12-05T11:37:02.000Z"
+          "at": "2026-12-05T23:35:53.000Z"
         },
         {
-          "title": "310,000 refugees in jobs since 2022: How Chobani founder’s Tent network made the case to employers",
-          "link": "https://finance.yahoo.com/small-business/articles/310-000-refugees-jobs-since-111500152.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-05T11:15:00.000Z"
-        },
-        {
-          "title": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
-          "link": "https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-05T07:50:02.000Z"
+          "title": "Amazon makes returns harder for customers",
+          "link": "https://www.thestreet.com/retail/amazon-makes-returns-harder-for-customers?.tsrc=rss",
+          "source": "thestreet.com",
+          "at": "2026-12-05T17:03:00.000Z"
         }
       ],
       "actions": []
