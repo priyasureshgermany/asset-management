@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-06T15:08:01.486Z",
+  "at": "2026-12-06T23:51:58.063Z",
   "market": {
     "IN": [
       {
@@ -276,34 +276,34 @@
     "MSFT": {
       "news": [
         {
+          "title": "Microsoft And 2 Top Undervalued Stocks To Watch",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-2-top-undervalued-stocks-231517141.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-06T23:15:17.000Z"
+        },
+        {
+          "title": "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
+          "link": "https://247wallst.com/investing/2026/12/06/billionaire-louis-bacons-moore-capital-opened-a-206-million-meta-stake-and-raised-its-microsoft-shares-710-9/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-12-06T17:33:59.000Z"
+        },
+        {
+          "title": "Satya Nadella Says Copilot Fusion Leads Coding Agents at “Up to 67% Lower Cost per Task.” A Warning for Anthropic’s Claude Code",
+          "link": "https://www.tikr.com/blog/satya-nadella-says-copilot-fusion-leads-coding-agents-at-up-to-67-lower-cost-per-task-a-warning-for-anthropics-claude-code?ref=yahoofinance&tlnk=yf-261206-6784pm6x&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-06T16:51:49.000Z"
+        },
+        {
+          "title": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
+          "link": "https://www.tikr.com/blog/microsoft-trades-at-18x-and-apple-at-33x-bloomberg-intelligence-says-the-delta-is-just-too-wide?ref=yahoofinance&tlnk=yf-261206-wvq3mm9f&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-06T16:36:52.000Z"
+        },
+        {
           "title": "OpenAI’s CFO Annualized Its Ad Revenue Off “One Day.” That’s a Problem for Microsoft’s Biggest AI Stake",
           "link": "https://www.tikr.com/blog/openais-cfo-annualized-its-ad-revenue-off-one-day-thats-a-problem-for-microsofts-biggest-ai-stake?ref=yahoofinance&tlnk=yf-261206-h54f5vcx&.tsrc=rss",
           "source": "tikr.com",
           "at": "2026-12-06T08:54:50.000Z"
-        },
-        {
-          "title": "Bill Gates Just Warned AI Will Erase Jobs. His Foundation Sold Its Last Microsoft Share, and Garbage Trucks Now Pay Him and the Foundation About $1 Million a Day",
-          "link": "https://247wallst.com/investing/2026/12/05/bill-gates-just-warned-ai-will-erase-jobs-his-foundation-sold-its-last-microsoft-share-and-garbage-trucks-now-pay-him-and-the-foundation-about-1-million-a-day/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-06T02:47:00.000Z"
-        },
-        {
-          "title": "Apple, Google and Microsoft issue a rare warning on encryption",
-          "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
-          "source": "thestreet.com",
-          "at": "2026-12-06T02:03:00.000Z"
-        },
-        {
-          "title": "Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment",
-          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-deepens-ai-tie-210829951.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-05T21:08:29.000Z"
-        },
-        {
-          "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-          "link": "https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-05T20:19:47.000Z"
         }
       ],
       "actions": [
@@ -324,34 +324,34 @@
     "AMZN": {
       "news": [
         {
+          "title": "Walmart Says Instant Checkout Converted at “Roughly a Third” the Rate of Its Site. Amazon Was Right to Block Bots",
+          "link": "https://www.tikr.com/blog/walmart-says-instant-checkout-converted-at-roughly-a-third-the-rate-of-its-site-amazon-was-right-to-block-bots?ref=yahoofinance&tlnk=yf-261206-7crq5597&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-06T23:05:21.000Z"
+        },
+        {
+          "title": "Harvard finds just 2.9% of Americans pay for AI, and the biggest providers keep fewer than half their subscribers a year",
+          "link": "https://finance.yahoo.com/technology/ai/articles/harvard-finds-just-2-9-161227420.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-06T16:12:27.000Z"
+        },
+        {
+          "title": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
+          "link": "https://www.tikr.com/blog/aws-ceo-sees-50-to-90-of-workloads-on-open-weights-models-thats-good-news-for-amazon-and-alphabet?ref=yahoofinance&tlnk=yf-261206-rhcxw6h5&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-06T15:21:21.000Z"
+        },
+        {
+          "title": "Wealth Tax Debate Puts Amazon Stock And Consumer Discretionary Spending In Focus",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wealth-tax-debate-puts-amazon-150928610.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-06T15:09:28.000Z"
+        },
+        {
           "title": "Tech Sell-Off: The 1 \"Magnificent Seven\" Stock Most Likely to Double by 2030",
           "link": "https://www.fool.com/investing/2026/12/06/tech-sell-off-the-1-magnificent-seven-stock-most-likely-to-double-by-2030/?.tsrc=rss",
           "source": "fool.com",
           "at": "2026-12-06T14:50:02.000Z"
-        },
-        {
-          "title": "Jeff Bezos Sold Amazon Stock on the Day of Its 2026 High. His Stake Has Lost $26 Billion Since",
-          "link": "https://www.tikr.com/blog/jeff-bezos-sold-amazon-stock-on-the-day-of-its-2026-high-his-stake-has-lost-26-billion-since?ref=yahoofinance&tlnk=yf-261206-vwcvm4gc&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-06T13:51:00.000Z"
-        },
-        {
-          "title": "Walmart's E-Commerce Is Growing Faster Than Amazon's. Is It the Better Buy for the Holiday Season?",
-          "link": "https://www.fool.com/investing/2026/12/06/walmart-s-e-commerce-is-growing-faster-than-amazon-s-is-it-the-better-buy-for-the-holiday-season/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-06T13:10:02.000Z"
-        },
-        {
-          "title": "With ULA and Blue Origin Grounded, Can Europe Save Amazon's LEO Satellite Plans?",
-          "link": "https://www.fool.com/investing/2026/12/06/ula-and-blue-origin-grounded-can-europe-save-amazon-leo-satellite-plans/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-06T10:25:02.000Z"
-        },
-        {
-          "title": "Bank of America delivers a clear 2027 message on Amazon stock",
-          "link": "https://www.thestreet.com/investing/stocks/bank-of-america-amazon-stock-2027-outlook?.tsrc=rss",
-          "source": "thestreet.com",
-          "at": "2026-12-06T02:37:00.000Z"
         }
       ],
       "actions": []
