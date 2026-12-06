@@ -1,7 +1,35 @@
 {
-  "at": "2026-12-06T05:34:33.102Z",
+  "at": "2026-12-06T15:08:01.486Z",
   "market": {
     "IN": [
+      {
+        "title": "Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/bharti-airtel-eternal-among-8-largecap-stocks-axis-securities-sees-rising-up-to-23/slideshow/136496576.cms",
+        "source": "Economic Times",
+        "at": "2026-12-06T08:49:50.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
+        "source": "Economic Times",
+        "at": "2026-12-06T07:51:41.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "2026 in crypto: What changed, what held up, and the road ahead for India",
+        "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/2026-in-crypto-what-changed-what-held-up-and-the-road-ahead-for-india/articleshow/136495657.cms",
+        "source": "Economic Times",
+        "at": "2026-12-06T07:43:04.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "Bitcoin plunges below $42,000 for the first time in 3 years on AI-driven encryption fears",
+        "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms",
+        "source": "Economic Times",
+        "at": "2026-12-06T04:40:14.000Z",
+        "market": "Indian markets"
+      },
       {
         "title": "Wall Street's 23-hour trading shift: Opportunity or a risky bet?",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms",
@@ -28,34 +56,6 @@
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms",
         "source": "Economic Times",
         "at": "2026-12-05T09:34:37.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
-        "source": "Economic Times",
-        "at": "2026-12-05T07:34:33.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
-        "source": "Economic Times",
-        "at": "2026-12-05T07:27:14.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms",
-        "source": "Economic Times",
-        "at": "2026-12-05T06:07:39.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Natural gas remains range-bound despite seasonal demand surge",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/natural-gas-remains-range-bound-despite-seasonal-demand-surge/articleshow/136472420.cms",
-        "source": "Economic Times",
-        "at": "2026-12-05T06:02:27.000Z",
         "market": "Indian markets"
       }
     ],
@@ -276,6 +276,12 @@
     "MSFT": {
       "news": [
         {
+          "title": "OpenAI’s CFO Annualized Its Ad Revenue Off “One Day.” That’s a Problem for Microsoft’s Biggest AI Stake",
+          "link": "https://www.tikr.com/blog/openais-cfo-annualized-its-ad-revenue-off-one-day-thats-a-problem-for-microsofts-biggest-ai-stake?ref=yahoofinance&tlnk=yf-261206-h54f5vcx&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-06T08:54:50.000Z"
+        },
+        {
           "title": "Bill Gates Just Warned AI Will Erase Jobs. His Foundation Sold Its Last Microsoft Share, and Garbage Trucks Now Pay Him and the Foundation About $1 Million a Day",
           "link": "https://247wallst.com/investing/2026/12/05/bill-gates-just-warned-ai-will-erase-jobs-his-foundation-sold-its-last-microsoft-share-and-garbage-trucks-now-pay-him-and-the-foundation-about-1-million-a-day/?.tsrc=rss",
           "source": "247wallst.com",
@@ -298,12 +304,6 @@
           "link": "https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/?.tsrc=rss",
           "source": "fool.com",
           "at": "2026-12-05T20:19:47.000Z"
-        },
-        {
-          "title": "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
-          "link": "https://www.tikr.com/blog/oracle-broadcom-and-microsoft-fell-after-openais-reported-revenue-miss-how-safe-are-their-dividends?ref=yahoofinancedividend&tlnk=yf-261205-f422m346&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-05T19:35:26.000Z"
         }
       ],
       "actions": [
@@ -324,34 +324,34 @@
     "AMZN": {
       "news": [
         {
+          "title": "Tech Sell-Off: The 1 \"Magnificent Seven\" Stock Most Likely to Double by 2030",
+          "link": "https://www.fool.com/investing/2026/12/06/tech-sell-off-the-1-magnificent-seven-stock-most-likely-to-double-by-2030/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-06T14:50:02.000Z"
+        },
+        {
+          "title": "Jeff Bezos Sold Amazon Stock on the Day of Its 2026 High. His Stake Has Lost $26 Billion Since",
+          "link": "https://www.tikr.com/blog/jeff-bezos-sold-amazon-stock-on-the-day-of-its-2026-high-his-stake-has-lost-26-billion-since?ref=yahoofinance&tlnk=yf-261206-vwcvm4gc&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-06T13:51:00.000Z"
+        },
+        {
+          "title": "Walmart's E-Commerce Is Growing Faster Than Amazon's. Is It the Better Buy for the Holiday Season?",
+          "link": "https://www.fool.com/investing/2026/12/06/walmart-s-e-commerce-is-growing-faster-than-amazon-s-is-it-the-better-buy-for-the-holiday-season/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-06T13:10:02.000Z"
+        },
+        {
+          "title": "With ULA and Blue Origin Grounded, Can Europe Save Amazon's LEO Satellite Plans?",
+          "link": "https://www.fool.com/investing/2026/12/06/ula-and-blue-origin-grounded-can-europe-save-amazon-leo-satellite-plans/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-06T10:25:02.000Z"
+        },
+        {
           "title": "Bank of America delivers a clear 2027 message on Amazon stock",
           "link": "https://www.thestreet.com/investing/stocks/bank-of-america-amazon-stock-2027-outlook?.tsrc=rss",
           "source": "thestreet.com",
           "at": "2026-12-06T02:37:00.000Z"
-        },
-        {
-          "title": "Apple, Google and Microsoft issue a rare warning on encryption",
-          "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
-          "source": "thestreet.com",
-          "at": "2026-12-06T02:03:00.000Z"
-        },
-        {
-          "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
-          "link": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-05T23:40:01.000Z"
-        },
-        {
-          "title": "Celsius vs. On: Which Stock Is a Better Buy for 2027?",
-          "link": "https://www.fool.com/coverage/better-buy/2026/12/05/celsius-vs-on-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-05T23:35:53.000Z"
-        },
-        {
-          "title": "Amazon makes returns harder for customers",
-          "link": "https://www.thestreet.com/retail/amazon-makes-returns-harder-for-customers?.tsrc=rss",
-          "source": "thestreet.com",
-          "at": "2026-12-05T17:03:00.000Z"
         }
       ],
       "actions": []
