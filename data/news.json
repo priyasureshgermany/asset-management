@@ -1,7 +1,42 @@
 {
-  "at": "2026-12-12T17:40:45.290Z",
+  "at": "2026-12-13T07:16:59.159Z",
   "market": {
     "IN": [
+      {
+        "title": "Up to 99% CAGR in 5 years. Here are the market's 10 fastest wealth creators from 2021-2026",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/slideshow/136695733.cms",
+        "source": "Economic Times",
+        "at": "2026-12-13T06:22:35.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "MSEDCL IPO may usher in new phase for state-owned power utilities in capital markets: Experts",
+        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms",
+        "source": "Economic Times",
+        "at": "2026-12-13T06:04:56.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
+        "source": "Economic Times",
+        "at": "2026-12-13T06:01:25.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "India’s $814 billion stock market rebound faces major tests in 2027",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/india-814-billion-stock-market-050218210.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "at": "2026-12-13T05:02:18.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "4 penny stocks plunge up to 73% in six months",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-73-in-six-months/slideshow/136694051.cms",
+        "source": "Economic Times",
+        "at": "2026-12-13T04:37:57.000Z",
+        "market": "Indian markets"
+      },
       {
         "title": "Titan Company to raise Rs 2,500 crore through NCDs",
         "link": "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms",
@@ -21,41 +56,6 @@
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms",
         "source": "Economic Times",
         "at": "2026-12-12T09:50:34.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "10 stocks that delivered the most consistent returns over 5 years, with up to 58% CAGR",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/10-stocks-that-delivered-the-most-consistent-returns-over-5-years-with-up-to-58-cagr/slideshow/136677579.cms",
-        "source": "Economic Times",
-        "at": "2026-12-12T09:39:55.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Stock Watch: 5 unique stocks held by a single mutual fund in November gain up to 119% in FY27",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/stock-watch-5-unique-stocks-held-by-a-single-mutual-fund-in-november-gain-up-to-119-in-fy27/slideshow/136677398.cms",
-        "source": "Economic Times",
-        "at": "2026-12-12T09:33:56.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "​Beyond the IPO buzz: How Eternal, Swiggy and 5 other new-age stocks fared since listing",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-ipo-buzz-how-eternal-swiggy-and-5-other-new-age-stocks-fared-since-listing/slideshow/136677261.cms",
-        "source": "Economic Times",
-        "at": "2026-12-12T09:22:41.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Concurrent Gainers: 7 stocks that gain for 5 days in a row",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-7-stocks-that-gain-for-5-days-in-a-row/slideshow/136676617.cms",
-        "source": "Economic Times",
-        "at": "2026-12-12T08:48:25.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Gold, Bitcoin, Nvidia & more: What Jefferies’ Chris Wood said in his latest GREED & fear report",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-bitcoin-nvidia-amp-more-what-jefferies-chris-wood-said-in-his-latest-greed-amp-fear-report/slideshow/136676067.cms",
-        "source": "Economic Times",
-        "at": "2026-12-12T08:14:26.000Z",
         "market": "Indian markets"
       }
     ],
@@ -254,34 +254,34 @@
     "MSFT": {
       "news": [
         {
-          "title": "Billionaire David Booth’s Dimensional Fund Advisors Reported a $551 Billion 13F Portfolio, Led by Nvidia, Apple and Microsoft",
-          "link": "https://247wallst.com/investing/2026/12/12/billionaire-david-booths-dimensional-fund-advisors-reported-a-551-billion-13f-portfolio-led-by-nvidia-apple-and-microsoft/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-12T15:37:41.000Z"
+          "title": "5 urgent governance challenges AI must answer",
+          "link": "https://finance.yahoo.com/technology/ai/articles/5-urgent-governance-challenges-ai-030446701.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-13T03:04:46.000Z"
         },
         {
-          "title": "Forget Microsoft: AMD Has More to Lose if OpenAI Is “the WeWork of AI”",
-          "link": "https://www.tikr.com/blog/forget-microsoft-amd-has-more-to-lose-if-openai-is-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261212-422487wr&.tsrc=rss",
+          "title": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI?",
+          "link": "https://www.tikr.com/blog/openai-and-anthropic-are-ibm-and-oracle-per-an-ai-startup-founder-so-who-becomes-the-microsoft-of-ai?ref=yahoofinance&tlnk=yf-261212-xj6pv35q&.tsrc=rss",
           "source": "tikr.com",
-          "at": "2026-12-12T15:26:54.000Z"
+          "at": "2026-12-13T00:20:34.000Z"
         },
         {
-          "title": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft",
-          "link": "https://www.tikr.com/blog/there-wasnt-supposed-to-be-any-interest-rate-sensitivity-to-ai-spending-a-fed-hike-could-say-otherwise-for-microsoft?ref=yahoofinance&tlnk=yf-261212-qq96m8rx&.tsrc=rss",
+          "title": "OpenAI Looks “More and More Like the WeWork of AI,” Says Gary Marcus. That’s a Big Problem for Microsoft",
+          "link": "https://www.tikr.com/blog/openai-looks-more-and-more-like-the-wework-of-ai-says-gary-marcus-thats-a-big-problem-for-microsoft?ref=yahoofinance&tlnk=yf-261212-x3mh85x2&.tsrc=rss",
           "source": "tikr.com",
-          "at": "2026-12-12T15:21:19.000Z"
+          "at": "2026-12-12T19:21:00.000Z"
         },
         {
-          "title": "Not Alphabet. Not Microsoft. Here’s My Top Cloud Stock for 2027.",
-          "link": "https://www.fool.com/investing/2026/12/12/not-alphabet-not-microsoft-here-s-my-top-cloud-stock-for-2027/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-12T15:20:02.000Z"
-        },
-        {
-          "title": "Investors Were Asked to “Suspend Our Collective Disbelief” on Hyperscaler Spending, per a Halftime Panelist. Now Microsoft Must Show Returns",
-          "link": "https://www.tikr.com/blog/investors-were-asked-to-suspend-our-collective-disbelief-on-hyperscaler-spending-per-a-halftime-panelist-now-microsoft-must-show-returns?ref=yahoofinance&tlnk=yf-261212-prh32973&.tsrc=rss",
+          "title": "Losing Control of AI Is “No Longer a Theoretical Risk,” Says Microsoft’s Brad Smith. Rules Are Coming for Microsoft Too",
+          "link": "https://www.tikr.com/blog/losing-control-of-ai-is-no-longer-a-theoretical-risk-says-microsofts-brad-smith-rules-are-coming-for-microsoft-too?ref=yahoofinance&tlnk=yf-261212-2f3xjf76&.tsrc=rss",
           "source": "tikr.com",
-          "at": "2026-12-12T14:20:20.000Z"
+          "at": "2026-12-12T19:20:43.000Z"
+        },
+        {
+          "title": "The AI boom’s debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion",
+          "link": "https://finance.yahoo.com/technology/ai/articles/ai-boom-debt-bonanza-drying-164900853.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-12T16:49:00.000Z"
         }
       ],
       "actions": [
@@ -301,6 +301,12 @@
     },
     "AMZN": {
       "news": [
+        {
+          "title": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
+          "link": "https://www.tikr.com/blog/nvidia-went-from-9-75-billion-in-profits-four-years-ago-to-about-120-billion-can-its-margins-hold?ref=yahoofinance&tlnk=yf-261212-44pvvvch&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-12T22:51:20.000Z"
+        },
         {
           "title": "Netflix Just Won the World Cup Rights for 2030 and 2034",
           "link": "https://247wallst.com/investing/2026/12/12/netflix-just-won-the-world-cup-rights-for-2030-and-2034/?.tsrc=rss",
@@ -324,12 +330,6 @@
           "link": "https://finance.yahoo.com/video/blasts-rip-major-serbian-explosives-143400030.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-12T14:34:00.000Z"
-        },
-        {
-          "title": "Acadia Energy And 2 Renewable Energy Stocks To Watch",
-          "link": "https://finance.yahoo.com/energy/articles/acadia-energy-2-renewable-energy-130928849.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-12T13:09:28.000Z"
         }
       ],
       "actions": []
@@ -385,6 +385,12 @@
     "NOW": {
       "news": [
         {
+          "title": "Adobe vs. ServiceNow: Which Software Stock Is a Better Buy for 2027?",
+          "link": "https://www.fool.com/coverage/better-buy/2026/12/12/adobe-vs-servicenow-which-software-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-12T20:26:31.000Z"
+        },
+        {
           "title": "ServiceNow Sinks 11% in a Week to a New 52-Week Low After Adobe’s Guide. Is the Selling Overdone?",
           "link": "https://www.tikr.com/blog/servicenow-sinks-11-in-a-week-to-a-new-52-week-low-after-adobes-guide-is-the-selling-overdone?ref=yahoofinance&tlnk=yf-261212-jrw74rj8&.tsrc=rss",
           "source": "tikr.com",
@@ -407,12 +413,6 @@
           "link": "https://247wallst.com/investing/2026/12/11/servicenow-dropped-nearly-40-over-3-months-this-analyst-predicts-130-gains-following-post-earnings-adjustments/?.tsrc=rss",
           "source": "247wallst.com",
           "at": "2026-12-11T15:45:44.000Z"
-        },
-        {
-          "title": "ServiceNow Has Lost 53% in a Year. Wells Fargo Still Sees $175",
-          "link": "https://www.tikr.com/blog/servicenow-has-lost-54-in-a-year-wells-fargo-still-sees-175?ref=yahoofinance&tlnk=yf-261211-xvfv6j9r&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-11T14:51:57.000Z"
         }
       ],
       "actions": []
