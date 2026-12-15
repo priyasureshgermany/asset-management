@@ -1,279 +1,279 @@
 {
-  "at": "2026-12-12T08:55:59.420Z",
+  "at": "2026-12-15T13:27:00.306Z",
   "fx": {
-    "EURINR": 99.638,
-    "EURUSD": 1.0791,
-    "EURSEK": 11.2675
+    "EURINR": 98.8147,
+    "EURUSD": 1.0735,
+    "EURSEK": 11.3479
   },
   "quotes": {
     "HDFCBANK.NS": {
-      "raw": 867.65,
+      "raw": 874.2,
       "currency": "INR",
       "name": "HDFC Bank Limited",
       "sector": "Financial Services",
       "in": {
-        "EUR": 8.71,
-        "INR": 867.65
+        "EUR": 8.85,
+        "INR": 874.2
       }
     },
     "BAJFINANCE.NS": {
-      "raw": 1096,
+      "raw": 1094.7,
       "currency": "INR",
       "name": "Bajaj Finance Limited",
       "sector": "Financial Services",
       "in": {
-        "EUR": 11,
-        "INR": 1096
+        "EUR": 11.08,
+        "INR": 1094.7
       }
     },
     "RELIANCE.NS": {
-      "raw": 1284.7,
+      "raw": 1271,
       "currency": "INR",
       "name": "Reliance Industries Limited",
       "sector": "Energy",
       "in": {
-        "EUR": 12.89,
-        "INR": 1284.7
+        "EUR": 12.86,
+        "INR": 1271
       }
     },
     "REDINGTON.NS": {
-      "raw": 310.85,
+      "raw": 307.65,
       "currency": "INR",
       "name": "Redington Limited",
       "sector": "Technology",
       "in": {
-        "EUR": 3.12,
-        "INR": 310.85
+        "EUR": 3.11,
+        "INR": 307.65
       }
     },
     "TCS.NS": {
-      "raw": 2646.6,
+      "raw": 2630,
       "currency": "INR",
       "name": "Tata Consultancy Services Limited",
       "sector": "Technology",
       "in": {
-        "EUR": 26.56,
-        "INR": 2646.6
+        "EUR": 26.62,
+        "INR": 2630
       }
     },
     "SBICARD.NS": {
-      "raw": 561.9,
+      "raw": 561,
       "currency": "INR",
       "name": "SBI Cards and Payment Services Limited",
       "sector": "Financial Services",
       "in": {
-        "EUR": 5.64,
-        "INR": 561.9
+        "EUR": 5.68,
+        "INR": 561
       }
     },
     "VEDL.NS": {
-      "raw": 233.99,
+      "raw": 230.59,
       "currency": "INR",
       "name": "Vedanta Limited",
       "sector": "Basic Materials",
       "in": {
-        "EUR": 2.35,
-        "INR": 233.99
+        "EUR": 2.33,
+        "INR": 230.59
       }
     },
     "IRCTC.NS": {
-      "raw": 440.4,
+      "raw": 442.05,
       "currency": "INR",
       "name": "Indian Railway Catering & Tourism Corporation Limited",
       "sector": "Consumer Cyclical",
       "in": {
-        "EUR": 4.42,
-        "INR": 440.4
+        "EUR": 4.47,
+        "INR": 442.05
       }
     },
     "VBL.NS": {
-      "raw": 418,
+      "raw": 413.7,
       "currency": "INR",
       "name": "Varun Beverages Limited",
       "sector": "Consumer Defensive",
       "in": {
-        "EUR": 4.2,
-        "INR": 418
+        "EUR": 4.19,
+        "INR": 413.7
       }
     },
     "BANDHANBNK.NS": {
-      "raw": 157.51,
+      "raw": 154.6,
       "currency": "INR",
       "name": "Bandhan Bank Limited",
       "sector": "Financial Services",
       "in": {
-        "EUR": 1.58,
-        "INR": 157.51
+        "EUR": 1.56,
+        "INR": 154.6
       }
     },
     "IDFCFIRSTB.NS": {
-      "raw": 83.83,
+      "raw": 82.2,
       "currency": "INR",
       "name": "IDFC First Bank Limited",
       "sector": "Financial Services",
       "in": {
-        "EUR": 0.84,
-        "INR": 83.83
+        "EUR": 0.83,
+        "INR": 82.2
       }
     },
     "HDFCLIFE.NS": {
-      "raw": 591.85,
+      "raw": 609.3,
       "currency": "INR",
       "name": "HDFC Life Insurance Company Limited",
       "sector": "Financial Services",
       "in": {
-        "EUR": 5.94,
-        "INR": 591.85
+        "EUR": 6.17,
+        "INR": 609.3
       }
     },
     "IOC.NS": {
-      "raw": 146.87,
+      "raw": 146.05,
       "currency": "INR",
       "name": "Indian Oil Corporation Limited",
       "sector": "Energy",
       "in": {
-        "EUR": 1.47,
-        "INR": 146.87
+        "EUR": 1.48,
+        "INR": 146.05
       }
     },
     "ITC.NS": {
-      "raw": 305.5,
+      "raw": 299.1,
       "currency": "INR",
       "name": "ITC Limited",
       "sector": "Consumer Defensive",
       "in": {
-        "EUR": 3.07,
-        "INR": 305.5
+        "EUR": 3.03,
+        "INR": 299.1
       }
     },
     "JIOFIN.NS": {
-      "raw": 213.1,
+      "raw": 212.45,
       "currency": "INR",
       "name": "Jio Financial Services Limited",
       "sector": "Financial Services",
       "in": {
-        "EUR": 2.14,
-        "INR": 213.1
+        "EUR": 2.15,
+        "INR": 212.45
       }
     },
     "KPITTECH.NS": {
-      "raw": 558.5,
+      "raw": 551.45,
       "currency": "INR",
       "name": "KPIT Technologies Limited",
       "sector": "Technology",
       "in": {
-        "EUR": 5.61,
-        "INR": 558.5
+        "EUR": 5.58,
+        "INR": 551.45
       }
     },
     "RECLTD.NS": {
-      "raw": 288.2,
+      "raw": 284.75,
       "currency": "INR",
       "name": "REC Limited",
       "sector": "Financial Services",
       "in": {
-        "EUR": 2.89,
-        "INR": 288.2
+        "EUR": 2.88,
+        "INR": 284.75
       }
     },
     "NIFTYBEES.NS": {
-      "raw": 295.95,
+      "raw": 295.81,
       "currency": "INR",
       "name": "Nippon India ETF Nifty 50 BeES",
       "sector": "Index",
       "in": {
-        "EUR": 2.97,
-        "INR": 295.95
+        "EUR": 2.99,
+        "INR": 295.81
       }
     },
     "BANKBEES.NS": {
-      "raw": 667.51,
+      "raw": 665.15,
       "currency": "INR",
       "name": "Nippon India ETF Nifty Bank BeES",
       "sector": "Index",
       "in": {
-        "EUR": 6.7,
-        "INR": 667.51
+        "EUR": 6.73,
+        "INR": 665.15
       }
     },
     "ITBEES.NS": {
-      "raw": 38.2,
+      "raw": 37.92,
       "currency": "INR",
       "name": "Nippon India ETF Nifty IT",
       "sector": "Index",
       "in": {
         "EUR": 0.38,
-        "INR": 38.2
+        "INR": 37.92
       }
     },
     "INTU": {
-      "raw": 277.49,
+      "raw": 276.06,
       "currency": "USD",
       "name": "Intuit Inc.",
       "sector": "Technology",
       "in": {
-        "EUR": 257.15,
-        "INR": 25621.86
+        "EUR": 257.16,
+        "INR": 25411.07
       }
     },
     "MSFT": {
-      "raw": 439.91,
+      "raw": 428.19,
       "currency": "USD",
       "name": "Microsoft Corporation",
       "sector": "Technology",
       "in": {
-        "EUR": 407.66,
-        "INR": 40618.81
+        "EUR": 398.87,
+        "INR": 39414.5
       }
     },
     "AMZN": {
-      "raw": 252.39,
+      "raw": 253.28,
       "currency": "USD",
       "name": "Amazon.com, Inc.",
       "sector": "Consumer Cyclical",
       "in": {
-        "EUR": 233.89,
-        "INR": 23304.27
+        "EUR": 235.94,
+        "INR": 23314.19
       }
     },
     "NDAQ": {
-      "raw": 111.33,
+      "raw": 109.37,
       "currency": "USD",
       "name": "Nasdaq, Inc.",
       "sector": "Financial Services",
       "in": {
-        "EUR": 103.17,
-        "INR": 10279.58
+        "EUR": 101.88,
+        "INR": 10067.41
       }
     },
     "NOW": {
-      "raw": 75.55,
+      "raw": 77.99,
       "currency": "USD",
       "name": "ServiceNow, Inc.",
       "sector": "Technology",
       "in": {
-        "EUR": 70.01,
-        "INR": 6975.86
+        "EUR": 72.65,
+        "INR": 7178.91
       }
     },
     "WKL.AS": {
-      "raw": 93.88,
+      "raw": 96.36,
       "currency": "EUR",
       "name": "Wolters Kluwer N.V.",
       "sector": "Industrials",
       "in": {
-        "EUR": 93.88,
-        "INR": 9354.02
+        "EUR": 96.36,
+        "INR": 9521.78
       }
     },
     "LIME.ST": {
-      "raw": 242,
+      "raw": 246,
       "currency": "SEK",
       "name": "Lime Technologies AB (publ)",
       "sector": "Technology",
       "in": {
-        "EUR": 21.48,
-        "INR": 2140
+        "EUR": 21.68,
+        "INR": 2142.11
       }
     }
   },
