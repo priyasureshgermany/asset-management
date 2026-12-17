@@ -1,7 +1,14 @@
 {
-  "at": "2026-12-16T19:15:18.938Z",
+  "at": "2026-12-17T01:41:07.315Z",
   "market": {
     "IN": [
+      {
+        "title": "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms",
+        "source": "Economic Times",
+        "at": "2026-12-17T00:53:03.000Z",
+        "market": "Indian markets"
+      },
       {
         "title": "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
         "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms",
@@ -50,13 +57,6 @@
         "source": "Economic Times",
         "at": "2026-12-16T13:24:33.000Z",
         "market": "Indian markets"
-      },
-      {
-        "title": "InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms",
-        "source": "Economic Times",
-        "at": "2026-12-16T13:21:47.000Z",
-        "market": "Indian markets"
       }
     ],
     "GLOBAL": [
@@ -75,7 +75,7 @@
         "market": "European markets"
       },
       {
-        "title": "Wall Street gains ground as influential tech stocks lead the market past a turbulent start",
+        "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
         "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-losses-major-042800009.html?.tsrc=rss",
         "source": "finance.yahoo.com",
         "at": "2026-12-16T04:28:00.000Z",
@@ -292,28 +292,28 @@
           "at": "2026-12-16T18:52:51.000Z"
         },
         {
-          "title": "Billionaire Tom James’s Raymond James Has $378 Billion Invested. These Are Its 3 Biggest Stocks",
-          "link": "https://247wallst.com/investing/2026/12/16/billionaire-tom-jamess-raymond-james-has-378-billion-invested-these-are-its-3-biggest-stocks/?.tsrc=rss",
+          "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
+          "link": "https://247wallst.com/investing/2026/12/16/microsoft-was-the-one-stock-retirees-never-worried-about-it-just-fell-23-in-six-weeks/?.tsrc=rss",
           "source": "247wallst.com",
-          "at": "2026-12-16T18:31:13.000Z"
+          "at": "2026-12-16T20:37:48.000Z"
         },
         {
-          "title": "Thrive Investigates More Than 70,000 Endpoints in Three Days to Protect Customers During NemesIIS Attacks",
-          "link": "https://finance.yahoo.com/technology/ai/articles/thrive-investigates-more-70-000-161000609.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-16T16:10:00.000Z"
+          "title": "Energy watchdog Ofgem targeted by cyber attack",
+          "link": "https://uk.finance.yahoo.com/news/energy-watchdog-ofgem-targeted-cyber-201540161.html?.tsrc=rss",
+          "source": "uk.finance.yahoo.com",
+          "at": "2026-12-16T20:15:40.000Z"
         },
         {
-          "title": "Oracle Resold Microsoft’s Returned GPUs at a “12% Premium.” Oracle’s OpenAI Risk Just Got Smaller",
-          "link": "https://www.tikr.com/blog/oracle-resold-microsofts-returned-gpus-at-a-12-premium-oracles-openai-risk-just-got-smaller?ref=yahoofinance&tlnk=yf-261216-vwf9r3cq&.tsrc=rss",
+          "title": "Microsoft’s Satya Nadella Just Poked a Hole in Wall Street’s Trillion-Dollar AI Spending Spree",
+          "link": "https://247wallst.com/investing/2026/12/16/microsofts-satya-nadella-just-poked-a-hole-in-wall-streets-trillion-dollar-ai-spending-spree/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-12-16T20:10:21.000Z"
+        },
+        {
+          "title": "S&P Tech Is “Supposed to Grow 44%” in Earnings Next Year, per CNBC’s Closing Bell. Can Nvidia, Microsoft Deliver?",
+          "link": "https://www.tikr.com/blog/sp-tech-is-supposed-to-grow-44-in-earnings-next-year-per-cnbcs-closing-bell-can-nvidia-microsoft-deliver?ref=yahoofinance&tlnk=yf-261216-qm95qh9j&.tsrc=rss",
           "source": "tikr.com",
-          "at": "2026-12-16T15:50:43.000Z"
-        },
-        {
-          "title": "Is Adobe Stock a Buy Under $200?",
-          "link": "https://247wallst.com/investing/2026/12/16/is-adobe-stock-a-buy-under-200/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-16T18:06:51.000Z"
+          "at": "2026-12-16T19:47:34.000Z"
         }
       ],
       "actions": [
@@ -334,34 +334,34 @@
     "AMZN": {
       "news": [
         {
-          "title": "Thirty-Minute Delivery Reaches 300 Cities as Retailers Head Into the Holiday Finish",
-          "link": "https://finance.yahoo.com/news/thirty-minute-delivery-reaches-300-183500405.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-16T18:35:00.000Z"
+          "title": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+          "link": "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-16T23:20:02.000Z"
         },
         {
-          "title": "Direxion Expands Its Defined Income Boost Suite to Nine ETFs",
-          "link": "https://finance.yahoo.com/markets/options/articles/direxion-expands-defined-income-boost-171900855.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-16T17:19:00.000Z"
+          "title": "NYC lawmakers blindsided by Amazon ultimatum on controversial delivery bill: source",
+          "link": "https://nypost.com/2026/12/16/business/nyc-lawmakers-blindsided-by-amazon-ultimatum-on-controversial-delivery-bill/?.tsrc=rss",
+          "source": "nypost.com",
+          "at": "2026-12-16T22:40:19.000Z"
         },
         {
-          "title": "STMicro Takes On Coherent and Lumentum With Amazon Laser Deal",
-          "link": "https://finance.yahoo.com/technology/articles/stmicro-takes-coherent-lumentum-amazon-171424615.html?.tsrc=rss",
+          "title": "Amazon showdown in NYC: online retailer sticks to exit threat",
+          "link": "https://finance.yahoo.com/economy/policy/articles/amazon-showdown-nyc-online-retailer-213218073.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-16T17:14:24.000Z"
+          "at": "2026-12-16T21:32:18.000Z"
         },
         {
-          "title": "Amazon Discontinuing Automated Bidding Feature",
-          "link": "https://www.mediapost.com/publications/article/420149/amazon-to-discontinue-an-automated-bidding-feature.html?.tsrc=rss",
-          "source": "mediapost.com",
-          "at": "2026-12-16T15:36:26.000Z"
+          "title": "STMicroelectronics Soars 10% on Second Multibillion-Dollar Amazon Laser Deal: “The Only Semiconductor Player Globally”",
+          "link": "https://www.tikr.com/blog/stmicroelectronics-soars-10-on-second-multibillion-dollar-amazon-laser-deal-the-only-semiconductor-player-globally?ref=yahoofinance&tlnk=yf-261216-pcxp93v9&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-16T21:02:31.000Z"
         },
         {
-          "title": "STMicroelectronics Stock Jumps on New Multibillion-Dollar AWS Deal",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/stmicroelectronics-stock-jumps-multibillion-dollar-175842953.html?.tsrc=rss",
+          "title": "Amazon Stocks Fall 1.31% as AWS Locks In AI Laser Supply With STMicroelectronics Warrants",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-fall-1-31-193748921.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-16T17:58:42.000Z"
+          "at": "2026-12-16T19:37:48.000Z"
         }
       ],
       "actions": []
@@ -417,6 +417,12 @@
     "NOW": {
       "news": [
         {
+          "title": "ServiceNow (NOW) Stock Sinks As Market Gains: What You Should Know",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-stock-sinks-market-214505500.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-16T21:45:05.000Z"
+        },
+        {
           "title": "Anthropic, Palo Alto Networks, Adobe, ServiceNow, and Databricks Lead Top Honors in Constellation Research's 2026 Enterprise Awards",
           "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-palo-alto-networks-adobe-170000714.html?.tsrc=rss",
           "source": "finance.yahoo.com",
@@ -439,12 +445,6 @@
           "link": "https://finance.yahoo.com/technology/ai/articles/bt-announced-uk-first-sovereign-110000417.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-16T11:00:00.000Z"
-        },
-        {
-          "title": "ServiceNow’s AI ACV Started “at a Billion” This Year and Is Headed for $1.7 Billion. Time to Buy?",
-          "link": "https://www.tikr.com/blog/servicenows-ai-acv-started-at-a-billion-this-year-and-is-headed-for-1-7-billion-time-to-buy?ref=yahoofinance&tlnk=yf-261216-phm7mchv&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-16T07:57:35.000Z"
         }
       ],
       "actions": []
