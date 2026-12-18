@@ -1,7 +1,14 @@
 {
-  "at": "2026-12-18T17:19:38.582Z",
+  "at": "2026-12-18T21:31:23.965Z",
   "market": {
     "IN": [
+      {
+        "title": "US stocks rise for third day but Micron stalls chip rally",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
+        "source": "Economic Times",
+        "at": "2026-12-18T21:17:41.000Z",
+        "market": "Indian markets"
+      },
       {
         "title": "Aditya Birla Real Estate partners with Shipra Group to build Rs 5,300 cr housing project in Noida",
         "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/aditya-birla-real-estate-partners-with-shipra-group-to-build-rs-5300-cr-housing-project-in-noida/articleshow/136856268.cms",
@@ -24,7 +31,7 @@
         "market": "Indian markets"
       },
       {
-        "title": "Dow Jones Live Updates: US stocks edge higher after Wall Street's blockbuster rally; S&P 500 eyes weekly gains",
+        "title": "Dow Jones Live Updates: US stocks extend rally for third day as Micron drags on chipmakers",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-micron-amd-chip-ai-triple-witching-options-expiry-china-export-brent-crude-oil-prices-december-18-2026/liveblog/136853552.cms",
         "source": "Economic Times",
         "at": "2026-12-18T13:09:10.000Z",
@@ -50,18 +57,18 @@
         "source": "Economic Times",
         "at": "2026-12-18T11:09:55.000Z",
         "market": "Indian markets"
-      },
-      {
-        "title": "BSE overhauls transaction and MPS charges from January 2027. All you need to know",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/bse-overhauls-transaction-and-mps-charges-from-january-2027-all-you-need-to-know/slideshow/136846101.cms",
-        "source": "Economic Times",
-        "at": "2026-12-18T08:50:14.000Z",
-        "market": "Indian markets"
       }
     ],
     "GLOBAL": [
       {
-        "title": "FTSE 100 today: Stocks open higher as BOE holds rates, retail sales beat",
+        "title": "European Equities Higher in Friday Trading; Equinor Advances Wisting Oil Field Development",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-higher-friday-trading-171959412.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "at": "2026-12-18T17:19:59.000Z",
+        "market": "European markets"
+      },
+      {
+        "title": "FTSE 100 today: Stocks climb as retail sales beat, European markets rise",
         "link": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-open-090610049.html?.tsrc=rss",
         "source": "finance.yahoo.com",
         "at": "2026-12-18T09:06:10.000Z",
@@ -107,13 +114,6 @@
         "link": "https://finance.yahoo.com/markets/stocks/articles/european-stocks-close-lower-tuesday-164249741.html?.tsrc=rss",
         "source": "finance.yahoo.com",
         "at": "2026-12-15T16:42:49.000Z",
-        "market": "European markets"
-      },
-      {
-        "title": "European shares continue decline after hot U.S. core PPI ahead of ECB",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/european-shares-fall-fresh-ai-084316303.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "at": "2026-12-15T08:43:16.000Z",
         "market": "European markets"
       }
     ]
@@ -285,34 +285,34 @@
     "MSFT": {
       "news": [
         {
-          "title": "“The Fastest Ramp in the History of Capitalism”: AI Revenue Could Reach $400 Billion. Nvidia’s Customers Can Pay",
-          "link": "https://www.tikr.com/blog/the-fastest-ramp-in-the-history-of-capitalism-ai-revenue-could-reach-400-billion-nvidias-customers-can-pay?ref=yahoofinance&tlnk=yf-261218-4hcp86j3&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-18T17:08:00.000Z"
-        },
-        {
-          "title": "ADL and JLens Welcome Microsoft Shareholders' Overwhelming Rejection of Two Israel-Related Human Rights Reporting Proposals",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/adl-jlens-welcome-microsoft-shareholders-170000868.html?.tsrc=rss",
+          "title": "Microsoft Stock Named Top Large-Cap Pick For 2027",
+          "link": "https://finance.yahoo.com/m/3a2ee229-c268-38fb-ae7e-cec688b138bf/microsoft-stock-named-top.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-18T17:00:00.000Z"
+          "at": "2026-12-18T21:08:41.000Z"
         },
         {
-          "title": "Microsoft’s Copilot Reportedly Has 38 Million Paid Seats, and Growth Is Slowing. That’s a Problem for Its AI Payback",
-          "link": "https://www.tikr.com/blog/microsofts-copilot-reportedly-has-38-million-paid-seats-and-growth-is-slowing-thats-a-problem-for-its-ai-payback?ref=yahoofinance&tlnk=yf-261218-5qx42g6h&.tsrc=rss",
+          "title": "Mobile Security Software Market Forecast to Grow from $12.70 Billion (2025) to $44.37 Billion by 2034, Profiling Microsoft, Palo Alto Networks, CrowdStrike & 7 Other Key Players",
+          "link": "https://finance.yahoo.com/technology/articles/mobile-security-software-market-forecast-210300486.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-18T21:03:00.000Z"
+        },
+        {
+          "title": "Streaming Data Processing System Software Market Forecast to Grow from $9.54 Billion (2026) to $16.04 Billion by 2030, Profiling Microsoft, Amazon Web Services, Google & 22 Other Key Players",
+          "link": "https://finance.yahoo.com/technology/articles/streaming-data-processing-system-software-205700167.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-18T20:57:00.000Z"
+        },
+        {
+          "title": "“Where Is the Money?” Meta and Microsoft Need More Cash to Fund the AI Buildout",
+          "link": "https://www.tikr.com/blog/where-is-the-money-meta-and-microsoft-need-more-cash-to-fund-the-ai-buildout?ref=yahoofinance&tlnk=yf-261218-x5mw24x4&.tsrc=rss",
           "source": "tikr.com",
-          "at": "2026-12-18T15:51:24.000Z"
+          "at": "2026-12-18T20:43:11.000Z"
         },
         {
-          "title": "Neither MSFO nor MSFU Holds Microsoft the Way Most Investors Assume",
-          "link": "https://247wallst.com/investing/etf/2026/12/18/neither-msfo-nor-msfu-holds-microsoft-the-way-most-investors-assume/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-18T15:43:15.000Z"
-        },
-        {
-          "title": "The 5 Days of Dividends, Day 5: The Ultimate 2027 Dividend Portfolio",
-          "link": "https://247wallst.com/investing/2026/12/18/the-5-days-of-dividends-day-5-the-ultimate-2027-dividend-portfolio/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-18T14:49:56.000Z"
+          "title": "Company AI Spend Has “Only Risen by Maybe Single Digits” Lately, per Ramp. Microsoft’s Payback Just Got Harder",
+          "link": "https://www.tikr.com/blog/company-ai-spend-has-only-risen-by-maybe-single-digits-lately-per-ramp-microsofts-payback-just-got-harder?ref=yahoofinance&tlnk=yf-261218-m9ppjp9g&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-18T19:20:53.000Z"
         }
       ],
       "actions": [
@@ -327,40 +327,46 @@
     "AMZN": {
       "news": [
         {
-          "title": "Is the stock market rally a trap for investors? Is the Nike turnaround an illusion?",
-          "link": "https://finance.yahoo.com/video/is-the-stock-market-rally-a-trap-for-investors-is-the-nike-turnaround-an-illusion-150840763.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-18T15:08:40.000Z"
-        },
-        {
-          "title": "Will NYC's new delivery rules drive up Amazon prices?",
-          "link": "https://finance.yahoo.com/video/will-nycs-new-delivery-rules-drive-up-amazon-prices-145419652.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-18T14:54:19.000Z"
-        },
-        {
-          "title": "Andy Jassy Says Amazon Will “Almost Surely” Move NYC Deliveries Out. Now That the Bill Passed, Who Pays?",
-          "link": "https://www.tikr.com/blog/andy-jassy-says-amazon-will-almost-surely-move-nyc-deliveries-out-now-that-the-bill-passed-who-pays?ref=yahoofinance&tlnk=yf-261218-h4r43j25&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-18T17:07:24.000Z"
-        },
-        {
-          "title": "Top strategist picks Amazon over Nvidia for 2027",
-          "link": "https://www.thestreet.com/investing/top-strategist-picks-amazon-over-nvidia-for-2027?.tsrc=rss",
-          "source": "thestreet.com",
-          "at": "2026-12-18T16:02:01.000Z"
-        },
-        {
-          "title": "Can Amazon Stock Gain 30% In Three Years?",
-          "link": "https://www.trefis.com/stock/amzn/articles/636784/can-amazon-stock-jump-30/2026-12-18?.tsrc=rss",
+          "title": "Own Amazon? Its Anthropic Profit Isn't Cash",
+          "link": "https://www.trefis.com/stock/amzn/articles/636861/own-amazon-its-anthropic-profit-isn-t-cash/2026-12-18?.tsrc=rss",
           "source": "trefis.com",
-          "at": "2026-12-18T15:54:42.000Z"
+          "at": "2026-12-18T19:21:34.000Z"
+        },
+        {
+          "title": "AI Shopping Agents Will Hand the Power Back to Bargain Hunters in 2027",
+          "link": "https://wwd.com/sourcing-journal/industry-news/ai-agents-will-hand-the-power-back-to-bargain-hunters-1239505917/?.tsrc=rss",
+          "source": "wwd.com",
+          "at": "2026-12-18T19:07:32.000Z"
+        },
+        {
+          "title": "Amazon Taps Rival Zipline for Drone Deliveries Starting in 2027",
+          "link": "https://finance.yahoo.com/technology/articles/amazon-taps-rival-zipline-drone-185901083.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-18T18:59:01.000Z"
+        },
+        {
+          "title": "Amazon Warns of 5,000 Jobs at Risk as New York Approves Delivery Protection Act",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-warns-5-000-jobs-182632453.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-18T18:26:32.000Z"
+        },
+        {
+          "title": "Jim Cramer: AWS Alone “Could Be Doing More Than a Trillion Dollars” a Year. Retail Is Becoming Amazon’s Sideshow",
+          "link": "https://www.tikr.com/blog/jim-cramer-aws-alone-could-be-doing-more-than-a-trillion-dollars-a-year-retail-is-becoming-amazons-sideshow?ref=yahoofinance&tlnk=yf-261218-xvjwwv3j&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-18T18:18:59.000Z"
         }
       ],
       "actions": []
     },
     "NDAQ": {
       "news": [
+        {
+          "title": "Can Nasdaq's Index Business Sustain Its Strong Growth Momentum?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaqs-index-business-sustain-strong-170900839.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-18T17:09:00.000Z"
+        },
         {
           "title": "Nasdaq Caps Strongest Year in Listings History",
           "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-caps-strongest-listings-history-130000046.html?.tsrc=rss",
@@ -384,12 +390,6 @@
           "link": "https://www.marketbeat.com/instant-alerts/event-nasdaq-sees-ai-cloud-and-23-hour-trading-fueling-growth-beyond-2026-2026-12-14/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
           "source": "marketbeat.com",
           "at": "2026-12-14T14:12:16.000Z"
-        },
-        {
-          "title": "XP Adopts Nasdaq Calypso to Support International Growth Strategy",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/xp-adopts-nasdaq-calypso-support-084000682.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-16T08:40:00.000Z"
         }
       ],
       "actions": [
@@ -409,6 +409,12 @@
     },
     "NOW": {
       "news": [
+        {
+          "title": "Opinion: “All Software Is Going to Be Designed for Agents.” Salesforce and ServiceNow Have to Rebuild Around It",
+          "link": "https://www.tikr.com/blog/opinion-all-software-is-going-to-be-designed-for-agents-salesforce-and-servicenow-have-to-rebuild-around-it?ref=yahoofinance&tlnk=yf-261218-295245fq&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-18T20:06:33.000Z"
+        },
         {
           "title": "Are There Signs ServiceNow Stock Could Swing Big?",
           "link": "https://www.trefis.com/stock/now/articles/636794/are-there-signs-servicenow-stock-could-swing-big/2026-12-18?.tsrc=rss",
@@ -432,12 +438,6 @@
           "link": "https://www.tikr.com/blog/wells-fargo-cut-its-servicenow-target-to-150-it-still-sees-90-upside?ref=yahoofinance&tlnk=yf-261218-945hphhg&.tsrc=rss",
           "source": "tikr.com",
           "at": "2026-12-18T13:34:34.000Z"
-        },
-        {
-          "title": "Oracle, ServiceNow and Snowflake Among Mizuho's Top Software Stock Picks for 2027",
-          "link": "https://finance.yahoo.com/technology/articles/oracle-servicenow-snowflake-among-mizuhos-164353466.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-17T16:43:53.000Z"
         }
       ],
       "actions": []
