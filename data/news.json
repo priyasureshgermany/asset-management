@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T21:31:23.965Z",
+  "at": "2026-12-19T03:41:33.913Z",
   "market": {
     "IN": [
       {
@@ -31,7 +31,7 @@
         "market": "Indian markets"
       },
       {
-        "title": "Dow Jones Live Updates: US stocks extend rally for third day as Micron drags on chipmakers",
+        "title": "Dow Jones Highlights: US stocks extend rally for third day as Micron drags on chipmakers",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-micron-amd-chip-ai-triple-witching-options-expiry-china-export-brent-crude-oil-prices-december-18-2026/liveblog/136853552.cms",
         "source": "Economic Times",
         "at": "2026-12-18T13:09:10.000Z",
@@ -285,6 +285,24 @@
     "MSFT": {
       "news": [
         {
+          "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
+          "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v?.tsrc=rss",
+          "source": "stocktwits.com",
+          "at": "2026-12-19T01:02:35.000Z"
+        },
+        {
+          "title": "B2B Enterprise and Industrial Wearables Market Forecast to Grow from $12.55 Billion (2025) to $44.14 Billion by 2035, Profiling Google, Microsoft, RealWear & 6 Other Key Players",
+          "link": "https://finance.yahoo.com/technology/articles/b2b-enterprise-industrial-wearables-market-215000326.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-18T21:50:00.000Z"
+        },
+        {
+          "title": "4K UHD AI-Powered Webcam Market Forecast to Grow from $1.08 Billion (2026) to $2.48 Billion by 2032, Profiling Logitech, Microsoft, Sony & 22 Other Key Players",
+          "link": "https://finance.yahoo.com/technology/ai/articles/4k-uhd-ai-powered-webcam-212800055.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-18T21:28:00.000Z"
+        },
+        {
           "title": "Microsoft Stock Named Top Large-Cap Pick For 2027",
           "link": "https://finance.yahoo.com/m/3a2ee229-c268-38fb-ae7e-cec688b138bf/microsoft-stock-named-top.html?.tsrc=rss",
           "source": "finance.yahoo.com",
@@ -295,24 +313,6 @@
           "link": "https://finance.yahoo.com/technology/articles/mobile-security-software-market-forecast-210300486.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-18T21:03:00.000Z"
-        },
-        {
-          "title": "Streaming Data Processing System Software Market Forecast to Grow from $9.54 Billion (2026) to $16.04 Billion by 2030, Profiling Microsoft, Amazon Web Services, Google & 22 Other Key Players",
-          "link": "https://finance.yahoo.com/technology/articles/streaming-data-processing-system-software-205700167.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-18T20:57:00.000Z"
-        },
-        {
-          "title": "“Where Is the Money?” Meta and Microsoft Need More Cash to Fund the AI Buildout",
-          "link": "https://www.tikr.com/blog/where-is-the-money-meta-and-microsoft-need-more-cash-to-fund-the-ai-buildout?ref=yahoofinance&tlnk=yf-261218-x5mw24x4&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-18T20:43:11.000Z"
-        },
-        {
-          "title": "Company AI Spend Has “Only Risen by Maybe Single Digits” Lately, per Ramp. Microsoft’s Payback Just Got Harder",
-          "link": "https://www.tikr.com/blog/company-ai-spend-has-only-risen-by-maybe-single-digits-lately-per-ramp-microsofts-payback-just-got-harder?ref=yahoofinance&tlnk=yf-261218-m9ppjp9g&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-18T19:20:53.000Z"
         }
       ],
       "actions": [
@@ -410,6 +410,12 @@
     "NOW": {
       "news": [
         {
+          "title": "ServiceNow (NOW) Deepens Its UK Cloud And AI Partner Ecosystem",
+          "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-deepens-uk-cloud-231512761.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-18T23:15:12.000Z"
+        },
+        {
           "title": "Opinion: “All Software Is Going to Be Designed for Agents.” Salesforce and ServiceNow Have to Rebuild Around It",
           "link": "https://www.tikr.com/blog/opinion-all-software-is-going-to-be-designed-for-agents-salesforce-and-servicenow-have-to-rebuild-around-it?ref=yahoofinance&tlnk=yf-261218-295245fq&.tsrc=rss",
           "source": "tikr.com",
@@ -432,12 +438,6 @@
           "link": "https://finance.yahoo.com/technology/articles/business-continuity-planning-software-market-142800792.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-18T14:28:00.000Z"
-        },
-        {
-          "title": "Wells Fargo Cut Its ServiceNow Target to $150. It Still Sees 90% Upside",
-          "link": "https://www.tikr.com/blog/wells-fargo-cut-its-servicenow-target-to-150-it-still-sees-90-upside?ref=yahoofinance&tlnk=yf-261218-945hphhg&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-18T13:34:34.000Z"
         }
       ],
       "actions": []
