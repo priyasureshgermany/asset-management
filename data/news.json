@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T11:25:30.935Z",
+  "at": "2026-12-19T16:27:38.354Z",
   "market": {
     "IN": [
       {
@@ -110,10 +110,10 @@
         "market": "European markets"
       },
       {
-        "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-losses-major-042800009.html?.tsrc=rss",
+        "title": "European Stocks Close Lower in Tuesday Trading; Investors Monitor Tech Stocks, Await ECB Rate Decision",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/european-stocks-close-lower-tuesday-164249741.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "at": "2026-12-16T04:28:00.000Z",
+        "at": "2026-12-15T16:42:49.000Z",
         "market": "European markets"
       }
     ]
@@ -285,34 +285,34 @@
     "MSFT": {
       "news": [
         {
-          "title": "Citi Cut Its Microsoft Target, but Still Sees 44% Upside. Here’s How",
-          "link": "https://www.tikr.com/blog/citi-cut-its-microsoft-target-but-still-sees-44-upside-heres-how?ref=yahoofinance&tlnk=yf-261219-hpx46fxr&.tsrc=rss",
+          "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+          "link": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss",
           "source": "tikr.com",
-          "at": "2026-12-19T05:19:17.000Z"
+          "at": "2026-12-19T15:52:08.000Z"
         },
         {
-          "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
-          "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v?.tsrc=rss",
-          "source": "stocktwits.com",
-          "at": "2026-12-19T01:02:35.000Z"
-        },
-        {
-          "title": "B2B Enterprise and Industrial Wearables Market Forecast to Grow from $12.55 Billion (2025) to $44.14 Billion by 2035, Profiling Google, Microsoft, RealWear & 6 Other Key Players",
-          "link": "https://finance.yahoo.com/technology/articles/b2b-enterprise-industrial-wearables-market-215000326.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-18T21:50:00.000Z"
-        },
-        {
-          "title": "4K UHD AI-Powered Webcam Market Forecast to Grow from $1.08 Billion (2026) to $2.48 Billion by 2032, Profiling Logitech, Microsoft, Sony & 22 Other Key Players",
-          "link": "https://finance.yahoo.com/technology/ai/articles/4k-uhd-ai-powered-webcam-212800055.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-18T21:28:00.000Z"
-        },
-        {
-          "title": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose",
-          "link": "https://www.tikr.com/blog/im-taking-the-under-on-1-6-trillion-of-ai-capex-says-marathons-ceo-nvidia-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261218-gwcpcq56&.tsrc=rss",
+          "title": "Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do",
+          "link": "https://www.tikr.com/blog/apple-is-doing-nothing-in-ai-and-still-led-big-tech-this-year-microsofts-capex-has-some-explaining-to-do?ref=yahoofinance&tlnk=yf-261219-8rfjrhcq&.tsrc=rss",
           "source": "tikr.com",
-          "at": "2026-12-18T21:12:43.000Z"
+          "at": "2026-12-19T15:20:53.000Z"
+        },
+        {
+          "title": "Opinion: “99% of the Population” Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft’s Build?",
+          "link": "https://www.tikr.com/blog/elad-gil-99-percent-ai-unaffected-microsoft-capex?ref=yahoofinance&tlnk=yf-261219-wj54m4v3&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-19T15:06:30.000Z"
+        },
+        {
+          "title": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
+          "link": "https://www.tikr.com/blog/pentagon-50-billion-ai-compute-amazon-microsoft-oracle?ref=yahoofinance&tlnk=yf-261219-j654wqc7&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-19T15:06:28.000Z"
+        },
+        {
+          "title": "She Taught First Grade in Connecticut for 35 Years and Told Her Lawyers Her Estate Was Worth About $40,000. When She Died at 87, It Took Them Two Years to Find It All: About $6 Million",
+          "link": "https://247wallst.com/personal-finance/2026/12/19/she-taught-first-grade-in-connecticut-for-35-years-and-told-her-lawyers-her-estate-was-worth-about-40000-when-she-died-at-87-it-took-them-two-years-to-find-it-all-about-6-million/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-12-19T14:48:40.000Z"
         }
       ],
       "actions": [
@@ -327,34 +327,34 @@
     "AMZN": {
       "news": [
         {
+          "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+          "link": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-19T15:52:08.000Z"
+        },
+        {
+          "title": "AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone",
+          "link": "https://www.tikr.com/blog/ai-is-driving-a-third-of-the-growth-of-the-economy-per-rick-rieder-a-capex-pause-hits-everyone?ref=yahoofinance&tlnk=yf-261219-m9cfjwf2&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-19T15:07:30.000Z"
+        },
+        {
+          "title": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
+          "link": "https://www.tikr.com/blog/pentagon-50-billion-ai-compute-amazon-microsoft-oracle?ref=yahoofinance&tlnk=yf-261219-j654wqc7&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-19T15:06:28.000Z"
+        },
+        {
+          "title": "Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week",
+          "link": "https://stocktwits.com/news-articles/markets/equity/howard-lutnick-grilled-over-nvidia-china-chip-sales-jassy-warns-of-nyc-exit-musk-maps-out-grok-s-next-models-mag-7-voices-this-week/cNdIMtaRad4?.tsrc=rss",
+          "source": "stocktwits.com",
+          "at": "2026-12-19T12:30:00.000Z"
+        },
+        {
           "title": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund",
           "link": "https://www.fool.com/investing/2026/12/19/peter-thiel-portfolio-split-mega-cap-ai-stock-index-fund/?.tsrc=rss",
           "source": "fool.com",
           "at": "2026-12-19T10:17:01.000Z"
-        },
-        {
-          "title": "3 Monster Stocks to Hold for the Next 20 Years",
-          "link": "https://www.fool.com/investing/2026/12/18/3-monster-stocks-to-hold-for-the-next-20-years/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-19T04:50:01.000Z"
-        },
-        {
-          "title": "Own Amazon? Its Anthropic Profit Isn't Cash",
-          "link": "https://www.trefis.com/stock/amzn/articles/636861/own-amazon-its-anthropic-profit-isn-t-cash/2026-12-18?.tsrc=rss",
-          "source": "trefis.com",
-          "at": "2026-12-18T19:21:34.000Z"
-        },
-        {
-          "title": "AI Shopping Agents Will Hand the Power Back to Bargain Hunters in 2027",
-          "link": "https://wwd.com/sourcing-journal/industry-news/ai-agents-will-hand-the-power-back-to-bargain-hunters-1239505917/?.tsrc=rss",
-          "source": "wwd.com",
-          "at": "2026-12-18T19:07:32.000Z"
-        },
-        {
-          "title": "Amazon Taps Rival Zipline for Drone Deliveries Starting in 2027",
-          "link": "https://finance.yahoo.com/technology/articles/amazon-taps-rival-zipline-drone-185901083.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-18T18:59:01.000Z"
         }
       ],
       "actions": []
