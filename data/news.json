@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-19T23:42:04.545Z",
+  "at": "2026-12-20T03:27:36.358Z",
   "market": {
     "IN": [
       {
@@ -327,6 +327,24 @@
     "AMZN": {
       "news": [
         {
+          "title": "Amazon Could Be the Catalyst Vistra Stock Needs",
+          "link": "https://247wallst.com/investing/2026/12/19/amazon-could-be-the-catalyst-vistra-stock-needs/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-12-20T01:16:26.000Z"
+        },
+        {
+          "title": "Amazon loses NYC delivery fight, warns of potential $5 fee",
+          "link": "https://www.thestreet.com/employment/amazon-loses-nyc-delivery-fight-warns-of-potential-5-fee?.tsrc=rss",
+          "source": "thestreet.com",
+          "at": "2026-12-20T00:37:00.000Z"
+        },
+        {
+          "title": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
+          "link": "https://www.foxbusiness.com/economy/week-review-lutnick-testifies-nyc-takes-amazon-fresh-economic-data?.tsrc=rss",
+          "source": "foxbusiness.com",
+          "at": "2026-12-19T21:35:30.000Z"
+        },
+        {
           "title": "Amazon.com (AMZN) Joined The White House Super Intelligence Accord",
           "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-joined-white-200631297.html?.tsrc=rss",
           "source": "finance.yahoo.com",
@@ -337,24 +355,6 @@
           "link": "https://www.fool.com/investing/2026/12/19/if-invested-usd10000-amazon-stock-20-years-ago-how-much-today/?.tsrc=rss",
           "source": "fool.com",
           "at": "2026-12-19T19:22:01.000Z"
-        },
-        {
-          "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-19T19:00:07.000Z"
-        },
-        {
-          "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
-          "link": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/?.tsrc=rss",
-          "source": "powermag.com",
-          "at": "2026-12-19T17:43:55.000Z"
-        },
-        {
-          "title": "Is Amazon’s Anthropic Stake Now Worth About $505 Billion? Amazon’s Near-Decade-Low P/E Doesn’t Show It",
-          "link": "https://www.tikr.com/blog/amazon-anthropic-stake-worth-505-billion-forward-pe?ref=yahoofinance&tlnk=yf-261219-4pc9c2f8&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-19T17:21:41.000Z"
         }
       ],
       "actions": []
