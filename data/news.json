@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T11:32:50.509Z",
+  "at": "2026-12-20T16:44:30.923Z",
   "market": {
     "IN": [
       {
@@ -110,10 +110,10 @@
         "market": "European markets"
       },
       {
-        "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-losses-major-042800009.html?.tsrc=rss",
+        "title": "European Stocks Close Lower in Tuesday Trading; Investors Monitor Tech Stocks, Await ECB Rate Decision",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/european-stocks-close-lower-tuesday-164249741.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "at": "2026-12-16T04:28:00.000Z",
+        "at": "2026-12-15T16:42:49.000Z",
         "market": "European markets"
       }
     ]
@@ -285,6 +285,12 @@
     "MSFT": {
       "news": [
         {
+          "title": "Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe?",
+          "link": "https://www.tikr.com/blog/bill-ackman-calls-stocks-stupid-cheap-yet-passed-on-nvidia-so-are-its-margins-safe?ref=yahoofinance&tlnk=yf-261220-jg336m53&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-20T13:53:12.000Z"
+        },
+        {
           "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
           "link": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093010923.html?.tsrc=rss",
           "source": "finance.yahoo.com",
@@ -307,12 +313,6 @@
           "link": "https://www.thestreet.com/investing/microsoft-has-a-33-billion-business-investors-may-overlook?.tsrc=rss",
           "source": "thestreet.com",
           "at": "2026-12-20T03:33:00.000Z"
-        },
-        {
-          "title": "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0",
-          "link": "https://247wallst.com/investing/2026/12/19/satya-nadella-sold-half-his-microsoft-stock-for-285-million-in-2021-weeks-before-washingtons-7-capital-gains-tax-a-66-year-old-with-2500-shares-can-sell-half-and-owe-the-state-0/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-19T20:17:00.000Z"
         }
       ],
       "actions": [
@@ -327,34 +327,34 @@
     "AMZN": {
       "news": [
         {
+          "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+          "link": "https://247wallst.com/investing/2026/12/20/amazon-and-google-now-own-about-575-billion-of-anthropic-stock/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-12-20T15:38:30.000Z"
+        },
+        {
+          "title": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
+          "link": "https://www.tikr.com/blog/63-of-businesses-expect-anthropic-to-take-the-biggest-share-of-new-ai-spend-thats-great-news-for-amazon?ref=yahoofinance&tlnk=yf-261220-4pwpvcwm&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-20T15:06:26.000Z"
+        },
+        {
+          "title": "Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027",
+          "link": "https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-largest-cloud-computing-company-in-the-world-by-the-end-of-2027/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-20T14:20:02.000Z"
+        },
+        {
+          "title": "Amazon Plans to Back 12 Small Nuclear Reactors at a Vistra Plant",
+          "link": "https://247wallst.com/investing/2026/12/20/amazon-plans-to-back-12-small-nuclear-reactors-at-a-vistra-plant/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-12-20T12:47:32.000Z"
+        },
+        {
           "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
           "link": "https://www.fool.com/investing/2026/12/20/spacex-buy-tesla-failed-jeff-bezos-better-idea-amazon-blue-origin/?.tsrc=rss",
           "source": "fool.com",
           "at": "2026-12-20T10:25:01.000Z"
-        },
-        {
-          "title": "2 No-Brainer E-Commerce Stocks to Buy Hand Over Fist Before 2027",
-          "link": "https://www.fool.com/investing/2026/12/20/2-no-brainer-e-commerce-stocks-to-buy-hand-over-fist-before-2027/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-20T09:00:02.000Z"
-        },
-        {
-          "title": "Vistra (VST) Tied To Plan For 12 Reactors And 20 Year Power Deal",
-          "link": "https://finance.yahoo.com/energy/articles/vistra-vst-tied-plan-12-051437498.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-20T05:14:37.000Z"
-        },
-        {
-          "title": "Amazon Could Be the Catalyst Vistra Stock Needs",
-          "link": "https://247wallst.com/investing/2026/12/19/amazon-could-be-the-catalyst-vistra-stock-needs/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-20T01:16:26.000Z"
-        },
-        {
-          "title": "Amazon loses NYC delivery fight, warns of potential $5 fee",
-          "link": "https://www.thestreet.com/employment/amazon-loses-nyc-delivery-fight-warns-of-potential-5-fee?.tsrc=rss",
-          "source": "thestreet.com",
-          "at": "2026-12-20T00:37:00.000Z"
         }
       ],
       "actions": []
