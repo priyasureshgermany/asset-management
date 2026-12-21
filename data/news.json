@@ -1,9 +1,16 @@
 {
-  "at": "2026-12-21T14:04:49.622Z",
+  "at": "2026-12-21T22:21:05.214Z",
   "market": {
     "IN": [
       {
-        "title": "Dow Jones Live Updates: US stocks edge up as chips, megacaps fuel year-end rally hopes",
+        "title": "From Fed rates to quantum fears: 5 forces hitting crypto",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms",
+        "source": "Economic Times",
+        "at": "2026-12-21T16:04:48.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "US Stock Market Highlights: US stocks post fourth day of gains as Alphabet, Meta climb",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
         "source": "Economic Times",
         "at": "2026-12-21T12:33:58.000Z",
@@ -50,18 +57,18 @@
         "source": "Economic Times",
         "at": "2026-12-21T07:03:23.000Z",
         "market": "Indian markets"
-      },
-      {
-        "title": "General Mills Stock: Is the worst behind? Analysts see value despite four years of losses",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms",
-        "source": "Economic Times",
-        "at": "2026-12-21T06:28:59.000Z",
-        "market": "Indian markets"
       }
     ],
     "GLOBAL": [
       {
-        "title": "FTSE 100 today: Stocks reverse losses as defense offsets retail slump",
+        "title": "European Equities Rise in Monday Trading; Eni Reportedly Plans to Build New LNG Platform in Mozambique",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-rise-monday-trading-165623984.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "at": "2026-12-21T16:56:23.000Z",
+        "market": "European markets"
+      },
+      {
+        "title": "FTSE 100 today: Stocks close higher as defense offsets retail slump",
         "link": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-dip-084610063.html?.tsrc=rss",
         "source": "finance.yahoo.com",
         "at": "2026-12-21T08:46:10.000Z",
@@ -107,13 +114,6 @@
         "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-fall-wednesday-trading-170325053.html?.tsrc=rss",
         "source": "finance.yahoo.com",
         "at": "2026-12-16T17:03:25.000Z",
-        "market": "European markets"
-      },
-      {
-        "title": "European shares fall for 5th session to 3-week lows amid AI woes",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-5th-session-084149385.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "at": "2026-12-16T08:41:49.000Z",
         "market": "European markets"
       }
     ]
@@ -237,6 +237,12 @@
     "INTU": {
       "news": [
         {
+          "title": "Down 58%, Is It Time to Buy the Intuit Stock Dip?",
+          "link": "https://247wallst.com/investing/2026/12/21/down-58-is-it-time-to-buy-the-intuit-stock-dip/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-12-21T17:27:52.000Z"
+        },
+        {
           "title": "Credit Karma launches free federal tax filing — here’s what you need to know",
           "link": "https://nypost.com/2026/12/18/shopping/credit-karma-launches-free-federal-tax-filing-even-for-side-hustles/?.tsrc=rss",
           "source": "nypost.com",
@@ -259,12 +265,6 @@
           "link": "https://finance.yahoo.com/small-business/articles/ai-native-smb-financial-operating-145200782.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-17T14:52:00.000Z"
-        },
-        {
-          "title": "Chime names Intuit exec as next CFO",
-          "link": "https://www.bankingdive.com/news/chime-names-intuit-exec-as-next-cfo/886033/?.tsrc=rss",
-          "source": "bankingdive.com",
-          "at": "2026-12-16T15:59:35.000Z"
         }
       ],
       "actions": [
@@ -279,34 +279,34 @@
     "MSFT": {
       "news": [
         {
-          "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
-          "link": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-21T13:30:11.000Z"
-        },
-        {
-          "title": "Only These 3 Magnificent 7 Stocks Are Up in 2026",
-          "link": "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-21T13:52:25.000Z"
-        },
-        {
-          "title": "Microsoft Backs OpenAI and Anthropic as Nadella Warns AI Could Cost Everyone More for Cybersecurity",
-          "link": "https://247wallst.com/investing/2026/12/21/microsoft-backs-openai-and-anthropic-as-nadella-warns-ai-could-cost-everyone-more-for-cybersecurity/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-21T13:18:10.000Z"
-        },
-        {
-          "title": "Every Big AI Lab but OpenAI Is “Now Public,” per Elad Gil. OpenAI’s Tougher Lenders Are Microsoft’s Problem",
-          "link": "https://www.tikr.com/blog/every-big-ai-lab-but-openai-is-now-public-per-elad-gil-openais-tougher-lenders-are-microsofts-problem?ref=yahoofinance&tlnk=yf-261221-rq6582hg&.tsrc=rss",
+          "title": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
+          "link": "https://www.tikr.com/blog/cloudflare-soars-6-as-microsoft-ceo-warns-ai-cyber-costs-could-be-a-permanent-tax?ref=yahoofinance&tlnk=yf-261221-4q2f7fh3&.tsrc=rss",
           "source": "tikr.com",
-          "at": "2026-12-21T13:06:42.000Z"
+          "at": "2026-12-21T21:50:35.000Z"
         },
         {
-          "title": "AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs",
-          "link": "https://finance.yahoo.com/energy/articles/ai-giants-rushing-recruit-energy-113013544.html?.tsrc=rss",
+          "title": "Scott Galloway Says Data Center Crackdown Could Favor Microsoft, Meta Over OpenAI, Anthropic",
+          "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64361938/data-center-curbs-microsoft-meta?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "source": "benzinga.com",
+          "at": "2026-12-21T21:30:08.000Z"
+        },
+        {
+          "title": "Sector Update: Tech Stocks Decline Late Afternoon",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-decline-afternoon-205002280.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-21T11:30:13.000Z"
+          "at": "2026-12-21T20:50:02.000Z"
+        },
+        {
+          "title": "AI in Healthcare Market Forecast to Grow from $53.7 Billion (2026) to $510.3 Billion by 2033, Profiling Microsoft, NVIDIA, Siemens Healthineers & 7 Other Key Players",
+          "link": "https://finance.yahoo.com/healthcare/articles/ai-healthcare-market-forecast-grow-203600458.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-21T20:36:00.000Z"
+        },
+        {
+          "title": "OpenAI Shut Down an AI After Its Agents Got “Married” and Trained a “Daughter”",
+          "link": "https://247wallst.com/investing/2026/12/21/openai-shut-down-an-ai-after-its-agents-got-married-and-trained-a-daughter/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-12-21T20:32:16.000Z"
         }
       ],
       "actions": [
@@ -321,34 +321,34 @@
     "AMZN": {
       "news": [
         {
-          "title": "Only These 3 Magnificent 7 Stocks Are Up in 2026",
-          "link": "https://247wallst.com/investing/2026/12/21/only-these-3-magnificent-7-stocks-are-up-in-2026/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-21T13:52:25.000Z"
-        },
-        {
-          "title": "Jim Cramer: Jassy Sees Inference Costs Falling “at Least Another 90%.” That Plays to Amazon’s Trainium",
-          "link": "https://www.tikr.com/blog/amazon-trainium-jassy-inference-costs-fall-90-percent-cramer?ref=yahoofinance&tlnk=yf-261221-v5mrcfx6&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-21T13:35:02.000Z"
-        },
-        {
-          "title": "Amazon’s Retail Business Could Be Hiding a Much More Valuable Stock Story",
-          "link": "https://247wallst.com/investing/2026/12/21/amazons-retail-business-could-be-hiding-a-much-more-valuable-stock-story/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-21T12:47:21.000Z"
-        },
-        {
-          "title": "‘Fewer Jobs, Less Tax Revenue, Higher Cost Of Living’: Anthony Pompliano Slams NYC Delivery Bill As Mamdani Celebrates Win Over Amazon",
-          "link": "https://finance.yahoo.com/economy/policy/articles/fewer-jobs-less-tax-revenue-123005868.html?.tsrc=rss",
+          "title": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
+          "link": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-21T12:30:05.000Z"
+          "at": "2026-12-21T21:16:24.000Z"
         },
         {
-          "title": "Yorkville Ives picks five tech stocks for 2027",
-          "link": "https://www.proactiveinvestors.com/companies/news/1103898/yorkville-ives-picks-five-tech-stocks-for-2027-1103898.html?.tsrc=rss",
-          "source": "proactiveinvestors.com",
-          "at": "2026-12-21T12:30:00.000Z"
+          "title": "Opinion: “Rates Are Not the Wall. Time Is the Wall.” Amazon and Meta Need Their AI to Pay Off Sooner",
+          "link": "https://www.tikr.com/blog/opinion-rates-are-not-the-wall-time-is-the-wall-amazon-and-meta-need-their-ai-to-pay-off-sooner?ref=yahoofinance&tlnk=yf-261221-c4r6pvg9&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-21T21:36:14.000Z"
+        },
+        {
+          "title": "Can Fed Hikes Stop Amazon's AI Build-Out?",
+          "link": "https://www.trefis.com/stock/amzn/articles/636900/can-fed-hikes-stop-the-ai-build-out-none-of-the-last-5-ended-that-way/2026-12-21?.tsrc=rss",
+          "source": "trefis.com",
+          "at": "2026-12-21T20:30:04.000Z"
+        },
+        {
+          "title": "Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5%",
+          "link": "https://finance.yahoo.com/energy/articles/amazon-signs-20-1-872-192634558.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-21T19:26:34.000Z"
+        },
+        {
+          "title": "Amazon Stock Rises as It Locks In 1,872 MW of Nuclear Power",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-rises-locks-1-192554434.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-21T19:25:54.000Z"
         }
       ],
       "actions": []
@@ -374,16 +374,16 @@
           "at": "2026-12-15T08:00:00.000Z"
         },
         {
-          "title": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted",
-          "link": "https://finance.yahoo.com/markets/article/anthropic-gm-and-hilton-stocks-set-to-join-the-nasdaq-100-next-week-while-coreweave-will-get-booted-170724636.html?.tsrc=rss",
+          "title": "Anthropic Slides as AI Lab Joins Nasdaq 100, Tigress Evaluates Growth Against Expected Volatility",
+          "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-slides-ai-lab-joins-171047385.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-14T17:07:24.000Z"
+          "at": "2026-12-21T17:10:47.000Z"
         },
         {
-          "title": "Nasdaq Sees AI, Cloud and 23-Hour Trading Fueling Growth Beyond 2026",
-          "link": "https://www.marketbeat.com/instant-alerts/event-nasdaq-sees-ai-cloud-and-23-hour-trading-fueling-growth-beyond-2026-2026-12-14/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "source": "marketbeat.com",
-          "at": "2026-12-14T14:12:16.000Z"
+          "title": "Anthropic’s Amodei Charms on 60 Minutes Before Nasdaq-100 Entry",
+          "link": "https://app.moby.co/home/news/news-amodei-charms-on-60-minutes-before-nasdaq-100-entry?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+          "source": "app.moby.co",
+          "at": "2026-12-18T21:16:43.000Z"
         }
       ],
       "actions": [
@@ -403,6 +403,12 @@
     },
     "NOW": {
       "news": [
+        {
+          "title": "AI in Workplace Automation Market Forecast to Grow from $332.50 Billion (2026) to $932.86 Billion by 2030, Profiling Microsoft, ServiceNow, UiPath & 27 Other Key Players",
+          "link": "https://finance.yahoo.com/technology/ai/articles/ai-workplace-automation-market-forecast-145000744.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-21T14:50:00.000Z"
+        },
         {
           "title": "IBM vs. ServiceNow: What Revenue Trends Tell Investors About These Tech Stocks",
           "link": "https://www.fool.com/coverage/charts/2026/12/20/ibm-vs-servicenow-what-revenue-trends-tell-investors-about-these-tech-stocks/?.tsrc=rss",
@@ -426,12 +432,6 @@
           "link": "https://www.trefis.com/stock/now/articles/636794/are-there-signs-servicenow-stock-could-swing-big/2026-12-18?.tsrc=rss",
           "source": "trefis.com",
           "at": "2026-12-18T15:56:50.000Z"
-        },
-        {
-          "title": "ServiceNow Hit 52-Week Low This Week After a 15% Crash In a Month. Is the Re-Rating “Overdone”?",
-          "link": "https://www.tikr.com/blog/servicenow-stock-52-week-low-ai-software-selloff?ref=yahoofinance&tlnk=yf-261218-4gj4wmqj&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-18T15:37:42.000Z"
         }
       ],
       "actions": []
