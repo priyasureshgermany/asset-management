@@ -1,7 +1,35 @@
 {
-  "at": "2026-12-22T13:24:12.443Z",
+  "at": "2026-12-22T20:39:32.384Z",
   "market": {
     "IN": [
+      {
+        "title": "Market Trading Guide: Cyient, BEML among 4 stocks to buy on Wednesday for strong returns",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms",
+        "source": "Economic Times",
+        "at": "2026-12-22T15:21:44.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "US stocks fall as chip export bill revives AI trade concerns, Nasdaq drops 1.4%",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-lower-as-chip-export-control-bill-hits-ai-trade/articleshow/136955047.cms",
+        "source": "Economic Times",
+        "at": "2026-12-22T14:36:47.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "Sebi to probe SpiceJet auditors resignation, Chairman Tuhin Kanta Pandey says",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-says/articleshow/136955039.cms",
+        "source": "Economic Times",
+        "at": "2026-12-22T14:35:20.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "US Stock Market live: US stocks fall as chip export curbs trigger AI trade selloff",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yields-wall-street-news-22nd-december-2026/liveblog/136952917.cms",
+        "source": "Economic Times",
+        "at": "2026-12-22T13:06:47.000Z",
+        "market": "Indian markets"
+      },
       {
         "title": "Waaree Energies among 11 stocks that hit 52-week lows and slipped up to 22% in a month",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-11-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136952209.cms",
@@ -29,39 +57,18 @@
         "source": "Economic Times",
         "at": "2026-12-22T10:52:05.000Z",
         "market": "Indian markets"
-      },
-      {
-        "title": "Acko is bringing its IPO to D-Street: 5 key things to know",
-        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/acko-is-bringing-its-ipo-to-d-street-5-key-things-to-know/slideshow/136945605.cms",
-        "source": "Economic Times",
-        "at": "2026-12-22T08:51:56.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Religare picks HAL among 10 names for its 2027 portfolio. Do you own any?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/religare-picks-hal-among-10-names-for-its-2027-portfolio-do-you-own-any/slideshow/136945098.cms",
-        "source": "Economic Times",
-        "at": "2026-12-22T07:58:53.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "India bonds find footing after supply fears trigger selloff",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-find-footing-after-supply-fears-trigger-selloff/articleshow/136941776.cms",
-        "source": "Economic Times",
-        "at": "2026-12-22T06:35:06.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Alphabet shares rally: How Google's Gemini Helium AI model is changing the game",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/alphabet-shares-rally-how-googles-gemini-helium-ai-model-is-changing-the-game/slideshow/136942485.cms",
-        "source": "Economic Times",
-        "at": "2026-12-22T06:23:14.000Z",
-        "market": "Indian markets"
       }
     ],
     "GLOBAL": [
       {
-        "title": "FTSE 100: Stocks pare gains as miners drag; GDP revised down",
+        "title": "European Equities Rise in Tuesday Trading; Shell to Sell Silicon Ranch Stake to Apollo for $1.46 Billion",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-rise-tuesday-trading-170050097.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "at": "2026-12-22T17:00:50.000Z",
+        "market": "European markets"
+      },
+      {
+        "title": "FTSE 100: Stocks close up despite mining drag; GDP revised down",
         "link": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-stocks-pare-gains-085208957.html?.tsrc=rss",
         "source": "finance.yahoo.com",
         "at": "2026-12-22T08:52:08.000Z",
@@ -108,13 +115,6 @@
         "source": "finance.yahoo.com",
         "at": "2026-12-17T17:04:51.000Z",
         "market": "European markets"
-      },
-      {
-        "title": "European shares rise as ECB raises rates and BoE springs hold",
-        "link": "https://finance.yahoo.com/economy/policy/articles/european-shares-jump-snap-5-084302734.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "at": "2026-12-17T08:43:02.000Z",
-        "market": "European markets"
       }
     ]
   },
@@ -126,6 +126,12 @@
           "link": "https://finance.yahoo.com/technology/articles/services-outsourcing-market-forecast-grow-143600193.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-16T14:36:00.000Z"
+        },
+        {
+          "title": "3 Indian IT Stocks Holding Up Better Against New US Tariffs",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/3-indian-stocks-holding-better-200941746.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-22T20:09:41.000Z"
         }
       ],
       "actions": [
@@ -207,12 +213,6 @@
           "link": "https://www.retailbankerinternational.com/news/cci-bank-of-america-group-jio-credit/?.tsrc=rss",
           "source": "retailbankerinternational.com",
           "at": "2026-12-16T11:48:50.000Z"
-        },
-        {
-          "title": "Bank of America Stocks Move Lower While India Clears Jio Credit Stake",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/bank-america-stocks-move-lower-185053851.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-15T18:50:53.000Z"
         }
       ],
       "actions": []
@@ -273,34 +273,34 @@
     "MSFT": {
       "news": [
         {
-          "title": "Big Tech's AI spending kept growing this year: Chart",
-          "link": "https://finance.yahoo.com/technology/article/big-techs-ai-spending-kept-growing-this-year-chart-100000636.html?.tsrc=rss",
+          "title": "A $93 Billion Hedge Fund Bought These 3 Stocks Last Quarter",
+          "link": "https://www.tikr.com/blog/a-93-billion-hedge-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261222-8x2gwfv6&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-22T18:05:39.000Z"
+        },
+        {
+          "title": "Acora One Launches Four New AI Services to Help UK SMEs Adopt Microsoft Copilot Safely",
+          "link": "https://finance.yahoo.com/small-business/articles/acora-one-launches-four-ai-171900313.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-22T10:00:00.000Z"
+          "at": "2026-12-22T17:19:00.000Z"
         },
         {
-          "title": "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
-          "link": "https://247wallst.com/investing/2026/12/22/microsoft-investors-lost-10-in-a-month-one-analyst-predicts-a-57-surge-from-here/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-22T12:07:03.000Z"
+          "title": "Microsoft Corporation (MSFT) Outperformed on Accelerated Azure Cloud Business",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-outperformed-accelerated-171825575.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-22T17:18:25.000Z"
         },
         {
-          "title": "GitHub Runs “Over 20 Frontier Models.” Microsoft’s Developer Business Doesn’t Need OpenAI to Win",
-          "link": "https://www.tikr.com/blog/github-runs-over-20-frontier-models-microsofts-developer-business-doesnt-need-openai-to-win?ref=yahoofinance&tlnk=yf-261222-c5mxmj9j&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-22T12:06:34.000Z"
+          "title": "Managed AI-SOC Operations Services Market Forecast to Grow from $8.52 Billion (2026) to $26.38 Billion by 2032, Profiling IBM, Microsoft, CrowdStrike & 16 Other Key Players",
+          "link": "https://finance.yahoo.com/technology/ai/articles/managed-ai-soc-operations-services-171600633.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-22T17:16:00.000Z"
         },
         {
-          "title": "Opinion: The AI Trade “Simultaneously Demands Higher Rates” by Driving Inflation, per Luke Gromen. Meta and Microsoft’s Build Gets Pricier",
-          "link": "https://www.tikr.com/blog/opinion-the-ai-trade-simultaneously-demands-higher-rates-by-driving-inflation-per-luke-gromen-meta-and-microsofts-build-gets-pricier?ref=yahoofinance&tlnk=yf-261222-jcfmf7p8&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-22T11:36:30.000Z"
-        },
-        {
-          "title": "CrowdStrike Jumped 6% After Doubling In A Year",
-          "link": "https://www.trefis.com/stock/crwd/articles/636858/crowdstrike-jumped-6-after-doubling-this-year-13-of-19-jumps-like-it-were-lower-3-months-l/2026-12-21?.tsrc=rss",
-          "source": "trefis.com",
-          "at": "2026-12-22T11:00:21.000Z"
+          "title": "Microsoft’s (MSFT) Sharp Surge Validates the Scale of AI Investments",
+          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-sharp-surge-validates-164541743.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-22T16:45:41.000Z"
         }
       ],
       "actions": [
@@ -315,40 +315,46 @@
     "AMZN": {
       "news": [
         {
-          "title": "Big Tech's AI spending kept growing this year: Chart",
-          "link": "https://finance.yahoo.com/technology/article/big-techs-ai-spending-kept-growing-this-year-chart-100000636.html?.tsrc=rss",
+          "title": "Majority of investors see an AI capex cliff by 2028, Barclays survey shows",
+          "link": "https://finance.yahoo.com/markets/stocks/article/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-22T10:00:00.000Z"
+          "at": "2026-12-22T16:48:58.000Z"
         },
         {
-          "title": "Amazon's and Alphabet’s Anthropic Stakes Are Up 67% Since Its IPO. Here’s What That Means for Their Stocks.",
-          "link": "https://www.fool.com/investing/2026/12/22/amazon-alphabet-anthropic-stakes-up-67-since-ipo-what-means-for-stocks/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-22T12:35:01.000Z"
-        },
-        {
-          "title": "This Is Amazon's Secret Weapon for 2027",
-          "link": "https://www.fool.com/investing/2026/12/22/this-is-amazon-s-secret-weapon-for-2027/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-22T11:08:01.000Z"
-        },
-        {
-          "title": "Company News for Dec 22, 2026",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-22-2026-110500289.html?.tsrc=rss",
+          "title": "BofA Raises Vistra Stock Target Twice in Two Days to $215",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-raises-vistra-stock-target-201956301.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-22T11:05:00.000Z"
+          "at": "2026-12-22T20:19:56.000Z"
         },
         {
-          "title": "Better Buy for 2027: Amazon vs Costco",
-          "link": "https://www.fool.com/investing/2026/12/22/better-buy-for-2027-amazon-vs-costco/?.tsrc=rss",
+          "title": "What Will Decide Vistra Stock Over The Next Six Months?",
+          "link": "https://www.trefis.com/stock/vst/articles/637589/what-will-decide-vistra-stock-over-the-next-six-months/2026-12-22?.tsrc=rss",
+          "source": "trefis.com",
+          "at": "2026-12-22T20:00:04.000Z"
+        },
+        {
+          "title": "Amazon Is 1 of the Best Large-Cap Growth Stocks to Buy in December and Hold for 20 Years",
+          "link": "https://www.fool.com/investing/2026/12/22/amazon-is-1-of-the-best-large-cap-growth-stocks-to-buy-in-december-and-hold-for-20-years/?.tsrc=rss",
           "source": "fool.com",
-          "at": "2026-12-22T09:30:02.000Z"
+          "at": "2026-12-22T19:32:01.000Z"
+        },
+        {
+          "title": "The One Number X-Energy Stock Investors Should Watch",
+          "link": "https://www.trefis.com/stock/xe/articles/637553/the-one-number-x-energy-stock-investors-should-watch/2026-12-22?.tsrc=rss",
+          "source": "trefis.com",
+          "at": "2026-12-22T19:20:07.000Z"
         }
       ],
       "actions": []
     },
     "NDAQ": {
       "news": [
+        {
+          "title": "A Carmaker, a Hotel Group and a Household Brands Giant Join the Nasdaq-100",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/carmaker-hotel-group-household-brands-140000451.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-22T14:00:00.000Z"
+        },
         {
           "title": "Can Nasdaq's Index Business Sustain Its Strong Growth Momentum?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaqs-index-business-sustain-strong-170900839.html?.tsrc=rss",
@@ -372,12 +378,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/xp-adopts-nasdaq-calypso-support-084000682.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-16T08:40:00.000Z"
-        },
-        {
-          "title": "Intercontinental Exchange Bets $5.9 Billion on the Future of Bond Trading",
-          "link": "https://www.marketbeat.com/articles/intercontinental-exchange-bets-59-billion-on-the-future-of-bond-trading/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "source": "marketbeat.com",
-          "at": "2026-12-21T20:35:00.000Z"
         }
       ],
       "actions": [
@@ -398,6 +398,24 @@
     "NOW": {
       "news": [
         {
+          "title": "ServiceNow (NOW) Draws Securities Class Action Over AI Subscription Disclosures",
+          "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-draws-securities-class-161029359.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-22T16:10:29.000Z"
+        },
+        {
+          "title": "Down 49%, ServiceNow Stock Is on Pace for Its Worst Year Ever. Time to Buy the Dip?",
+          "link": "https://247wallst.com/investing/2026/12/22/down-49-servicenow-stock-is-on-pace-for-its-worst-year-ever-time-to-buy-the-dip/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-12-22T14:22:29.000Z"
+        },
+        {
+          "title": "Anthropic Is Working “to Replace as Many Third-Party Dependencies” as It Can, Says Its CEO. That’s Bad News for Salesforce and ServiceNow",
+          "link": "https://www.tikr.com/blog/anthropic-is-working-to-replace-as-many-third-party-dependencies-as-it-can-says-its-ceo-thats-bad-news-for-salesforce-and-servicenow?ref=yahoofinance&tlnk=yf-261222-x8967rw6&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-22T13:53:10.000Z"
+        },
+        {
           "title": "Can ServiceNow (NOW) Stock Rally 40% From Here?",
           "link": "https://www.trefis.com/stock/now/articles/637464/can-servicenow-now-stock-rally-40-from-here/2026-12-22?.tsrc=rss",
           "source": "trefis.com",
@@ -408,24 +426,6 @@
           "link": "https://finance.yahoo.com/technology/ai/articles/ai-workplace-automation-market-forecast-145000744.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-21T14:50:00.000Z"
-        },
-        {
-          "title": "IBM vs. ServiceNow: What Revenue Trends Tell Investors About These Tech Stocks",
-          "link": "https://www.fool.com/coverage/charts/2026/12/20/ibm-vs-servicenow-what-revenue-trends-tell-investors-about-these-tech-stocks/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-20T05:50:53.000Z"
-        },
-        {
-          "title": "ServiceNow (NOW) Deepens Its UK Cloud And AI Partner Ecosystem",
-          "link": "https://finance.yahoo.com/technology/ai/articles/servicenow-now-deepens-uk-cloud-231512761.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-18T23:15:12.000Z"
-        },
-        {
-          "title": "Opinion: “All Software Is Going to Be Designed for Agents.” Salesforce and ServiceNow Have to Rebuild Around It",
-          "link": "https://www.tikr.com/blog/opinion-all-software-is-going-to-be-designed-for-agents-salesforce-and-servicenow-have-to-rebuild-around-it?ref=yahoofinance&tlnk=yf-261218-295245fq&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-18T20:06:33.000Z"
         }
       ],
       "actions": []
