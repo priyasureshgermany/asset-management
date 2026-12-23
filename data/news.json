@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T20:39:32.384Z",
+  "at": "2026-12-23T00:58:28.907Z",
   "market": {
     "IN": [
       {
@@ -24,7 +24,7 @@
         "market": "Indian markets"
       },
       {
-        "title": "US Stock Market live: US stocks fall as chip export curbs trigger AI trade selloff",
+        "title": "US Stock Market Highlights: Nasdaq falls over 1% on chip-export curbs, Nvidia downgrade",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yields-wall-street-news-22nd-december-2026/liveblog/136952917.cms",
         "source": "Economic Times",
         "at": "2026-12-22T13:06:47.000Z",
@@ -297,10 +297,10 @@
           "at": "2026-12-22T17:16:00.000Z"
         },
         {
-          "title": "Microsoft’s (MSFT) Sharp Surge Validates the Scale of AI Investments",
-          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-sharp-surge-validates-164541743.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-22T16:45:41.000Z"
+          "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+          "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-22T22:28:02.000Z"
         }
       ],
       "actions": [
@@ -315,34 +315,34 @@
     "AMZN": {
       "news": [
         {
-          "title": "Majority of investors see an AI capex cliff by 2028, Barclays survey shows",
-          "link": "https://finance.yahoo.com/markets/stocks/article/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html?.tsrc=rss",
+          "title": "X Energy (XE) Plans 960 MW Small Modular Reactor Project At Beaver Valley",
+          "link": "https://finance.yahoo.com/energy/articles/x-energy-xe-plans-960-231453387.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-22T16:48:58.000Z"
+          "at": "2026-12-22T23:14:53.000Z"
         },
         {
-          "title": "BofA Raises Vistra Stock Target Twice in Two Days to $215",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-raises-vistra-stock-target-201956301.html?.tsrc=rss",
+          "title": "AI Shopping Agents “Pose a Huge Threat” to Amazon’s Ad Windfall, per Gary Vaynerchuk. Its Instinct Deal Is the Answer",
+          "link": "https://www.tikr.com/blog/ai-shopping-agents-pose-a-huge-threat-to-amazons-ad-windfall-per-gary-vaynerchuk-its-instinct-deal-is-the-answer?ref=yahoofinance&tlnk=yf-261222-9j2h3x73&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-22T22:52:20.000Z"
+        },
+        {
+          "title": "Amazon.com (AMZN), Why Is It Getting Fresh Attention Today?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-why-getting-221017841.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-22T20:19:56.000Z"
+          "at": "2026-12-22T22:10:17.000Z"
         },
         {
-          "title": "What Will Decide Vistra Stock Over The Next Six Months?",
-          "link": "https://www.trefis.com/stock/vst/articles/637589/what-will-decide-vistra-stock-over-the-next-six-months/2026-12-22?.tsrc=rss",
-          "source": "trefis.com",
-          "at": "2026-12-22T20:00:04.000Z"
-        },
-        {
-          "title": "Amazon Is 1 of the Best Large-Cap Growth Stocks to Buy in December and Hold for 20 Years",
-          "link": "https://www.fool.com/investing/2026/12/22/amazon-is-1-of-the-best-large-cap-growth-stocks-to-buy-in-december-and-hold-for-20-years/?.tsrc=rss",
+          "title": "3 Reasons to Buy Amazon Stock Like There's No Tomorrow",
+          "link": "https://www.fool.com/investing/2026/12/22/3-reasons-to-buy-amazon-stock-like-theres-no-tomorrow/?.tsrc=rss",
           "source": "fool.com",
-          "at": "2026-12-22T19:32:01.000Z"
+          "at": "2026-12-22T22:10:01.000Z"
         },
         {
-          "title": "The One Number X-Energy Stock Investors Should Watch",
-          "link": "https://www.trefis.com/stock/xe/articles/637553/the-one-number-x-energy-stock-investors-should-watch/2026-12-22?.tsrc=rss",
-          "source": "trefis.com",
-          "at": "2026-12-22T19:20:07.000Z"
+          "title": "Amazon (AMZN) Ascends While Market Falls: Some Facts to Note",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-ascends-while-market-214503479.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-22T21:45:03.000Z"
         }
       ],
       "actions": []
