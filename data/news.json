@@ -1,7 +1,21 @@
 {
-  "at": "2026-12-23T18:36:03.658Z",
+  "at": "2026-12-24T01:06:25.493Z",
   "market": {
     "IN": [
+      {
+        "title": "Global Market Today: Asian stocks gain on tech rebound, trade truce",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms",
+        "source": "Economic Times",
+        "at": "2026-12-24T00:49:50.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "US stocks end higher on Nvidia but trade choppy as inflation data spurs caution",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
+        "source": "Economic Times",
+        "at": "2026-12-23T21:06:28.000Z",
+        "market": "Indian markets"
+      },
       {
         "title": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
@@ -31,7 +45,7 @@
         "market": "Indian markets"
       },
       {
-        "title": "US Market Live Updates: US stocks steady after inflation data reinforces Fed rate hike outlook",
+        "title": "US Market Highlights: US stocks end higher as Nvidia leads chip rally, inflation concerns keep markets choppy",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
         "source": "Economic Times",
         "at": "2026-12-23T13:21:49.000Z",
@@ -42,20 +56,6 @@
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
         "source": "Economic Times",
         "at": "2026-12-23T12:29:14.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
-        "source": "Economic Times",
-        "at": "2026-12-23T12:28:09.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Rupee dips as year-end flows, oil worries pinch",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms",
-        "source": "Economic Times",
-        "at": "2026-12-23T10:30:58.000Z",
         "market": "Indian markets"
       }
     ],
@@ -250,34 +250,34 @@
     "MSFT": {
       "news": [
         {
+          "title": "ChatGPT faces backlash over a change to its $20 subscription",
+          "link": "https://www.thestreet.com/investing/chatgpt-faces-backlash-over-a-change-to-its-20-subscription?.tsrc=rss",
+          "source": "thestreet.com",
+          "at": "2026-12-23T22:47:00.000Z"
+        },
+        {
+          "title": "Microsoft CEO flags a costly new threat facing businesses",
+          "link": "https://www.thestreet.com/technology/microsoft-ceo-flags-cybersecurity-ai-attacks?.tsrc=rss",
+          "source": "thestreet.com",
+          "at": "2026-12-23T22:17:00.000Z"
+        },
+        {
+          "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is ‘Hamstringing’ Itself on AI Data Centers in Race With China",
+          "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "source": "benzinga.com",
+          "at": "2026-12-23T19:00:11.000Z"
+        },
+        {
+          "title": "Unusual Put Option Activity in Microsoft Ahead of Earnings Next Month - Is MSFT Too Cheap Here?",
+          "link": "https://www.barchart.com/story/news/9417003/unusual-put-option-activity-in-microsoft-ahead-of-earnings-next-month-is-msft-too-cheap-here?.tsrc=rss",
+          "source": "barchart.com",
+          "at": "2026-12-23T18:30:03.000Z"
+        },
+        {
           "title": "Azure Cloud Strength and AI Adoption Propel Microsoft (MSFT) to Top Portfolio Contributor",
           "link": "https://finance.yahoo.com/markets/stocks/articles/azure-cloud-strength-ai-adoption-181907259.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-23T18:19:07.000Z"
-        },
-        {
-          "title": "Microsoft Corporation (MSFT) Is Expanding Its AI Infrastructure as Azure Growth Accelerates",
-          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-corporation-msft-expanding-ai-174154091.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-23T17:41:54.000Z"
-        },
-        {
-          "title": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
-          "link": "https://www.fool.com/investing/2026/12/23/1-unstoppable-stock-to-buy-before-it-joins-nvidia-alphabet-in-the-3-trillion-club/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-23T17:20:03.000Z"
-        },
-        {
-          "title": "Are You Overpaying For Microsoft Stock Versus Its Rivals?",
-          "link": "https://www.trefis.com/stock/msft/articles/637898/are-you-overpaying-for-microsoft-stock-versus-its-rivals-2/2026-12-23?.tsrc=rss",
-          "source": "trefis.com",
-          "at": "2026-12-23T17:02:43.000Z"
-        },
-        {
-          "title": "Global Cognitive Media Market to Reach $45.48 Billion by 2031 as AI Adoption Accelerates | IBM, Google, AWS, Microsoft, and Salesforce Dominate",
-          "link": "https://finance.yahoo.com/media-advertising/articles/global-cognitive-media-market-reach-165100561.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-23T16:51:00.000Z"
         }
       ],
       "actions": [
@@ -298,16 +298,16 @@
           "at": "2026-12-23T17:27:44.000Z"
         },
         {
-          "title": "Citi calls 2027 'the year of personal agents' — and Google, Meta, and Amazon could cash in",
-          "link": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-23T16:39:38.000Z"
+          "title": "Prediction: Here's What a $1,000 Investment in Amazon Could Be Worth by 2036",
+          "link": "https://www.fool.com/investing/2026/12/23/prediction-heres-what-a-1000-investment-in-amazon-could-be-worth-by-2036/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-23T21:20:02.000Z"
         },
         {
-          "title": "NYC Mayor Mamdani takes on Big Tech, battling both Waymo and Amazon",
-          "link": "https://finance.yahoo.com/video/nyc-mayor-mamdani-takes-on-big-tech-battling-both-waymo-and-amazon-153537515.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-23T15:35:37.000Z"
+          "title": "Is Now a Good Time to Buy Amazon Stock?",
+          "link": "https://www.fool.com/investing/2026/12/23/is-now-a-good-time-to-buy-amazon-stock/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-23T21:04:01.000Z"
         },
         {
           "title": "Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy",
@@ -316,10 +316,10 @@
           "at": "2026-12-23T17:50:00.000Z"
         },
         {
-          "title": "Is Now a Good Time to Buy Amazon Stock?",
-          "link": "https://www.fool.com/investing/2026/12/23/is-now-a-good-time-to-buy-amazon-stock/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-23T15:50:01.000Z"
+          "title": "The Next Big Stock Market Winner May Not Be Who You Think",
+          "link": "https://247wallst.com/investing/2026/12/23/the-next-big-stock-market-winner-may-not-be-who-you-think/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-12-23T17:04:10.000Z"
         }
       ],
       "actions": []
