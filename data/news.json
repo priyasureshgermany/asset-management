@@ -1,7 +1,21 @@
 {
-  "at": "2026-12-24T18:14:03.122Z",
+  "at": "2026-12-25T01:01:31.159Z",
   "market": {
     "IN": [
+      {
+        "title": "Carlyle-backed Quest Global files for $1.2 billion IPO",
+        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
+        "source": "Economic Times",
+        "at": "2026-12-24T18:44:27.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
+        "source": "Economic Times",
+        "at": "2026-12-24T18:10:53.000Z",
+        "market": "Indian markets"
+      },
       {
         "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
@@ -17,7 +31,7 @@
         "market": "Indian markets"
       },
       {
-        "title": "US Stock Market live: US stocks end higher on Christmas Eve as trade optimism lifts Wall Street",
+        "title": "US Stock Market Highlights: US stocks end higher on Christmas Eve as trade optimism lifts Wall Street",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
         "source": "Economic Times",
         "at": "2026-12-24T13:40:23.000Z",
@@ -42,20 +56,6 @@
         "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
         "source": "Economic Times",
         "at": "2026-12-24T12:25:00.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
-        "source": "Economic Times",
-        "at": "2026-12-24T12:22:10.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
-        "source": "Economic Times",
-        "at": "2026-12-24T12:08:54.000Z",
         "market": "Indian markets"
       }
     ],
@@ -250,6 +250,18 @@
           "at": "2026-12-24T14:57:02.000Z"
         },
         {
+          "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+          "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
+          "source": "stocktwits.com",
+          "at": "2026-12-24T23:27:17.000Z"
+        },
+        {
+          "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-24T21:45:03.000Z"
+        },
+        {
           "title": "OpenAI's Latest Experiment Takes a Surprising Turn",
           "link": "https://finance.yahoo.com/technology/ai/articles/openais-latest-experiment-takes-surprising-164618673.html?.tsrc=rss",
           "source": "finance.yahoo.com",
@@ -260,18 +272,6 @@
           "link": "https://www.trefis.com/stock/msft/articles/638431/microsoft-has-more-demand-than-it-can-supply/2026-12-24?.tsrc=rss",
           "source": "trefis.com",
           "at": "2026-12-24T16:35:28.000Z"
-        },
-        {
-          "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
-          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-outperforms-ai-160810385.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-24T16:08:10.000Z"
-        },
-        {
-          "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027",
-          "link": "https://247wallst.com/investing/2026/12/24/this-magnificent-seven-stock-could-surprise-wall-street-in-2027/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-24T16:04:49.000Z"
         }
       ],
       "actions": [
@@ -292,6 +292,18 @@
           "at": "2026-12-24T14:27:56.000Z"
         },
         {
+          "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
+          "link": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot?.tsrc=rss",
+          "source": "thestreet.com",
+          "at": "2026-12-25T00:00:00.000Z"
+        },
+        {
+          "title": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
+          "link": "https://www.fool.com/investing/2026/12/24/if-you-invest-usd1-000-in-amazon-stock-right-now-here-s-what-it-could-be-worth-in-2036/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-24T18:39:02.000Z"
+        },
+        {
           "title": "Amazon and Uber Get Legal Relief Over NYC Delivery Rules",
           "link": "https://finance.yahoo.com/economy/policy/articles/amazon-uber-legal-relief-over-173841454.html?.tsrc=rss",
           "source": "finance.yahoo.com",
@@ -302,18 +314,6 @@
           "link": "https://www.trefis.com/stock/amzn/articles/638282/own-amazon-for-anthropic-its-stock-has-paid-little/2026-12-24?.tsrc=rss",
           "source": "trefis.com",
           "at": "2026-12-24T17:35:04.000Z"
-        },
-        {
-          "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-24T16:47:17.000Z"
-        },
-        {
-          "title": "Perplexity Seeks Appeal In Battle With Amazon",
-          "link": "https://www.mediapost.com/publications/article/420324/perplexity-seeks-appeal-in-battle-with-amazon.html?.tsrc=rss",
-          "source": "mediapost.com",
-          "at": "2026-12-24T16:19:59.000Z"
         }
       ],
       "actions": []
@@ -345,10 +345,10 @@
           "at": "2026-12-18T21:16:43.000Z"
         },
         {
-          "title": "Intercontinental Exchange Bets $5.9 Billion on the Future of Bond Trading",
-          "link": "https://www.marketbeat.com/articles/intercontinental-exchange-bets-59-billion-on-the-future-of-bond-trading/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "source": "marketbeat.com",
-          "at": "2026-12-21T20:35:00.000Z"
+          "title": "Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date December 15, 2026",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-announces-mid-month-open-192200515.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-24T19:22:00.000Z"
         }
       ],
       "actions": [
