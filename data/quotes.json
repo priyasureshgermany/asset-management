@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-24T22:08:40.418Z",
+  "at": "2026-12-25T22:07:10.190Z",
   "fx": {
-    "EURINR": 99.4349,
-    "EURUSD": 1.07,
-    "EURSEK": 11.226
+    "EURINR": 99.4578,
+    "EURUSD": 1.0704,
+    "EURSEK": 11.2323
   },
   "quotes": {
     "HDFCBANK.NS": {
@@ -12,7 +12,7 @@
       "name": "HDFC Bank Limited",
       "sector": "Financial Services",
       "in": {
-        "EUR": 8.65,
+        "EUR": 8.64,
         "INR": 859.8
       }
     },
@@ -32,7 +32,7 @@
       "name": "Reliance Industries Limited",
       "sector": "Energy",
       "in": {
-        "EUR": 12.36,
+        "EUR": 12.35,
         "INR": 1228.8
       }
     },
@@ -52,7 +52,7 @@
       "name": "Tata Consultancy Services Limited",
       "sector": "Technology",
       "in": {
-        "EUR": 24.89,
+        "EUR": 24.88,
         "INR": 2474.9
       }
     },
@@ -92,7 +92,7 @@
       "name": "Varun Beverages Limited",
       "sector": "Consumer Defensive",
       "in": {
-        "EUR": 4.21,
+        "EUR": 4.2,
         "INR": 418.2
       }
     },
@@ -132,7 +132,7 @@
       "name": "Indian Oil Corporation Limited",
       "sector": "Energy",
       "in": {
-        "EUR": 1.48,
+        "EUR": 1.47,
         "INR": 146.69
       }
     },
@@ -192,7 +192,7 @@
       "name": "Nippon India ETF Nifty Bank BeES",
       "sector": "Index",
       "in": {
-        "EUR": 6.56,
+        "EUR": 6.55,
         "INR": 651.82
       }
     },
@@ -212,8 +212,8 @@
       "name": "Intuit Inc.",
       "sector": "Technology",
       "in": {
-        "EUR": 265.8,
-        "INR": 26430.17
+        "EUR": 265.7,
+        "INR": 26426.38
       }
     },
     "MSFT": {
@@ -222,8 +222,8 @@
       "name": "Microsoft Corporation",
       "sector": "Technology",
       "in": {
-        "EUR": 436.1,
-        "INR": 43363.84
+        "EUR": 435.94,
+        "INR": 43357.62
       }
     },
     "AMZN": {
@@ -232,8 +232,8 @@
       "name": "Amazon.com, Inc.",
       "sector": "Consumer Cyclical",
       "in": {
-        "EUR": 256.27,
-        "INR": 25482.28
+        "EUR": 256.18,
+        "INR": 25478.63
       }
     },
     "NDAQ": {
@@ -242,8 +242,8 @@
       "name": "Nasdaq, Inc.",
       "sector": "Financial Services",
       "in": {
-        "EUR": 107.58,
-        "INR": 10697.15
+        "EUR": 107.54,
+        "INR": 10695.62
       }
     },
     "NOW": {
@@ -252,8 +252,8 @@
       "name": "ServiceNow, Inc.",
       "sector": "Technology",
       "in": {
-        "EUR": 75.01,
-        "INR": 7458.55
+        "EUR": 74.98,
+        "INR": 7457.48
       }
     },
     "WKL.AS": {
@@ -263,7 +263,7 @@
       "sector": "Industrials",
       "in": {
         "EUR": 97.88,
-        "INR": 9732.69
+        "INR": 9734.93
       }
     },
     "LIME.ST": {
@@ -272,8 +272,8 @@
       "name": "Lime Technologies AB (publ)",
       "sector": "Technology",
       "in": {
-        "EUR": 22.09,
-        "INR": 2196.67
+        "EUR": 22.08,
+        "INR": 2195.95
       }
     }
   },
