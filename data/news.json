@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T18:15:33.788Z",
+  "at": "2026-12-26T00:51:16.064Z",
   "market": {
     "IN": [
       {
@@ -203,12 +203,6 @@
           "at": "2026-12-21T17:27:52.000Z"
         },
         {
-          "title": "Bending Spoons Cuts Acquired Costs Nearly 60%, and “Revenue Is Up More Than 30%.” Deep Cuts Aren’t Killing Growth",
-          "link": "https://www.tikr.com/blog/bending-spoons-cuts-acquired-costs-nearly-60-and-revenue-is-up-more-than-30-deep-cuts-arent-killing-growth?ref=yahoofinance&tlnk=yf-261218-2gr3r7p6&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-18T19:21:51.000Z"
-        },
-        {
           "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
           "link": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html?.tsrc=rss",
           "source": "finance.yahoo.com",
@@ -219,6 +213,12 @@
           "link": "https://www.trefis.com/stock/intu/articles/637515/what-is-the-one-risk-every-intuit-investor-should-know/2026-12-22?.tsrc=rss",
           "source": "trefis.com",
           "at": "2026-12-22T16:50:31.000Z"
+        },
+        {
+          "title": "Upstart Just Gained 15% in a Week but Is Still Down 58% in 2026. Did It Just Mark the Bottom?",
+          "link": "https://www.tikr.com/blog/upstart-just-gained-15-in-a-week-but-is-still-down-58-in-2026-did-it-just-mark-the-bottom?ref=yahoofinance&tlnk=yf-261222-jqv82r2m&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-22T11:45:42.000Z"
         }
       ],
       "actions": [
@@ -232,6 +232,12 @@
     },
     "MSFT": {
       "news": [
+        {
+          "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-fully-valued-following-190740239.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-25T19:07:40.000Z"
+        },
         {
           "title": "VIG Pays Quarterly. WisdomTree’s $16 Billion Dividend Growth ETF Pays Every Month and Has Averaged About 12.5% a Year Since 2013",
           "link": "https://247wallst.com/investing/etf/2026/12/25/vig-pays-quarterly-wisdomtrees-16-billion-dividend-growth-etf-pays-every-month-and-has-averaged-about-12-5-a-year-since-2013/?.tsrc=rss",
@@ -255,12 +261,6 @@
           "link": "https://www.tikr.com/blog/openai-slowdown-microsoft-stock?ref=yahoofinance&tlnk=yf-261225-hc35wqcm&.tsrc=rss",
           "source": "tikr.com",
           "at": "2026-12-25T15:50:30.000Z"
-        },
-        {
-          "title": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/azure-acceleration-strengthens-microsoft-corp-145045677.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-25T14:50:45.000Z"
         }
       ],
       "actions": [
@@ -274,6 +274,12 @@
     },
     "AMZN": {
       "news": [
+        {
+          "title": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
+          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-25T22:07:07.000Z"
+        },
         {
           "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
           "link": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/?.tsrc=rss",
@@ -297,12 +303,6 @@
           "link": "https://finance.yahoo.com/small-business/articles/amazon-now-lists-nearly-200-122800013.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-25T12:28:00.000Z"
-        },
-        {
-          "title": "Amazon Is Seth Klarman’s Biggest Position: $933 Million, 18% of His Stock Portfolio",
-          "link": "https://www.tikr.com/blog/amazon-is-seth-klarmans-biggest-position-933-million-18-of-his-stock-portfolio?ref=yahoofinance&tlnk=yf-261225-rv895f57&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-25T12:07:52.000Z"
         }
       ],
       "actions": []
@@ -322,10 +322,10 @@
           "at": "2026-12-21T17:10:47.000Z"
         },
         {
-          "title": "Anthropic’s Amodei Charms on 60 Minutes Before Nasdaq-100 Entry",
-          "link": "https://app.moby.co/home/news/news-amodei-charms-on-60-minutes-before-nasdaq-100-entry?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-          "source": "app.moby.co",
-          "at": "2026-12-18T21:16:43.000Z"
+          "title": "3 Stocks Benefiting From Higher Treasury Yields Through Market Infrastructure",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-benefiting-higher-treasury-230924884.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-25T23:09:24.000Z"
         },
         {
           "title": "Nasdaq Stock Is Outperforming Its Namesake Index—and Its Dividend Keeps Growing",
