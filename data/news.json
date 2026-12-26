@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-26T17:15:25.059Z",
+  "at": "2026-12-26T21:19:49.120Z",
   "market": {
     "IN": [
       {
@@ -233,6 +233,12 @@
     "MSFT": {
       "news": [
         {
+          "title": "Paychex (PAYX) Brings WISE Workforce Intelligence Into More Everyday AI Tools",
+          "link": "https://finance.yahoo.com/technology/ai/articles/paychex-payx-brings-wise-workforce-170855207.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-26T17:08:55.000Z"
+        },
+        {
           "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
           "link": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
           "source": "247wallst.com",
@@ -255,12 +261,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-fully-valued-following-190740239.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-25T19:07:40.000Z"
-        },
-        {
-          "title": "Wipro’s AI Metrics: Distinguishing Activity from Outcome",
-          "link": "https://finance.yahoo.com/technology/ai/articles/wipro-ai-metrics-distinguishing-activity-143417044.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-26T14:34:17.000Z"
         }
       ],
       "actions": [
@@ -274,6 +274,12 @@
     },
     "AMZN": {
       "news": [
+        {
+          "title": "Should Joint Employer Ruling Require Action From Amazon (AMZN) Investors?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/joint-employer-ruling-require-action-170831090.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-26T17:08:31.000Z"
+        },
         {
           "title": "SpaceX Will Be “Building More Than Amazon” in 2027, per SemiAnalysis. Can Amazon’s Capex Keep Up?",
           "link": "https://www.tikr.com/blog/spacex-will-be-building-more-than-amazon-in-2027-per-semianalysis-can-amazons-capex-keep-up?ref=yahoofinance&tlnk=yf-261226-w5p8fxfg&.tsrc=rss",
@@ -297,12 +303,6 @@
           "link": "https://www.tikr.com/blog/big-techs-buybacks-have-collapsed-this-year-that-cash-is-flowing-into-the-microns-per-josh-brown?ref=yahoofinance&tlnk=yf-261226-m5hcxq2x&.tsrc=rss",
           "source": "tikr.com",
           "at": "2026-12-26T12:20:19.000Z"
-        },
-        {
-          "title": "Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.",
-          "link": "https://www.fool.com/investing/2026/12/26/got-1000-2-magnificent-ai-stocks-to-buy-before-2027/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-26T12:20:02.000Z"
         }
       ],
       "actions": []
