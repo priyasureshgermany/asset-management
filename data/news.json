@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T12:35:08.107Z",
+  "at": "2026-12-27T19:23:21.681Z",
   "market": {
     "IN": [
       {
@@ -233,6 +233,18 @@
     "MSFT": {
       "news": [
         {
+          "title": "Jim Cramer: “The Domestic Users of Semiconductors Are the Winners.” That’s Good News for Meta and Microsoft",
+          "link": "https://www.tikr.com/blog/jim-cramer-the-domestic-users-of-semiconductors-are-the-winners-thats-good-news-for-meta-and-microsoft?ref=yahoofinance&tlnk=yf-261227-v5x2xhcg&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-27T16:07:23.000Z"
+        },
+        {
+          "title": "Microsoft, Nvidia And 4 Giants Earn $470 Billion More",
+          "link": "https://www.trefis.com/stock/msft/articles/638683/microsoft-nvidia-and-4-giants-earn-470-billion-more/2026-12-27?.tsrc=rss",
+          "source": "trefis.com",
+          "at": "2026-12-27T16:00:05.000Z"
+        },
+        {
           "title": "Paychex (PAYX) Brings WISE Workforce Intelligence Into More Everyday AI Tools",
           "link": "https://finance.yahoo.com/technology/ai/articles/paychex-payx-brings-wise-workforce-170855207.html?.tsrc=rss",
           "source": "finance.yahoo.com",
@@ -249,18 +261,6 @@
           "link": "https://www.tikr.com/blog/opinion-us-hyperscalers-to-spend-around-1-7-trillion-in-2027-per-morgan-stanleys-serena-tang-so-who-collects-the-most?ref=yahoofinance&tlnk=yf-261226-j549cr8m&.tsrc=rss",
           "source": "tikr.com",
           "at": "2026-12-26T14:50:30.000Z"
-        },
-        {
-          "title": "Opinion: The Street Is “Massively Mispricing” Microsoft’s 2027 Growth, per Dan Niles. Time to Buy?",
-          "link": "https://www.tikr.com/blog/opinion-the-street-is-massively-mispricing-microsofts-2027-growth-per-dan-niles-time-to-buy?ref=yahoofinance&tlnk=yf-261226-3284fmj9&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-26T06:47:02.000Z"
-        },
-        {
-          "title": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
-          "link": "https://247wallst.com/personal-finance/2026/12/26/he-swears-hell-never-give-an-ai-company-a-dime-his-900000-401k-just-bought-one-without-asking-him/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-26T19:03:41.000Z"
         }
       ],
       "actions": [
@@ -275,34 +275,34 @@
     "AMZN": {
       "news": [
         {
-          "title": "‘What makes companies money tends to stick’: Top economist Nick Bloom says hybrid work survived the return-to-office wave because it pays",
-          "link": "https://finance.yahoo.com/small-business/articles/makes-companies-money-tends-stick-093000028.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-27T09:30:00.000Z"
+          "title": "Will Anthropic Stock Be Worth More Than Amazon?",
+          "link": "https://www.trefis.com/stock/amzn/articles/638681/will-anthropic-stock-be-worth-more-than-amazon/2026-12-27?.tsrc=rss",
+          "source": "trefis.com",
+          "at": "2026-12-27T16:50:03.000Z"
         },
         {
-          "title": "Jeff Bezos Paid $10,000 for His Amazon Founder’s Stock. MacKenzie Scott Left Their Divorce With $38 Billion of It, Untaxed. The Same IRS Rule Leaves a 69-Year-Old Who Took 2,000 Shares in Hers With a $100,000 Tax Bill",
-          "link": "https://247wallst.com/investing/2026/12/26/jeff-bezos-paid-10000-for-his-amazon-founders-stock-mackenzie-scott-left-their-divorce-with-38-billion-of-it-untaxed-the-same-irs-rule-leaves-a-69-year-old-who-took-2000-shares-in-hers/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-27T02:47:00.000Z"
-        },
-        {
-          "title": "Should Joint Employer Ruling Require Action From Amazon (AMZN) Investors?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/joint-employer-ruling-require-action-170831090.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-26T17:08:31.000Z"
-        },
-        {
-          "title": "SpaceX Will Be “Building More Than Amazon” in 2027, per SemiAnalysis. Can Amazon’s Capex Keep Up?",
-          "link": "https://www.tikr.com/blog/spacex-will-be-building-more-than-amazon-in-2027-per-semianalysis-can-amazons-capex-keep-up?ref=yahoofinance&tlnk=yf-261226-w5p8fxfg&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-26T15:37:06.000Z"
-        },
-        {
-          "title": "Amazon's Chip Business Is Becoming a Moat of Its Own",
-          "link": "https://www.fool.com/investing/2026/12/26/amazon-s-chip-business-is-becoming-a-moat-of-its-own/?.tsrc=rss",
+          "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/27/beyond-nvidia-and-amazon-3-ai-stocks-i-d-love-to-buy-in-2027/?.tsrc=rss",
           "source": "fool.com",
-          "at": "2026-12-26T15:20:02.000Z"
+          "at": "2026-12-27T16:38:01.000Z"
+        },
+        {
+          "title": "Amazon Reportedly Wants a “Fair Fee” From Meta’s and OpenAI’s Shopping Agents. That Turns a Threat Into a Toll",
+          "link": "https://www.tikr.com/blog/amazon-reportedly-wants-a-fair-fee-from-metas-and-openais-shopping-agents-that-turns-a-threat-into-a-toll?ref=yahoofinance&tlnk=yf-261227-gxq9g9p9&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-27T16:09:50.000Z"
+        },
+        {
+          "title": "AWS Is Growing 39% and Amazon Is Up 21.1% in 2026. Free Cash Flow Is Going the Other Way",
+          "link": "https://www.tikr.com/blog/aws-is-growing-39-and-amazon-is-up-21-1-in-2026-free-cash-flow-is-going-the-other-way?ref=yahoofinance&tlnk=yf-261227-wfwjx6cm&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-27T15:36:50.000Z"
+        },
+        {
+          "title": "Amazon Is “One of the Most Underappreciated Robotics Plays.” Goldman’s Cost Math Says Retail Margins Have Room to Run",
+          "link": "https://www.tikr.com/blog/amazon-is-one-of-the-most-underappreciated-robotics-plays-goldmans-cost-math-says-retail-margins-have-room-to-run?ref=yahoofinance&tlnk=yf-261227-q449r3fm&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-27T12:29:07.000Z"
         }
       ],
       "actions": []
