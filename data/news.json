@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T19:23:21.681Z",
+  "at": "2026-12-28T00:31:28.675Z",
   "market": {
     "IN": [
       {
@@ -163,8 +163,8 @@
       "news": [
         {
           "title": "Varun Beverages pulls out of Dairibord deal",
-          "link": "https://www.just-drinks.com/news/varun-beverages-pulls-out-of-dairibord-deal/?.tsrc=rss",
-          "source": "just-drinks.com",
+          "link": "https://www.just-food.com/news/varun-beverages-pulls-out-of-dairibord-deal/?.tsrc=rss",
+          "source": "just-food.com",
           "at": "2026-12-23T13:25:45.000Z"
         }
       ],
@@ -233,6 +233,18 @@
     "MSFT": {
       "news": [
         {
+          "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+          "link": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2026-12-27T22:23:00.000Z"
+        },
+        {
+          "title": "Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays",
+          "link": "https://www.tikr.com/blog/microsoft-is-down-1-3-in-2026-despite-48-azure-growth-januarys-report-must-show-capex-pays?ref=yahoofinance&tlnk=yf-261227-phcghv3f&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-27T20:20:33.000Z"
+        },
+        {
           "title": "Jim Cramer: “The Domestic Users of Semiconductors Are the Winners.” That’s Good News for Meta and Microsoft",
           "link": "https://www.tikr.com/blog/jim-cramer-the-domestic-users-of-semiconductors-are-the-winners-thats-good-news-for-meta-and-microsoft?ref=yahoofinance&tlnk=yf-261227-v5x2xhcg&.tsrc=rss",
           "source": "tikr.com",
@@ -249,18 +261,6 @@
           "link": "https://finance.yahoo.com/technology/ai/articles/paychex-payx-brings-wise-workforce-170855207.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-26T17:08:55.000Z"
-        },
-        {
-          "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
-          "link": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-26T15:08:29.000Z"
-        },
-        {
-          "title": "Opinion: US Hyperscalers to Spend “Around $1.7 Trillion” in 2027, per Morgan Stanley’s Serena Tang. So Who Collects the Most?",
-          "link": "https://www.tikr.com/blog/opinion-us-hyperscalers-to-spend-around-1-7-trillion-in-2027-per-morgan-stanleys-serena-tang-so-who-collects-the-most?ref=yahoofinance&tlnk=yf-261226-j549cr8m&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-26T14:50:30.000Z"
         }
       ],
       "actions": [
@@ -299,10 +299,10 @@
           "at": "2026-12-27T15:36:50.000Z"
         },
         {
-          "title": "Amazon Is “One of the Most Underappreciated Robotics Plays.” Goldman’s Cost Math Says Retail Margins Have Room to Run",
-          "link": "https://www.tikr.com/blog/amazon-is-one-of-the-most-underappreciated-robotics-plays-goldmans-cost-math-says-retail-margins-have-room-to-run?ref=yahoofinance&tlnk=yf-261227-q449r3fm&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-27T12:29:07.000Z"
+          "title": "Amazon Stock Has Been In a Trading Range - How to Play AMZN Here",
+          "link": "https://www.barchart.com/story/news/9446742/amazon-stock-has-been-in-a-trading-range-how-to-play-amzn-here?.tsrc=rss",
+          "source": "barchart.com",
+          "at": "2026-12-27T14:00:03.000Z"
         }
       ],
       "actions": []
