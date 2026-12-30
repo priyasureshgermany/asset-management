@@ -1,9 +1,16 @@
 {
-  "at": "2026-12-30T13:36:00.326Z",
+  "at": "2026-12-30T21:01:21.141Z",
   "market": {
     "IN": [
       {
-        "title": "US Stock Market live: Nasdaq, S&P 500 futures edge higher as chip stocks recover; Fed minutes in focus",
+        "title": "Adani Ports hits the high notes as ITC, TCS drag in Nifty 50’s 2026 scorecard",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-hits-the-high-notes-as-itc-tcs-drag-in-nifty-50s-2026-scorecard/slideshow/137175528.cms",
+        "source": "Economic Times",
+        "at": "2026-12-30T15:13:20.000Z",
+        "market": "Indian markets"
+      },
+      {
+        "title": "US Stock Market live: US stocks fall over 1% as Fed minutes signal more rate hikes",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
         "source": "Economic Times",
         "at": "2026-12-30T13:06:47.000Z",
@@ -50,25 +57,25 @@
         "source": "Economic Times",
         "at": "2026-12-30T08:56:10.000Z",
         "market": "Indian markets"
-      },
-      {
-        "title": "China issues $6 billion in special bonds for goods trade-in funds",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/articleshow/137164410.cms",
-        "source": "Economic Times",
-        "at": "2026-12-30T08:55:23.000Z",
-        "market": "Indian markets"
       }
     ],
     "GLOBAL": [
       {
-        "title": "FTSE 100 today: Stocks eye longest win streak of 2026 as consumer shares support",
+        "title": "European Equities Higher in Wednesday Trading; Stellantis Sells StarPlus Energy Stake to Samsung SDI",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-higher-wednesday-trading-170208256.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "at": "2026-12-30T17:02:08.000Z",
+        "market": "European markets"
+      },
+      {
+        "title": "FTSE 100 today: Stocks close marginally higher, post longest win streak of 2026",
         "link": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-edge-091810887.html?.tsrc=rss",
         "source": "finance.yahoo.com",
         "at": "2026-12-30T09:18:10.000Z",
         "market": "European markets"
       },
       {
-        "title": "European shares extend gains to 9th session, shrugging off cyberattack jitters",
+        "title": "European shares rise for 9th straight day, shrugging off cyberattack jitters",
         "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-extend-gains-9th-085027514.html?.tsrc=rss",
         "source": "finance.yahoo.com",
         "at": "2026-12-30T08:50:27.000Z",
@@ -107,13 +114,6 @@
         "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-rise-monday-trading-170235371.html?.tsrc=rss",
         "source": "finance.yahoo.com",
         "at": "2026-12-28T17:02:35.000Z",
-        "market": "European markets"
-      },
-      {
-        "title": "European Bourses Muted Midday Monday as Volumes Thin, London Remains on Holiday",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/european-bourses-muted-midday-monday-123536593.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "at": "2026-12-28T12:35:36.000Z",
         "market": "European markets"
       }
     ]
@@ -195,10 +195,22 @@
     "INTU": {
       "news": [
         {
-          "title": "The SaaSpocalypse isn't over. It's just gone into stealth mode",
-          "link": "https://finance.yahoo.com/video/the-saaspocalypse-isnt-over-its-just-gone-into-stealth-mode-214633576.html?.tsrc=rss",
+          "title": "Should AI Spending Pressure Require Action From Intuit Stock Investors?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ai-spending-pressure-require-action-180729119.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-29T21:46:33.000Z"
+          "at": "2026-12-30T18:07:29.000Z"
+        },
+        {
+          "title": "Intuit vs. Synopsys: Which Tech Company Has the Better Revenue Trend?",
+          "link": "https://www.fool.com/coverage/charts/2026/12/30/intuit-vs-synopsys-which-tech-company-has-the-better-revenue-trend/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2026-12-30T16:49:03.000Z"
+        },
+        {
+          "title": "Intuit Boosts Buybacks to $1.5B: Will Returns Improve?",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/intuit-boosts-buybacks-1-5b-133600529.html?.tsrc=rss",
+          "source": "finance.yahoo.com",
+          "at": "2026-12-30T13:36:00.000Z"
         },
         {
           "title": "Buying Intuit Cheap Only Works If QuickBooks Keeps Growing",
@@ -207,22 +219,10 @@
           "at": "2026-12-30T12:30:27.000Z"
         },
         {
-          "title": "Intuit Stock Is Having Its Worst Year Since 1996 as CFO Sells 97% of Shares",
-          "link": "https://247wallst.com/investing/2026/12/29/intuit-stock-is-having-its-worst-year-since-1996-as-cfo-sells-97-of-shares/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-29T16:57:30.000Z"
-        },
-        {
-          "title": "Intuit (INTU) Stock Could Trade At A Discount After The Mailchimp Sale",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/intuit-intu-stock-could-trade-140857145.html?.tsrc=rss",
+          "title": "The SaaSpocalypse isn't over. It's just gone into stealth mode",
+          "link": "https://finance.yahoo.com/video/the-saaspocalypse-isnt-over-its-just-gone-into-stealth-mode-214633576.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-24T14:08:57.000Z"
-        },
-        {
-          "title": "A stealth SaaSpocalypse is hammering Salesforce and ServiceNow: Chart of the Day",
-          "link": "https://finance.yahoo.com/markets/article/a-stealth-saaspocalypse-is-hammering-salesforce-and-servicenow-chart-of-the-day-110000360.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-30T11:00:00.000Z"
+          "at": "2026-12-29T21:46:33.000Z"
         }
       ],
       "actions": [
@@ -237,34 +237,34 @@
     "MSFT": {
       "news": [
         {
-          "title": "Oracle vs Microsoft: comparing AI valuations and investment cases",
-          "link": "https://finance.yahoo.com/technology/ai/articles/oracle-vs-microsoft-comparing-ai-131927252.html?.tsrc=rss",
+          "title": "Microsoft’s AI Monetization Push Is Gaining Momentum. Hedge Funds Are Taking Notice",
+          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-ai-monetization-push-gaining-202211339.html?.tsrc=rss",
           "source": "finance.yahoo.com",
-          "at": "2026-12-30T13:19:27.000Z"
+          "at": "2026-12-30T20:22:11.000Z"
         },
         {
-          "title": "Should You Buy Microsoft Stock Before Jan. 27?",
-          "link": "https://www.fool.com/investing/2026/12/30/should-you-buy-microsoft-stock-before-jan-27/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2026-12-30T12:06:01.000Z"
+          "title": "Don’t wait: Buy these stocks before a 10–15% rally",
+          "link": "https://www.thestreet.com/video/dont-wait-buy-these-stocks-before-a-10-15-rally?.tsrc=rss",
+          "source": "thestreet.com",
+          "at": "2026-12-30T19:41:19.000Z"
         },
         {
-          "title": "Microsoft AI Chief Predicts 100,000 Humanoid Robot Shipments",
-          "link": "https://finance.yahoo.com/technology/ai/articles/microsoft-ai-chief-predicts-100-115428595.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-30T11:54:28.000Z"
+          "title": "Microsoft Could Cut 111,500 Jobs By 2028. History Says It Won't",
+          "link": "https://www.trefis.com/stock/msft/articles/631650/microsoft-could-cut-111-500-jobs-by-2028-history-says-it-won-t/2026-12-30?.tsrc=rss",
+          "source": "trefis.com",
+          "at": "2026-12-30T16:35:15.000Z"
         },
         {
-          "title": "“Less Than 1% of All Corporations” Use AI Agents Yet, per Dan Niles. That’s a Long Runway for Microsoft",
-          "link": "https://www.tikr.com/blog/less-than-1-of-all-corporations-use-ai-agents-yet-per-dan-niles-thats-a-long-runway-for-microsoft?ref=yahoofinance&tlnk=yf-261230-xxcfv675&.tsrc=rss",
+          "title": "Voters Sided Against Data Centers in 40 of 41 Ballot Measures. That’s a Risk to Nvidia’s Buyers",
+          "link": "https://www.tikr.com/blog/voters-sided-against-data-centers-in-40-of-41-ballot-measures-thats-a-risk-to-nvidias-buyers?ref=yahoofinance&tlnk=yf-261230-6q5g2hfq&.tsrc=rss",
           "source": "tikr.com",
-          "at": "2026-12-30T11:50:43.000Z"
+          "at": "2026-12-30T16:11:43.000Z"
         },
         {
-          "title": "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?",
-          "link": "https://beincrypto.com/microsoft-leaders-ai-concerns-spending/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-          "source": "beincrypto.com",
-          "at": "2026-12-30T04:28:38.000Z"
+          "title": "How Far Could Microsoft Stock Fall Next Year?",
+          "link": "https://www.trefis.com/stock/msft/articles/640204/how-far-could-microsoft-stock-fall-next-year/2026-12-30?.tsrc=rss",
+          "source": "trefis.com",
+          "at": "2026-12-30T16:00:04.000Z"
         }
       ],
       "actions": [
@@ -279,34 +279,34 @@
     "AMZN": {
       "news": [
         {
-          "title": "Think Amazon Is an AI Company? Not So Fast.",
-          "link": "https://www.fool.com/investing/2026/12/30/think-amazon-is-an-ai-company-not-so-fast/?.tsrc=rss",
+          "title": "I Own Alphabet and Amazon Stock. Do I Really Need to Own Anthropic, Too?",
+          "link": "https://www.fool.com/investing/2026/12/30/i-own-alphabet-and-amazon-stock-do-i-really-need-to-own-anthropic-too/?.tsrc=rss",
           "source": "fool.com",
-          "at": "2026-12-30T12:40:02.000Z"
+          "at": "2026-12-30T18:35:01.000Z"
         },
         {
-          "title": "Amazon Just Locked Up 20 Years of Nuclear Power. Here’s the Stock to Research Before Investing More in AMZN",
-          "link": "https://247wallst.com/investing/2026/12/30/amazon-just-locked-up-20-years-of-nuclear-power-heres-the-stock-to-research-before-investing-more-in-amzn/?.tsrc=rss",
+          "title": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
+          "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64513545/big-tech-sp500-spending-2027?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "source": "benzinga.com",
+          "at": "2026-12-30T18:23:19.000Z"
+        },
+        {
+          "title": "Chinese electric cars. Would you buy?",
+          "link": "https://ca.finance.yahoo.com/video/chinese-electric-cars-buy-181235156.html?.tsrc=rss",
+          "source": "ca.finance.yahoo.com",
+          "at": "2026-12-30T18:12:35.000Z"
+        },
+        {
+          "title": "Wall Street Sees 40% Upside in Amazon. Here’s Why.",
+          "link": "https://247wallst.com/investing/2026/12/30/wall-street-sees-40-upside-in-amazon-heres-why/?.tsrc=rss",
           "source": "247wallst.com",
-          "at": "2026-12-30T12:33:57.000Z"
+          "at": "2026-12-30T17:33:11.000Z"
         },
         {
-          "title": "Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-amazon-stock-112859565.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-30T11:28:59.000Z"
-        },
-        {
-          "title": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
-          "link": "https://247wallst.com/investing/2026/12/30/jim-cramer-predicted-an-amazon-breakout-and-shares-gained-nearly-6-in-less-than-2-weeks/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2026-12-30T11:17:33.000Z"
-        },
-        {
-          "title": "The Trade Desk Is Down 63% From Its January High. What Will It Take to Get Back to $40?",
-          "link": "https://www.tikr.com/blog/the-trade-desk-is-down-63-from-its-january-high-what-will-it-take-to-get-back-to-40?ref=yahoofinance&tlnk=yf-261230-mfc8hw6r&.tsrc=rss",
+          "title": "Anthropic’s Business Uptake Was “Vastly Outpacing” OpenAI’s, per Scott Galloway. That’s Great News for Amazon and Alphabet",
+          "link": "https://www.tikr.com/blog/anthropics-business-uptake-was-vastly-outpacing-openais-per-scott-galloway-thats-great-news-for-amazon-and-alphabet?ref=yahoofinance&tlnk=yf-261230-965w9jvw&.tsrc=rss",
           "source": "tikr.com",
-          "at": "2026-12-30T11:06:29.000Z"
+          "at": "2026-12-30T17:25:58.000Z"
         }
       ],
       "actions": []
@@ -362,10 +362,16 @@
     "NOW": {
       "news": [
         {
-          "title": "A stealth SaaSpocalypse is hammering Salesforce and ServiceNow: Chart of the Day",
-          "link": "https://finance.yahoo.com/markets/article/a-stealth-saaspocalypse-is-hammering-salesforce-and-servicenow-chart-of-the-day-110000360.html?.tsrc=rss",
+          "title": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
+          "link": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-30T11:00:00.000Z"
+        },
+        {
+          "title": "ServiceNow Is Down 45% in 2026 While Shopify Is Up 14%: Which Is the Better Buy?",
+          "link": "https://www.tikr.com/blog/servicenow-is-down-45-in-2026-while-shopify-is-up-14-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-h54vp8rx&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2026-12-30T20:07:21.000Z"
         },
         {
           "title": "ServiceNow, Salesforce, and Datadog: three SaaS stocks to watch in 2027",
@@ -380,16 +386,10 @@
           "at": "2026-12-30T12:55:12.000Z"
         },
         {
-          "title": "ServiceNow (NOW) Lands EY Rollout, Is The Discount To Fair Value Too Wide?",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-lands-ey-rollout-191924937.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-29T19:19:24.000Z"
-        },
-        {
-          "title": "ServiceNow (NOW) Stock May Be Overvalued On AI Lawsuit Claims",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-now-stock-may-overvalued-180643615.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-29T18:06:43.000Z"
+          "title": "2 Comeback Stocks Investors Are Watching Closely in 2027",
+          "link": "https://www.barchart.com/story/news/9477684/2-comeback-stocks-investors-are-watching-closely-in-2027?.tsrc=rss",
+          "source": "barchart.com",
+          "at": "2026-12-30T12:30:03.000Z"
         }
       ],
       "actions": []
