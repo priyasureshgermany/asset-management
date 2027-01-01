@@ -1,7 +1,14 @@
 {
-  "at": "2027-01-01T14:26:17.274Z",
+  "at": "2027-01-01T21:33:11.497Z",
   "market": {
     "IN": [
+      {
+        "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
+        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
+        "source": "Economic Times",
+        "at": "2027-01-01T15:14:25.000Z",
+        "market": "Indian markets"
+      },
       {
         "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
@@ -49,13 +56,6 @@
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms",
         "source": "Economic Times",
         "at": "2027-01-01T06:13:51.000Z",
-        "market": "Indian markets"
-      },
-      {
-        "title": "Why are Anthropic shares falling? 10 things investors need to know",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-are-anthropic-shares-falling-10-things-investors-need-to-know/slideshow/137217659.cms",
-        "source": "Economic Times",
-        "at": "2027-01-01T05:56:56.000Z",
         "market": "Indian markets"
       }
     ],
@@ -250,6 +250,12 @@
     "MSFT": {
       "news": [
         {
+          "title": "$6K/month teaching Microsoft Excel",
+          "link": "https://starterstory.videonest.co/videos/1787633/6k-month-teaching-microsoft-excel-iX2hC3YLw3?.tsrc=rss",
+          "source": "starterstory.videonest.co",
+          "at": "2027-01-01T15:34:06.000Z"
+        },
+        {
           "title": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The “Safe” Giant Might Crack First",
           "link": "https://247wallst.com/investing/2027/01/01/snowflake-vs-microsoft-45-data-growth-vs-a-457b-capex-hangover-the-safe-giant-might-crack-first/?.tsrc=rss",
           "source": "247wallst.com",
@@ -272,12 +278,6 @@
           "link": "https://www.tikr.com/blog/the-compute-gap-is-still-hugely-under-appreciated-says-microsofts-ai-ceo-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-3mpfp6ww&.tsrc=rss",
           "source": "tikr.com",
           "at": "2027-01-01T11:10:30.000Z"
-        },
-        {
-          "title": "Microsoft Stock And Other Cash Rich Tech Names For Higher Rates",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-other-cash-rich-081100703.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2027-01-01T08:11:00.000Z"
         }
       ],
       "actions": [
@@ -292,6 +292,24 @@
     "AMZN": {
       "news": [
         {
+          "title": "1 Reason to Buy Amazon Stock for the New Year",
+          "link": "https://www.fool.com/investing/2027/01/01/1-reason-to-buy-amazon-stock-for-the-new-year/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2027-01-01T20:50:01.000Z"
+        },
+        {
+          "title": "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
+          "link": "https://247wallst.com/personal-finance/2027/01/01/delaware-decided-his-amazon-stock-was-abandoned-and-took-over-the-account-by-2015-the-shares-would-have-been-worth-about-100000-what-was-left-for-him-to-claim-was-about-8000/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2027-01-01T17:11:12.000Z"
+        },
+        {
+          "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
+          "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2027-01-01T16:35:02.000Z"
+        },
+        {
           "title": "Amazon, Meta and Google Keep Ohio’s Full Tax Break Into the 2050s",
           "link": "https://247wallst.com/investing/2027/01/01/amazon-meta-and-google-keep-ohios-full-tax-break-into-the-2050s/?.tsrc=rss",
           "source": "247wallst.com",
@@ -302,24 +320,6 @@
           "link": "https://www.tikr.com/blog/cathie-wood-ark-sells-amazon-stock?ref=yahoofinance&tlnk=yf-270101-2v6567v4&.tsrc=rss",
           "source": "tikr.com",
           "at": "2027-01-01T12:13:11.000Z"
-        },
-        {
-          "title": "The Next Amazon Is Already Here in 2027. And It’s Trading for a Massive Discount",
-          "link": "https://www.fool.com/investing/2027/01/01/the-next-amazon-is-already-here-in-2027-and-it-s-trading-for-a-massive-discount/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2027-01-01T10:36:01.000Z"
-        },
-        {
-          "title": "AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets",
-          "link": "https://www.tikr.com/blog/ai-capex-is-now-more-dependent-on-external-financing-microns-biggest-buyers-are-leaning-on-credit-markets?ref=yahoofinance&tlnk=yf-270101-xmhw49c7&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2027-01-01T06:00:04.000Z"
-        },
-        {
-          "title": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
-          "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-starts-delivery-001018241.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2027-01-01T00:10:18.000Z"
         }
       ],
       "actions": []
@@ -349,12 +349,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-benefiting-higher-treasury-230924884.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-25T23:09:24.000Z"
-        },
-        {
-          "title": "Nasdaq Stock Is Outperforming Its Namesake Index—and Its Dividend Keeps Growing",
-          "link": "https://www.marketbeat.com/articles/nasdaq-stock-is-outperforming-its-namesake-indexand-its-dividend-keeps-growing/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "source": "marketbeat.com",
-          "at": "2026-12-25T14:30:00.000Z"
         }
       ],
       "actions": [
@@ -374,6 +368,12 @@
     },
     "NOW": {
       "news": [
+        {
+          "title": "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks",
+          "link": "https://247wallst.com/investing/2027/01/01/wall-street-sees-84-upside-in-servicenow-one-of-2026s-worst-stocks/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2027-01-01T16:57:18.000Z"
+        },
         {
           "title": "Arista Networks vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?",
           "link": "https://www.fool.com/coverage/better-buy/2026/12/31/arista-networks-vs-servicenow-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
@@ -397,12 +397,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/3-ai-stocks-watch-balance-114700825.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-31T11:47:00.000Z"
-        },
-        {
-          "title": "ServiceNow Is Down 45% in 2026 While Shopify Is Up 14%: Which Is the Better Buy?",
-          "link": "https://www.tikr.com/blog/servicenow-is-down-45-in-2026-while-shopify-is-up-14-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-h54vp8rx&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2026-12-30T20:07:21.000Z"
         }
       ],
       "actions": []
