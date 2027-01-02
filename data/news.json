@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02T12:56:46.876Z",
+  "at": "2027-01-02T19:49:53.320Z",
   "market": {
     "IN": [
       {
@@ -38,7 +38,7 @@
         "market": "Indian markets"
       },
       {
-        "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+        "title": "Oil at $100/bbl? Renewed Iran attacks pile pressure on crude prices",
         "link": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms",
         "source": "Economic Times",
         "at": "2027-01-02T06:30:06.000Z",
@@ -208,6 +208,12 @@
     "INTU": {
       "news": [
         {
+          "title": "AI Will Change How You Do Your Taxes in 2027 — Here's How",
+          "link": "https://moneylion.com/trending/money/ai-change-how-you-do-taxes?.tsrc=rss",
+          "source": "moneylion.com",
+          "at": "2027-01-02T17:00:40.000Z"
+        },
+        {
           "title": "Intuit Inc. (INTU) is Attracting Investor Attention: Here is What You Should Know",
           "link": "https://finance.yahoo.com/markets/stocks/articles/intuit-inc-intu-attracting-investor-130003335.html?.tsrc=rss",
           "source": "finance.yahoo.com",
@@ -230,12 +236,6 @@
           "link": "https://finance.yahoo.com/markets/stocks/articles/intuit-boosts-buybacks-1-5b-133600529.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-30T13:36:00.000Z"
-        },
-        {
-          "title": "Buying Intuit Cheap Only Works If QuickBooks Keeps Growing",
-          "link": "https://www.trefis.com/stock/intu/articles/640205/buying-intuit-cheap-only-works-if-quickbooks-keeps-growing/2026-12-30?.tsrc=rss",
-          "source": "trefis.com",
-          "at": "2026-12-30T12:30:27.000Z"
         }
       ],
       "actions": [
@@ -250,6 +250,24 @@
     "MSFT": {
       "news": [
         {
+          "title": "Opinion: Mag 7 Stocks “Could Go Up 20, 30 Percent” if 2027 Is Peak Capex, per Josh Brown",
+          "link": "https://www.tikr.com/blog/opinion-mag-7-stocks-could-go-up-20-30-percent-if-2027-is-peak-capex-per-josh-brown?ref=yahoofinance&tlnk=yf-270102-79pfwr29&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2027-01-02T17:21:25.000Z"
+        },
+        {
+          "title": "Every Dollar of AI Capex Brings \"a Five, Six Dollar Multiply,\" per Dan Ives. Nvidia Isn't the Only Winner",
+          "link": "https://www.tikr.com/blog/every-dollar-of-ai-capex-brings-a-five-six-dollar-multiply-per-dan-ives-nvidia-isnt-the-only-winner?ref=yahoofinance&tlnk=yf-270102-gfvj65x8&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2027-01-02T15:42:45.000Z"
+        },
+        {
+          "title": "Got $1,000 to Invest? 1 No-Brainer Quantum Computing Stock to Buy in 2027.",
+          "link": "https://www.fool.com/investing/2027/01/02/got-usd1-000-to-invest-1-no-brainer-quantum-computing-stock-to-buy-in-2027/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2027-01-02T15:05:02.000Z"
+        },
+        {
           "title": "Dan Ives Says Microsoft Is The ‘Most Underrated’ Big Tech Stock, Sees Shares Soaring Over 53% To $700",
           "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-microsoft-stock-most-underrated-msft-stock-price-target-700/cAuXqXKRaWQ?.tsrc=rss",
           "source": "stocktwits.com",
@@ -260,24 +278,6 @@
           "link": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/?.tsrc=rss",
           "source": "fool.com",
           "at": "2027-01-02T01:41:01.000Z"
-        },
-        {
-          "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
-          "link": "https://247wallst.com/investing/2027/01/01/steve-ballmer-was-24-in-1980-when-he-told-his-parents-he-was-leaving-stanford-for-a-software-company-his-father-asked-what-software-was-his-microsoft-stake-is-now-worth-about-150-billion/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2027-01-01T22:23:00.000Z"
-        },
-        {
-          "title": "$6K/month teaching Microsoft Excel",
-          "link": "https://starterstory.videonest.co/videos/1787633/6k-month-teaching-microsoft-excel-iX2hC3YLw3?.tsrc=rss",
-          "source": "starterstory.videonest.co",
-          "at": "2027-01-01T15:34:06.000Z"
-        },
-        {
-          "title": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The “Safe” Giant Might Crack First",
-          "link": "https://247wallst.com/investing/2027/01/01/snowflake-vs-microsoft-45-data-growth-vs-a-457b-capex-hangover-the-safe-giant-might-crack-first/?.tsrc=rss",
-          "source": "247wallst.com",
-          "at": "2027-01-01T13:45:34.000Z"
         }
       ],
       "actions": [
@@ -292,34 +292,34 @@
     "AMZN": {
       "news": [
         {
-          "title": "Prediction: This Is When Amazon Stock Will Hit $500 a Share",
-          "link": "https://www.fool.com/investing/2027/01/02/prediction-this-is-when-amazon-stock-will-hit-usd500-a-share/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2027-01-02T11:03:01.000Z"
+          "title": "Opinion: Mag 7 Stocks “Could Go Up 20, 30 Percent” if 2027 Is Peak Capex, per Josh Brown",
+          "link": "https://www.tikr.com/blog/opinion-mag-7-stocks-could-go-up-20-30-percent-if-2027-is-peak-capex-per-josh-brown?ref=yahoofinance&tlnk=yf-270102-79pfwr29&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2027-01-02T17:21:25.000Z"
         },
         {
-          "title": "1 Reason to Buy Amazon Stock for the New Year",
-          "link": "https://www.fool.com/investing/2027/01/01/1-reason-to-buy-amazon-stock-for-the-new-year/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2027-01-01T20:50:01.000Z"
-        },
-        {
-          "title": "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
-          "link": "https://247wallst.com/personal-finance/2027/01/01/delaware-decided-his-amazon-stock-was-abandoned-and-took-over-the-account-by-2015-the-shares-would-have-been-worth-about-100000-what-was-left-for-him-to-claim-was-about-8000/?.tsrc=rss",
+          "title": "She Spends $45,000 on Amazon in Six Months Getting Ready to Apply for Medicaid at 79. Her Receipts Show Only Totals, and That Delays Her Nursing Home Coverage",
+          "link": "https://247wallst.com/personal-finance/2027/01/02/she-spends-45000-on-amazon-in-six-months-getting-ready-to-apply-for-medicaid-at-79-her-receipts-show-only-totals-and-that-delays-her-nursing-home-coverage/?.tsrc=rss",
           "source": "247wallst.com",
-          "at": "2027-01-01T17:11:12.000Z"
+          "at": "2027-01-02T16:01:13.000Z"
         },
         {
-          "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
-          "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/?.tsrc=rss",
-          "source": "fool.com",
-          "at": "2027-01-01T16:35:02.000Z"
-        },
-        {
-          "title": "Amazon, Meta and Google Keep Ohio’s Full Tax Break Into the 2050s",
-          "link": "https://247wallst.com/investing/2027/01/01/amazon-meta-and-google-keep-ohios-full-tax-break-into-the-2050s/?.tsrc=rss",
+          "title": "Goldman Sees Amazon’s AWS AI Sales Nearly Quintupling to $137 Billion by 2028",
+          "link": "https://247wallst.com/investing/2027/01/02/goldman-sees-amazons-aws-ai-sales-nearly-quintupling-to-137-billion-by-2028/?.tsrc=rss",
           "source": "247wallst.com",
-          "at": "2027-01-01T12:47:42.000Z"
+          "at": "2027-01-02T15:57:37.000Z"
+        },
+        {
+          "title": "Amazon “May Over Rotate a Little Bit” on AI, Admits Its CEO. Its Free Cash Flow Already Shows the Cost",
+          "link": "https://www.tikr.com/blog/amazon-may-over-rotate-a-little-bit-on-ai-admits-its-ceo-its-free-cash-flow-already-shows-the-cost?ref=yahoofinance&tlnk=yf-270102-6j67fvrc&.tsrc=rss",
+          "source": "tikr.com",
+          "at": "2027-01-02T15:37:58.000Z"
+        },
+        {
+          "title": "Amazon and Nvidia Stock Both Came Back From Drops of About 90%. Can The Trade Desk Do It Too?",
+          "link": "https://www.fool.com/investing/2027/01/02/amazon-and-nvidia-stock-both-came-back-from-drops-of-about-90-can-the-trade-desk-do-it-too/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2027-01-02T15:13:01.000Z"
         }
       ],
       "actions": []
