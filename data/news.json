@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01T21:33:11.497Z",
+  "at": "2027-01-02T04:40:23.858Z",
   "market": {
     "IN": [
       {
@@ -250,6 +250,18 @@
     "MSFT": {
       "news": [
         {
+          "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+          "link": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/?.tsrc=rss",
+          "source": "fool.com",
+          "at": "2027-01-02T01:41:01.000Z"
+        },
+        {
+          "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+          "link": "https://247wallst.com/investing/2027/01/01/steve-ballmer-was-24-in-1980-when-he-told-his-parents-he-was-leaving-stanford-for-a-software-company-his-father-asked-what-software-was-his-microsoft-stake-is-now-worth-about-150-billion/?.tsrc=rss",
+          "source": "247wallst.com",
+          "at": "2027-01-01T22:23:00.000Z"
+        },
+        {
           "title": "$6K/month teaching Microsoft Excel",
           "link": "https://starterstory.videonest.co/videos/1787633/6k-month-teaching-microsoft-excel-iX2hC3YLw3?.tsrc=rss",
           "source": "starterstory.videonest.co",
@@ -266,18 +278,6 @@
           "link": "https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/?.tsrc=rss",
           "source": "fool.com",
           "at": "2027-01-01T12:51:01.000Z"
-        },
-        {
-          "title": "Cloud AI Today - NexusTek Gains Recognition in Secure AI Productivity",
-          "link": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-nexustek-gains-123749552.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2027-01-01T12:37:49.000Z"
-        },
-        {
-          "title": "The Compute Gap Is “Still Hugely Under-Appreciated,” Says Microsoft’s AI CEO. That’s Great News for Nvidia",
-          "link": "https://www.tikr.com/blog/the-compute-gap-is-still-hugely-under-appreciated-says-microsofts-ai-ceo-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-3mpfp6ww&.tsrc=rss",
-          "source": "tikr.com",
-          "at": "2027-01-01T11:10:30.000Z"
         }
       ],
       "actions": [
@@ -343,12 +343,6 @@
           "link": "https://finance.yahoo.com/markets/crypto/article/crypto-had-a-terrible-year-wall-street-is-pushing-ahead-anyway-164756022.html?.tsrc=rss",
           "source": "finance.yahoo.com",
           "at": "2026-12-28T16:47:56.000Z"
-        },
-        {
-          "title": "3 Stocks Benefiting From Higher Treasury Yields Through Market Infrastructure",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-benefiting-higher-treasury-230924884.html?.tsrc=rss",
-          "source": "finance.yahoo.com",
-          "at": "2026-12-25T23:09:24.000Z"
         }
       ],
       "actions": [
